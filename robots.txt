@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sessions.haoapps.tech/sitemap.xml

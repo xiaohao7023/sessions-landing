@@ -1,0 +1,422 @@
+# -*- coding: utf-8 -*-
+"""Generate Client Session Tracker site (sessions.haoapps.tech), same skeleton as wallet-landing."""
+import os
+BASE="https://sessions.haoapps.tech"
+STORE="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138"
+MAIL="mailto:cst.coachtools@gmail.com"
+PRIV="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html"
+TERMS="https://xiaohao7023.github.io/trainerschedule-legal/terms.html"
+ROOT=os.path.dirname(os.path.abspath(__file__))
+
+def head(title,desc,path,img="/assets/app-icon.png",hreflang=""):
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{BASE}{path}">
+{hreflang}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{BASE}{path}">
+<meta property="og:image" content="{BASE}{img}">
+<link rel="icon" href="/assets/app-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+</head>'''
+
+FOOT_EN={"foot_desc":"The coach app for clients, session packs and bookings. Runs on iPhone and iPad, syncs through your own iCloud. No server, no login, no client app.","foot_copy":"&copy; 2026 Xiaohao Huang","foot_tag":"Your business, on your devices.","nav_features":"Features","nav_blog":"Blog","nav_docs":"Docs","nav_download":"Download"}
+def footer(S=None):
+    F=dict(FOOT_EN, **(S or {}))
+    return f'''<footer><div class="wrap">
+<div class="f-grid">
+<div><div class="f-brand">Client Session Tracker</div>
+<p>{F["foot_desc"]}</p></div>
+<div><h2>Product</h2><ul>
+<li><a href="{STORE}">Download on the App Store</a></li>
+<li><a href="/docs/faq/">FAQ</a></li>
+<li><a href="/docs/">{F["nav_docs"]}</a></li></ul></div>
+<div><h2>{F["nav_features"]}</h2><ul>
+<li><a href="/features/">All features</a></li>
+<li><a href="/features/session-packs/">Session packs</a></li>
+<li><a href="/features/week-calendar/">Week calendar</a></li>
+<li><a href="/features/recurring-sessions/">Recurring sessions</a></li>
+<li><a href="/features/business-view/">Business view</a></li>
+<li><a href="/features/no-client-app/">No client app</a></li></ul></div>
+<div><h2>Solutions</h2><ul>
+<li><a href="/session-pack-tracker/">Session pack tracker</a></li>
+<li><a href="/personal-trainer-scheduling-app/">Trainer scheduling app</a></li>
+<li><a href="/trainer-client-management-app/">Client management app</a></li>
+<li><a href="/excel-alternative-for-trainers/">Excel alternative</a></li></ul></div>
+<div><h2>Resources</h2><ul>
+<li><a href="/blog/">{F["nav_blog"]}</a></li>
+<li><a href="{PRIV}">Privacy Policy</a></li>
+<li><a href="{TERMS}">Terms of Service</a></li>
+<li><a href="{MAIL}">Contact Support</a></li></ul></div>
+</div>
+<div class="f-bottom"><span>{F["foot_copy"]}</span><span>{F["foot_tag"]}</span></div>
+</div></footer>
+</body></html>'''
+
+def card(href,ico,title,body):
+    return f'<a class="card" href="{href}" style="color:inherit;text-decoration:none"><span class="ico">{ico}</span><h3>{title}</h3><p>{body}</p></a>'
+def page(path,title,desc,body,extra=""):
+    html=head(title,desc,path)+extra+NAV+body+footer()
+    out=os.path.join(ROOT,"index.html") if path=="/" else os.path.join(ROOT,path.strip("/"),"index.html")
+    os.makedirs(os.path.dirname(out),exist_ok=True)
+    open(out,"w",encoding="utf-8").write(html)
+    print("wrote",out,len(html))
+
+# ============ localized homes ============
+import i18n
+QR_CAP={"en":"Scan to open on your phone","zh-hant":"掃碼，手機上直接開啟","ja":"スキャンしてスマホで開く","ko":"스캔하여 휴대폰에서 바로 열기","de":"Scannen, aufs Handy öffnen","fr":"Scanner pour ouvrir sur le téléphone","es":"Escanea y ábrelo en tu iPhone"}
+LOCS=["en","zh-hant","ja","ko","de","fr","es"]
+def shot(loc,n): return f"/assets/shots/{loc}/{n}.jpg"
+def nav_i18n(S,cur):
+    opts="".join(f'<option value="/{"" if c==cur else c+"/"}"{" selected" if c==cur else ""}>{i18n.L[c]["name"]}</option>' for c in LOCS)
+    return f'''<body id="main">
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Client Session Tracker app icon"><span>Client Session Tracker</span></a>
+<nav class="nav-links"><a href="/features/">{S["nav_features"]}</a><a href="/blog/">{S["nav_blog"]}</a><a href="/docs/">{S["nav_docs"]}</a>
+<details class="langsw"><summary>{S["nav_lang"]}</summary><select onchange="location.href=this.value">{opts}</select></details></nav>
+<div class="nav-links-m"><details class="langsw"><summary>{S["name"]}</summary><select onchange="location.href=this.value">{opts}</select></details></div>
+<a class="btn small" href="{S["store"]}">{S["nav_download"]}</a>
+</div></header>'''
+
+def home_html(loc):
+    S=i18n.L[loc]
+    faq="".join(f'<details><summary>{q}</summary><div class="a">{a.format(priv=PRIV)}</div></details>' for q,a in S["faq"])
+    s2="".join(f'<div class="fcell"><img class="shot" src="{shot(loc,_n)}" alt="{ti}"><a class="card" href="{h}" style="color:inherit;text-decoration:none"><h3>{ti}</h3><p>{bd}</p></a></div>'
+        for h,_n,(ti,bd) in zip(["/features/week-calendar/","/features/recurring-sessions/","/features/business-view/"],["1","2","4"],S["s2_cards"]))
+    s3="".join(f'<div class="card"><span class="ico">{ic}</span><h3>{ti}</h3><p>{bd}</p></div>'
+        for ic,(ti,bd) in zip(["&#128101;","&#127915;","&#128197;","&#128257;","&#128225;","&#127757;"],S["s3_cards"]))
+    exp="".join(card(h,ic,ti,bd) for (h,ic),(ti,bd) in zip(zip(["/features/session-packs/","/session-pack-tracker/","/features/business-view/"],["&#9660;","&#128203;","&#9200;"]),S["exp_cards"]))
+    more="".join(card(h,ic,ti,bd) for (h,ti,bd),ic in zip(S["more"],["&#127915;","&#128197;","&#128101;","&#128202;"]))
+    bl="".join(f"<li>{x}</li>" for x in S["hero_b"]); lb="".join(f"<li>{x}</li>" for x in S["lock_b"]); bb="".join(f"<li>{x}</li>" for x in S["bk_b"])
+    return f'''
+<section class="hero grain"><div class="wrap hero-grid">
+<div><h1>{S["hero_h1"]}</h1>
+<p class="sub">{S["hero_sub"]}</p>
+<ul>{bl}</ul>
+<div class="cta-row"><a class="btn" href="{S["store"]}">{S["nav_download"]}</a><span class="cta-note">{S["hero_note"]}</span></div></div>
+<div><img class="shot hero-shot" src="{shot(loc,3)}" alt="{S["hero_h1"]}"><div style="text-align:center;margin-top:8px"><span class="annot">{S["hero_annot"]}</span></div></div>
+</div></section>
+<section><div class="wrap">
+<h2>{S["s2_h2"]}</h2><p class="lede">{S["s2_lede"]}</p>
+<div class="grid c3">{s2}</div></div></section>
+<section class="alt grain"><div class="wrap">
+<h2>{S["s3_h2"]}</h2><div class="grid c3">{s3}</div></div></section>
+<section><div class="wrap hero-grid">
+<div><img class="shot" src="{shot(loc,5)}" alt=""></div>
+<div><h2>{S["lock_h2"]}</h2><p class="lede">{S["lock_lede"]}</p><ul class="plain">{lb}</ul>
+<p style="margin-top:18px"><a href="/features/no-client-app/">{S["lock_l1"]} &rarr;</a> &nbsp;&middot;&nbsp; <a href="/trainer-client-management-app/">{S["lock_l2"]} &rarr;</a></p></div>
+</div></section>
+<section class="alt"><div class="wrap">
+<h2>{S["exp_h2"]}</h2><p class="lede">{S["exp_lede"]}</p>
+<div class="grid c3">{exp}</div></div></section>
+<section><div class="wrap narrow">
+<h2>{S["bk_h2"]}</h2><p class="lede">{S["bk_lede"]}</p><ul class="plain">{bb}</ul>
+<p style="margin-top:18px"><a href="/docs/faq/">{S["bk_link"]} &rarr;</a></p></div></section>
+<section class="alt"><div class="wrap narrow faq">
+<h2>{S["faq_h2"]}</h2>{faq}</div></section>
+<section><div class="wrap">
+<h2>{S["more_h2"]}</h2><div class="grid c2">{more}</div></div></section>
+<section><div class="wrap"><div class="final grain">
+<h2>{S["final_h2"]}</h2><p>{S["final_p"]}</p>
+<div class="cta-dl"><a class="btn" href="{S["store"]}">{S["nav_download"]}</a>
+<div class="qr"><img src="/assets/qr/{loc}.png" alt="QR"><span>{QR_CAP.get(loc,"")}</span></div></div>
+</div></div></section>'''
+
+def home_page(loc):
+    S=i18n.L[loc]
+    path="/" if loc=="en" else f"/{loc}/"
+    alts="\n".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}{("" if c=="en" else "/"+c)}/">' for c in LOCS)+f'\n<link rel="alternate" hreflang="x-default" href="{BASE}/">'
+    html=head(S["title"],S["desc"],path,img=shot(loc,3),hreflang=alts)+nav_i18n(S,loc)+home_html(loc)+footer(S)
+    out=os.path.join(ROOT,"index.html") if loc=="en" else os.path.join(ROOT,loc,"index.html")
+    os.makedirs(os.path.dirname(out),exist_ok=True)
+    open(out,"w",encoding="utf-8").write(html)
+    print("wrote",out,len(html))
+for _loc in LOCS: home_page(_loc)
+
+NAV='''<body id="main">
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Client Session Tracker app icon"><span>Client Session Tracker</span></a>
+<nav class="nav-links"><a href="/features/">Features</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a></nav>
+<div class="nav-links-m"><a href="/features/">Features</a><details class="langsw"><summary>EN</summary><select onchange="location.href=this.value">'''+"".join(f'<option value="/{"" if c=="en" else c+"/"}"{" selected" if c=="en" else ""}>{i18n.L[c]["name"]}</option>' for c in LOCS)+'''</select></details></div>
+<a class="btn small" href="'''+STORE+'''">Download</a>
+</div></header>'''
+
+# ============ keyword pages (en) ============
+def kw(path,kicker,h1,lede,imgn,sections,faqs,more,cta_h,cta_p,title,desc):
+    s=f'''
+<section class="hero grain"><div class="wrap hero-grid">
+<div><div class="kicker">{kicker}</div><h1>{h1}</h1><p class="sub">{lede}</p>
+<div class="cta-row"><a class="btn" href="{STORE}">Download</a><span class="cta-note">Free to download. iPhone and iPad.</span></div></div>
+<div><img class="shot hero-shot" src="{shot("en",imgn)}" alt=""></div></div></section>'''
+    for cls,body in sections:
+        if body: s+=f'\n<section class="{cls}"><div class="wrap">{body}</div></section>'
+    if faqs:
+        f="".join(f'<details><summary>{q}</summary><div class="a">{a}</div></details>' for q,a in faqs)
+        s+=f'\n<section class="alt"><div class="wrap narrow faq"><h2>Questions</h2>{f}</div></section>'
+    cards="".join(card(*c) for c in more)
+    s+=f'\n<section><div class="wrap"><h2>More ways coaches use it</h2><div class="grid c2">{cards}</div></div></section>'
+    s+=f'\n<section><div class="wrap"><div class="final grain"><h2>{cta_h}</h2><p>{cta_p}</p><a class="btn" href="{STORE}">Download</a></div></div></section>'
+    page(path,title,desc,s)
+
+kw("/session-pack-tracker/","Session pack tracker",
+ "The session pack tracker that counts down for you",
+ "A client buys 10 sessions. Forty logins later, nobody remembers the number. Client Session Tracker keeps every pack's remaining count current — automatically, on your phone, with no spreadsheet and no web CRM.",
+ "3",
+ [("",'<h2>How a pack works here</h2><ol class="steps"><li><strong>Create the pack</strong> — client, session count, price, start date.</li><li><strong>Complete a session</strong> — the count drops by one. No second app, no tally marks.</li><li><strong>Watch the flags</strong> — low packs and expiring packs surface on the business screen before the client asks.</li><li><strong>Renew</strong> — sell the next pack from the same client record.</li></ol>'),
+  ("alt",'<h2>The counting problem, sized</h2><p class="lede">Every trainer has the story: a client thinks they had four sessions left, you had notes saying two. The awkward version ends with goodwill leaking out of the gym. A tracker that updates at the moment of completion removes the argument entirely — <a href="/features/session-packs/">how auto-deduct works</a>.</p>'),
+  ("",'<h2>What trackers you are not buying</h2><p class="lede">Full gym platforms wrap session packs inside memberships, staff rotas and payment processing you already handle elsewhere. This is the opposite trade: one phone app, the client book only, your data in your own iCloud. If you need payroll for twelve trainers, that is a different tool — and you should not pay for it to count ten packs.</p>')],
+ [("Does the client see the count?","The app is for you, the coach. Clients never install anything. Show them the row on your screen — it is built for exactly that moment."),
+  ("Does it charge per client?","No per-client pricing. One app, unlimited packs per client. Current in-app purchase terms are on the App Store listing."),
+  ("Can I import my current balances?","Add each client with their remaining count — most coaches move a full roster in one evening. <a href='/excel-alternative-for-trainers/'>The migration routine</a> covers it.")],
+ [("/features/session-packs/","&#127915;","Session packs","Counts that update the moment a session is done."),
+  ("/features/business-view/","&#128202;","Business view","Low packs and expiring-soon, counted for you."),
+  ("/personal-trainer-scheduling-app/","&#128197;","Scheduling app","The calendar the packs plug into."),
+  ("/excel-alternative-for-trainers/","&#128200;","Ditch the spreadsheet","One client tonight, the rest by Friday.")],
+ "Count your first pack tonight",
+ "Move your busiest client in. Enter the real remaining number. Complete the next session and watch it drop — that single loop is the whole pitch.",
+ "Session pack tracker for personal trainers: remaining sessions, auto-counted",
+ "Track prepaid session packs on your iPhone. Remaining counts update automatically, low and expiring packs are flagged. No spreadsheet, no per-client CRM fees.")
+
+kw("/personal-trainer-scheduling-app/","Trainer scheduling app",
+ "A trainer scheduling app you can run in two minutes a day",
+ "Tap the free slot. Pick the client. Booked. Client Session Tracker puts your whole week on one grid — regulars repeating themselves, trials marked, no-shows one tap away — and it takes no longer to plan than to coach.",
+ "1",
+ [('','<h2>Two taps, three states</h2><p class="lede">Booking is tap-slot, pick-client, done. Each session lives in one of three honest states — completed, cancelled, no-show — and each state does the right thing to the pack count automatically. No dropdown maze, no "maybe" bucket that rots.</p>'),
+  ("alt",'<h2>Recurring without the Sunday ritual</h2><p class="lede">The Tuesday 6 pm regular gets scheduled once. It repeats weekly or on your own interval, and every repeat keeps its own history. <a href="/features/recurring-sessions/">How recurring sessions work</a>.</p>'),
+  ("",'<h2>Planning on the gym floor</h2><p class="lede">One phone is the whole office. It works offline between classes and syncs through your iCloud when you surface. iPad at the desk, Mac in the evening — same book, no double entry.</p>')],
+ [("Is there a client-facing booking page?","No — deliberately. You own the calendar; clients message you. That keeps the app small and your evenings quiet. Full-circle comparison: <a href='/trainer-client-management-app/'>client management</a>."),
+  ("Can I run two gyms or time zones?","Sessions carry their place and time; the calendar is one book. Most coaches with two locations keep two devices — honest answer, it is a solo-coach tool first.")],
+ [("/session-pack-tracker/","&#127915;","Session packs","The count behind every booking."),
+  ("/features/week-calendar/","&#128197;","Week calendar","The grid itself, explained."),
+  ("/features/business-view/","&#128202;","Business view","What your week earned."),
+  ("/excel-alternative-for-trainers/","&#128200;","Leave Excel","Same grid, minus the formulas.")],
+ "Book next week in two minutes",
+ "Open the calendar, drop your regulars in, set them to repeat. The first Sunday you save is the pitch.",
+ "Personal trainer scheduling app: two-tap bookings and recurring sessions",
+ "A trainer scheduling app with a weekly calendar, two-tap booking, recurring sessions and honest states. Works offline, syncs via iCloud. iPhone and iPad.")
+
+kw("/trainer-client-management-app/","Client management",
+ "Client management built for the coaching book, not the sales pipeline",
+ "A sales CRM is built around leads that might never pay. Your client book is the opposite: people who already pay, and the question is always the same — who trained when, who is running low, who owes a renewal conversation. This app is that question, answered by one list.",
+ "3",
+ [('','<h2>Every client is four numbers</h2><p class="lede">Sessions left. Last trained. Pack expiry. Contact. The client row carries exactly that, and filters turn the roster into work queues: <strong>low sessions</strong> for the renewal talk, <strong>inactive</strong> for the check-in text. <a href="/features/business-view/">The business view</a> counts them for you.</p>'),
+  ("alt",'<h2>Why not a big coaching platform</h2><p class="lede">Platform subscriptions price per client, push you into workout builders and habit quizzes, and hold your roster on their servers. If you coach in person and your real need is the book — names, packs, schedule, renewals — the platform tax buys you furniture you will never assemble.</p>'),
+  ("",'<h2>The roster stays yours</h2><p class="lede">Data lives on your device and your own iCloud. Export and print client records. No account to lose, no provider to leave, no export hostage. <a href="/features/no-client-app/">What clients do and do not install</a>: nothing.</p>')],
+ [("How many clients fit in the free plan?","The free plan covers a small roster; Pro opens unlimited clients. Exact current terms sit in the App Store listing, not here."),
+  ("Is there an API or web dashboard?","No web dashboard — the phone is the office. It is a deliberate trade for keeping your data device-local.")],
+ [("/session-pack-tracker/","&#127915;","Session packs","The balances that drive the list."),
+  ("/personal-trainer-scheduling-app/","&#128197;","Scheduling","The calendar attached to each client."),
+  ("/features/session-packs/","&#9660;","Auto-deduct","Why the numbers stay true."),
+  ("/excel-alternative-for-trainers/","&#128200;","Leave Excel","Move the roster in one evening.")],
+ "Write the book down once",
+ "Every client, every balance, every renewal date — in one list that updates itself. The spreadsheet was a book you maintained by hand.",
+ "Trainer client management app: roster, balances and renewals",
+ "A client management app for personal trainers: roster with sessions left, last trained, pack expiry and renewal flags. Device-local data via iCloud. No CRM per-client fees.")
+
+kw("/excel-alternative-for-trainers/","Excel alternative",
+ "The Excel alternative for trainers who are tired of Excel",
+ "The spreadsheet worked for three clients. At twelve it is a second job: updating counts, colouring expiring rows, praying nobody double-books the 5 pm Tuesday. This app is the same grid — with the counting, flagging and history done by the machine.",
+ "4",
+ [('','<h2>What Excel was already doing for you</h2><div class="grid c3"><div class="card"><h3>The client list</h3><p>Rows and names. Now they carry live pack counts and last-trained dates.</p></div><div class="card"><h3>The week grid</h3><p>Colour-coded cells. Now booking is two taps and repeats themselves.</p></div><div class="card"><h3>The renewal column</h3><p>The one you forget to update. Now the low-pack filter is the column.</p></div></div>'),
+  ("alt",'<h2>The one-evening move</h2><ol class="steps"><li><strong>Tonight:</strong> your three busiest clients, their real remaining counts. Ten minutes.</li><li><strong>Coach normally:</strong> complete sessions in the app; keep Excel open as a double-check.</li><li><strong>Friday:</strong> move the rest of the roster.</li><li><strong>Next Sunday:</strong> look at the spreadsheet and notice you did not open it.</li></ol>'),
+  ("",'<h2>What you give up, honestly</h2><p class="lede">Custom columns, filters on everything, the formula you spent a year perfecting. A purpose-built book trades flexibility for the thing Excel never gave: the count updating itself at the moment you finish a session. <a href="/session-pack-tracker/">Session pack tracker</a> is that moment.</p>')],
+ [("Can I import my spreadsheet?","Move it by hand the first night — it is faster than mapping columns and forces the tidy-up. Records stay exportable if you ever want the grid back."),
+  ("What if two of us share the roster?","Data syncs through one iCloud account (the owner\'s). A shared multi-trainer rota is exactly the thing this app is not. That is the honest boundary.")],
+ [("/session-pack-tracker/","&#127915;","Session packs","The count that stopped needing you."),
+  ("/trainer-client-management-app/","&#128101;","Client management","The roster, alive."),
+  ("/features/week-calendar/","&#128197;","Week calendar","The grid, without cells."),
+  ("/docs/moving-from-excel/","&#128200;","Migration guide","The full one-evening routine.")],
+ "Three clients tonight, the rest by Friday",
+ "The spreadsheet dies the day the app turns out to be more current than it was. Usually that is day four.",
+ "Excel alternative for personal trainers: sessions and packs that update themselves",
+ "A purpose-built Excel alternative for trainers: live session counts, weekly calendar, renewal flags. Move your roster in one evening. iPhone, iPad, Mac via iCloud.")
+
+# ============ feature pages ============
+def feat(path,h1,lede,blocks,title,desc,imgn="3"):
+    s=f'''
+<section class="hero grain"><div class="wrap narrow pagehead">
+<div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/features/">Features</a></div>
+<h1>{h1}</h1><p class="sub">{lede}</p>
+<div class="cta-row"><a class="btn" href="{STORE}">Download</a><span class="cta-note">Free to download. iPhone and iPad.</span></div>
+</div></section>
+<section><div class="wrap hero-grid"><div><img class="shot" src="{shot("en",imgn)}" alt=""></div><div>'''+blocks+'</div></div></section>'
+    s+=f'\n<section><div class="wrap"><div class="final grain"><h2>Try it with one client</h2><p>Add your busiest client and their real balance. The feature above is live from the first session you complete.</p><a class="btn" href="{STORE}">Download</a></div></div></section>'
+    page(path,title,desc,s)
+
+feat("/features/session-packs/","Packs that count themselves",
+ "Create a pack with a session count and a price. Every completed session deducts one. Undo a mistake and the count comes back. The number on the client row is true the second you make it.",
+ '<h2>The rules the app enforces</h2><ul class="plain"><li>Completed deducts one. Cancelled and no-show deduct nothing.</li><li>Zero left blocks new bookings — the renewal talk happens first.</li><li>Packs carry expiry dates; expiring-soon gets counted on the business screen.</li><li>Every session keeps its date and state, so a disputed count is checkable, never vibes.</li></ul><p style="margin-top:16px"><a href="/session-pack-tracker/">Session pack tracker &rarr;</a></p>',
+ "Session packs with automatic remaining counts | Client Session Tracker",
+ "Prepaid session packs on iPhone: automatic deduction on completion, undo, expiry dates, zero-left booking blocks. The remaining count is always true.")
+
+feat("/features/week-calendar/","Two taps to book the week",
+ "The week sits on one grid. Tap a free slot, pick the client, done. Day view lists your sessions in time order with their state — completed, cancelled, no-show — at a glance.",
+ '<h2>What the calendar carries</h2><ul class="plain"><li>Recurring marks for standing clients.</li><li>Trial sessions marked apart from packs.</li><li>Today list with times, states and remaining counts.</li><li>Works offline; syncs through your own iCloud.</li></ul><p style="margin-top:16px"><a href="/personal-trainer-scheduling-app/">Trainer scheduling app &rarr;</a></p>',
+ "Week calendar with two-tap booking | Client Session Tracker",
+ "A weekly calendar for trainers: tap a slot, pick a client, booked. Day list with completed, cancelled and no-show states. Offline-first, iCloud-synced.",
+ imgn="1")
+
+feat("/features/recurring-sessions/","Set once, repeat forever",
+ "The 6 pm Tuesday regular is scheduled once. Weekly or custom interval, it repeats until you stop it — and every repeat keeps its own history on the client record.",
+ '<h2>Where the ritual dies</h2><p class="lede">Trainers who run group slots or standing clients lose an evening a week to re-booking. Recurring sessions delete that evening. Change one instance without touching the series; stop the series when the client does.</p><p><a href="/personal-trainer-scheduling-app/">The scheduling app &rarr;</a></p>',
+ "Recurring sessions for regular clients | Client Session Tracker",
+ "Weekly or custom-interval recurring sessions for personal trainers. Set once, auto-repeat, per-instance edits, full history. iPhone and iPad.",
+ imgn="2")
+
+feat("/features/business-view/","What to chase this week",
+ "One screen: revenue, sessions logged, packs running low, empty packs, packages expiring within 14 days. The renewal conversation starts when you have time, not when the client runs out.",
+ '<h2>Three lists that pay the rent</h2><ul class="plain"><li><strong>Running low</strong> — clients near zero, weeks ahead of the deadline.</li><li><strong>Empty</strong> — the renewal queue, already filtered.</li><li><strong>Expiring soon</strong> — date-based packs dying inside 14 days.</li></ul><p style="margin-top:16px"><a href="/session-pack-tracker/">Session pack tracker &rarr;</a></p>',
+ "Business view: revenue, low packs and renewals | Client Session Tracker",
+ "A business dashboard for trainers: revenue, sessions, packs running low, empty and expiring-soon packages — counted automatically on your device.",
+ imgn="4")
+
+feat("/features/no-client-app/","Clients install nothing",
+ "There is no client login, no portal, no QR to scan. Clients never touch the app — you keep the book, they keep showing up. The whole tool fits one phone because it serves exactly one person: you.",
+ '<h2>The trade, stated</h2><p class="lede">Client portals are real features with real costs: accounts, passwords, support tickets, per-seat pricing. None of them make your sessions better. This app deletes that entire layer — and your data stays device-local with it. <a href="/trainer-client-management-app/">Client management, the small way &rarr;</a></p>',
+ "No client app, no login, no portal | Client Session Tracker",
+ "Client Session Tracker is coach-side only: clients never install or log into anything. One phone runs the whole book. No accounts, no servers.",
+ imgn="5")
+
+f_cards="".join(card(*c) for c in [
+ ("/features/session-packs/","&#127915;","Session packs","Counts that update the moment a session is done."),
+ ("/features/week-calendar/","&#128197;","Week calendar","Two taps to book, three honest states."),
+ ("/features/recurring-sessions/","&#128257;","Recurring sessions","Standing clients, scheduled once."),
+ ("/features/business-view/","&#128202;","Business view","Low packs and renewals, counted for you."),
+ ("/features/no-client-app/","&#128101;","No client app","The book serves one person: you."),
+])
+page("/features/","Features: what Client Session Tracker does",
+ "Session packs with auto-count, two-tap week calendar, recurring sessions, business view, no client app. The feature set of Client Session Tracker.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; Features</div>
+<h1>Everything the app does</h1><p class="sub">Five features, one idea: the client book runs itself, on your devices.</p></div></section>
+<section><div class="wrap"><div class="grid c2">{f_cards}</div></div></section>''')
+
+# ============ docs ============
+page("/docs/","Documentation | Client Session Tracker",
+ "Guides for Client Session Tracker: FAQ, moving from Excel, deleting your data, privacy and terms.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; Docs</div>
+<h1>Documentation</h1><p class="sub">The short answers, before you move your roster.</p></div></section>
+<section><div class="wrap"><div class="grid c2">
+{card("/docs/faq/","&#10067;","FAQ","Data, sync, clients, pricing questions — answered straight.")}
+{card("/docs/moving-from-excel/","&#128200;","Moving from Excel","The one-evening migration routine.")}
+{card("/docs/delete-account/","&#129529;","Deleting your data","There is no account. Here is what deleting the app does.")}
+{card(PRIV,"&#128737;","Privacy policy","What the app collects: nothing.")}
+{card(TERMS,"&#128220;","Terms of service","The agreement.")}
+{card(MAIL,"&#9993;","Contact support","cst.coachtools@gmail.com — answered by the developer.")}
+</div></div></section>''')
+
+page("/docs/faq/","FAQ | Client Session Tracker",
+ "Frequently asked questions: data location, iCloud sync, client access, no-shows, pricing model for Client Session Tracker.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/docs/">Docs</a> &rsaquo; FAQ</div>
+<h1>Questions, answered straight</h1></div></section>
+<section><div class="wrap narrow faq">
+<details open><summary>Where is my data?</summary><div class="a">On your device, synced through your own iCloud to iPad and Mac. There is no company server holding your roster. <a href="{PRIV}">Privacy policy</a>.</div></details>
+<details><summary>Do clients need an app or login?</summary><div class="a">No. The app is coach-side only. Clients never install, register or see anything. <a href="/features/no-client-app/">Why</a>.</div></details>
+<details><summary>Does it sync between iPhone, iPad and Mac?</summary><div class="a">Yes, through iCloud (Pro). Book on the floor, review at the desk.</div></details>
+<details><summary>What happens when a client no-shows?</summary><div class="a">Mark the session as no-show or cancelled. It stays in history and does not deduct a pack session.</div></details>
+<details><summary>Is this a gym management system?</summary><div class="a">No — deliberately. It runs the client book for independent coaches: roster, packs, schedule, renewals. Staff rotas, membership billing and workout builders are out of scope.</div></details>
+<details><summary>What does it cost?</summary><div class="a">Free to download with a starter roster. Pro unlocks unlimited clients and iCloud backup. Current numbers live in the App Store listing.</div></details>
+<details><summary>Can I get my data out?</summary><div class="a">Records are exportable and printable. And the app never held your data on a server — there is nothing to "deport".</div></details>
+</div></section>
+<section><div class="wrap"><div class="final grain"><h2>Ready to look?</h2><p>The answers above are the whole design: local, coach-side, self-counting.</p><a class="btn" href="{STORE}">Download</a></div></div></section>''')
+
+page("/docs/moving-from-excel/","Moving from Excel | Client Session Tracker",
+ "The one-evening routine to move your client roster, pack balances and recurring schedule from a spreadsheet into Client Session Tracker.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/docs/">Docs</a> &rsaquo; Moving from Excel</div>
+<h1>Moving from Excel in one evening</h1><p class="sub">Twelve clients, ninety minutes, zero downtime.</p></div></section>
+<section><div class="wrap narrow prose">
+<ol class="steps">
+<li><strong>Start with the three busiest.</strong> Add each client with their real remaining count and pack expiry. Yes, the real number — look it up once, then it lives in one place.</li>
+<li><strong>Book next week\'s regulars.</strong> Set the standing sessions to recurring. This is the moment the app starts paying rent.</li>
+<li><strong>Coach normally, both systems open.</strong> Complete sessions in the app. Keep the spreadsheet as your double-check for one week.</li>
+<li><strong>Move the tail of the roster</strong> on a quiet evening. Inactive clients can arrive later or never.</li>
+<li><strong>Retire the sheet.</strong> After a week of matching counts, the spreadsheet becomes history — keep it read-only, or delete it like a good habit ends.</li></ol>
+<div class="card"><h3>The one rule</h3><p>From the moment a client lives in the app, that client\'s count changes only in the app. Splitting updates across two systems is how both die.</p></div>
+<p style="margin-top:18px"><a href="/excel-alternative-for-trainers/">Why the trade is worth it</a> &nbsp;&middot;&nbsp; <a href="{MAIL}">Stuck? Write to support</a></p>
+</div></section>''')
+
+page("/docs/delete-account/","Deleting your data | Client Session Tracker",
+ "There is no account to delete. What deleting the app does to your data and your iCloud copy.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/docs/">Docs</a> &rsaquo; Delete</div>
+<h1>Deleting your data</h1></div></section>
+<section><div class="wrap narrow prose">
+<p>Client Session Tracker has no accounts and no company server. There is nothing on our side to delete, because nothing is on our side.</p>
+<h2>To remove everything</h2><ol class="steps">
+<li><strong>Optional — keep a copy:</strong> export or print the client records you want.</li>
+<li><strong>Turn off iCloud sync</strong> in the app\'s settings if you want the cloud copy gone too.</li>
+<li><strong>Delete the app.</strong> iOS removes its local data with it.</li></ol>
+<p>Questions: <a href="{MAIL}">cst.coachtools@gmail.com</a>.</p></div></section>''')
+
+# ============ blog ============
+page("/blog/","Blog | Client Session Tracker",
+ "Short, practical answers for independent trainers: session counts, renewals, no-shows and running the book.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; Blog</div>
+<h1>The blog</h1><p class="sub">Questions coaches actually text at 9 pm.</p></div></section>
+<section><div class="wrap"><div class="grid c2">
+{card("/blog/how-many-sessions-left/","&#127915;","\"How many sessions do I have left?\"","The question that ends coaching relationships. Why it happens, and the boring fix that works.")}
+{card("/blog/trainer-no-show-policy/","&#128683;","Your no-show policy is a bookkeeping problem","24-hour rules are easy to announce and impossible to remember. Make the calendar keep score instead.")}
+</div></div></section>''')
+
+page("/blog/how-many-sessions-left/","How many sessions does each client have left? | Client Session Tracker",
+ "The remaining-sessions question every trainer fears: why memory and spreadsheets both fail, and the auto-deduct loop that keeps the number true.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a></div>
+<h1>"How many sessions do I have left?"</h1><p class="sub">The innocent question that ends a coaching relationship, and how to never answer it from memory again.</p></div></section>
+<section><div class="wrap narrow prose">
+<p>It comes as a text, mid-session, or worse, at renewal time: <em>"Just checking — I thought I had four left?"</em> You check your notes. Your notes check the spreadsheet. The spreadsheet disagrees with the week you swapped Tuesday for Thursday in March.</p>
+<h3>Why memory fails at pack counts</h3><p>A pack is a promise with a counter attached. Humans are bad counters for three boring reasons: sessions happen in motion (you log nothing), swaps look like completions (double count), and the number only matters at the worst moment (renewal). None of that is carelessness. It is arithmetic without a machine.</p>
+<h3>Why spreadsheets fail too</h3><p>A spreadsheet is correct exactly as often as you update it — and updating a file on a laptop is a habit that dies the week you get busy. The count has to change at the moment the session changes. That means the tool that completes the session must be the tool that counts it.</p>
+<h3>The loop that fixes it</h3><ol class="steps">
+<li><strong>One record per client,</strong> with the pack\'s real starting count entered once.</li><li><strong>Completing a session deducts immediately</strong> — same tap, same screen, no second place to update.</li><li><strong>Swaps and no-shows don\'t deduct</strong> — the state decides the math, so a moved Tuesday never becomes two sessions.</li><li><strong>Low counts surface themselves</strong> — the renewal talk starts from a list, not from a client\'s surprise.</li></ol>
+<p>That loop is the whole feature: <a href="/features/session-packs/">session packs that count themselves</a>. The payoff is not tidiness — it is that every renewal conversation now begins with an agreed number, and you get to spend the rest of it talking about the client\'s goals instead of your bookkeeping.</p>
+<p style="margin-top:14px"><em>Related:</em> <a href="/session-pack-tracker/">session pack tracker</a> &nbsp;&middot;&nbsp; <a href="/blog/trainer-no-show-policy/">your no-show policy</a> &nbsp;&middot;&nbsp; <a href="/docs/moving-from-excel/">moving from Excel</a></p>
+</div></section>
+<section><div class="wrap"><div class="final grain"><h2>Enter the real number once</h2><p>Your busiest client, their true remaining count, tonight. The next "how many left?" text gets a two-second answer.</p><a class="btn" href="{STORE}">Download</a></div></div></section>''')
+
+page("/blog/trainer-no-show-policy/","Your no-show policy is a bookkeeping problem | Client Session Tracker",
+ "No-show rules fail because nobody tracks them. How to make the calendar keep score: states, deductions and the 24-hour rule without arguments.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a></div>
+<h1>Your no-show policy is a bookkeeping problem</h1><p class="sub">Everyone has a 24-hour rule. Almost nobody can say who broke it last.</p></div></section>
+<section><div class="wrap narrow prose">
+<p>A no-show policy is easy to write on your website and impossible to enforce from memory. The failure is never the rule — it is that the evidence lives in your head, your texts and your mood. Three months later, "I always give you leeway" meets "you charged me last time." Both are sincere.</p>
+<h3>What the calendar already knows</h3><p>Every session has a date, a client and an outcome. If the outcome is a real recorded state — completed, cancelled, no-show — the policy stops being a memory test:</p>
+<ul><li><strong>No-show deducts nothing</strong> (or deducts one, if that is your rule — the point is the state exists and is consistent).</li><li><strong>Cancelled inside 24 hours</strong> is a different moment from cancelling in advance, and both are countable.</li><li><strong>History per client</strong> answers "is this a pattern or a bad day" without vibes.</li></ul>
+<h3>Set the rule once, in writing, in the app</h3><ol class="steps">
+<li>Pick your states and what each does to the pack count. Two rules total, one line each.</li>
+<li>Put them on your booking message, so the policy is announced before it is ever broken.</li>
+<li>Record every session\'s state as it happens — the same tap that closes the session.</li>
+<li>When the pattern question comes up, look at the client\'s history instead of your feelings.</li></ol>
+<p>The unglamorous truth: a fair policy is a recorded policy. <a href="/features/week-calendar/">The calendar\'s three states</a> exist precisely so the enforcement is arithmetic, not negotiation.</p>
+<p style="margin-top:14px"><em>Related:</em> <a href="/personal-trainer-scheduling-app/">trainer scheduling app</a> &nbsp;&middot;&nbsp; <a href="/blog/how-many-sessions-left/">how many sessions left</a> &nbsp;&middot;&nbsp; <a href="/features/session-packs/">session packs</a></p>
+</div></section>
+<section><div class="wrap"><div class="final grain"><h2>Write the rule down once</h2><p>Two lines, recorded in the same place sessions close. Enforcement becomes bookkeeping, and bookkeeping never raises its voice.</p><a class="btn" href="{STORE}">Download</a></div></div></section>''')
+
+# ============ QR + sitemap ============
+
+import segno
+os.makedirs(os.path.join(ROOT,"assets/qr"),exist_ok=True)
+for loc,S in i18n.L.items():
+    segno.make(S["store"],error="m").save(os.path.join(ROOT,"assets/qr",f"{loc}.png"),scale=6,border=2,dark="#2b2320",light="#ffffff")
+paths=["/","/zh-hant/","/ja/","/ko/","/de/","/fr/","/es/",
+ "/session-pack-tracker/","/personal-trainer-scheduling-app/","/trainer-client-management-app/","/excel-alternative-for-trainers/",
+ "/features/","/features/session-packs/","/features/week-calendar/","/features/recurring-sessions/","/features/business-view/","/features/no-client-app/",
+ "/docs/","/docs/faq/","/docs/moving-from-excel/","/docs/delete-account/",
+ "/blog/","/blog/how-many-sessions-left/","/blog/trainer-no-show-policy/"]
+open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>2026-12-02</lastmod></url>" for p in paths)+"\n</urlset>\n")
+open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+print("sitemap+robots,",len(paths),"urls")
