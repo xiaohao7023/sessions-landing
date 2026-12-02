@@ -1,93 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PT 회원관리·수업관리 앱 | Client Session Tracker</title>
-<meta name="description" content="회원, 수업권 잔여 횟수, 주간 스케줄을 iPhone 앱 하나로. 데이터는 본인 기기와 iCloud에만 저장 — 서버 없음, 계정 없음.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PT 회원관리·수업관리 — 회원, 수업, 회차, 예약, 결제를 한곳에서 관리하세요</title>
+<meta name="description" content="회원, 수업, 회차, 예약, 결제를 한곳에서 관리하세요.
+PT 회원관리·수업관리는 퍼스널 트레이너, 개인 코치, 강사처럼 회차 또는 수업 단위로 일하는 전문가를 위한 간편한 관리 앱입니다.
+스케줄 관리
+오늘과 이번 주 일정을 확인하고 다음 수업의 회원, 시간, 수업 길이를 빠르">
 <link rel="canonical" href="https://sessions.haoapps.tech/ko/">
 <link rel="alternate" hreflang="en" href="https://sessions.haoapps.tech/">
+<link rel="alternate" hreflang="zh-hans" href="https://sessions.haoapps.tech/zh-hans/">
 <link rel="alternate" hreflang="zh-hant" href="https://sessions.haoapps.tech/zh-hant/">
 <link rel="alternate" hreflang="ja" href="https://sessions.haoapps.tech/ja/">
 <link rel="alternate" hreflang="ko" href="https://sessions.haoapps.tech/ko/">
 <link rel="alternate" hreflang="de" href="https://sessions.haoapps.tech/de/">
 <link rel="alternate" hreflang="fr" href="https://sessions.haoapps.tech/fr/">
 <link rel="alternate" hreflang="es" href="https://sessions.haoapps.tech/es/">
+<link rel="alternate" hreflang="pt" href="https://sessions.haoapps.tech/pt/">
+<link rel="alternate" hreflang="it" href="https://sessions.haoapps.tech/it/">
+<link rel="alternate" hreflang="nl" href="https://sessions.haoapps.tech/nl/">
+<link rel="alternate" hreflang="ru" href="https://sessions.haoapps.tech/ru/">
+<link rel="alternate" hreflang="pl" href="https://sessions.haoapps.tech/pl/">
+<link rel="alternate" hreflang="tr" href="https://sessions.haoapps.tech/tr/">
+<link rel="alternate" hreflang="sv" href="https://sessions.haoapps.tech/sv/">
+<link rel="alternate" hreflang="no" href="https://sessions.haoapps.tech/no/">
+<link rel="alternate" hreflang="da" href="https://sessions.haoapps.tech/da/">
+<link rel="alternate" hreflang="fi" href="https://sessions.haoapps.tech/fi/">
+<link rel="alternate" hreflang="cs" href="https://sessions.haoapps.tech/cs/">
+<link rel="alternate" hreflang="sk" href="https://sessions.haoapps.tech/sk/">
+<link rel="alternate" hreflang="hu" href="https://sessions.haoapps.tech/hu/">
+<link rel="alternate" hreflang="ro" href="https://sessions.haoapps.tech/ro/">
+<link rel="alternate" hreflang="el" href="https://sessions.haoapps.tech/el/">
+<link rel="alternate" hreflang="he" href="https://sessions.haoapps.tech/he/">
+<link rel="alternate" hreflang="ar" href="https://sessions.haoapps.tech/ar/">
+<link rel="alternate" hreflang="hi" href="https://sessions.haoapps.tech/hi/">
+<link rel="alternate" hreflang="th" href="https://sessions.haoapps.tech/th/">
+<link rel="alternate" hreflang="vi" href="https://sessions.haoapps.tech/vi/">
+<link rel="alternate" hreflang="id" href="https://sessions.haoapps.tech/id/">
+<link rel="alternate" hreflang="ms" href="https://sessions.haoapps.tech/ms/">
+<link rel="alternate" hreflang="hr" href="https://sessions.haoapps.tech/hr/">
+<link rel="alternate" hreflang="uk" href="https://sessions.haoapps.tech/uk/">
 <link rel="alternate" hreflang="x-default" href="https://sessions.haoapps.tech/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="PT 회원관리·수업관리 앱 | Client Session Tracker">
-<meta property="og:description" content="회원, 수업권 잔여 횟수, 주간 스케줄을 iPhone 앱 하나로. 데이터는 본인 기기와 iCloud에만 저장 — 서버 없음, 계정 없음.">
-<meta property="og:url" content="https://sessions.haoapps.tech/ko/">
-<meta property="og:image" content="https://sessions.haoapps.tech/assets/shots/ko/3.jpg">
+<meta property="og:title" content="PT 회원관리·수업관리"><meta property="og:description" content="회원, 수업, 회차, 예약, 결제를 한곳에서 관리하세요.
+PT 회원관리·수업관리는 퍼스널 트레이너, 개인 코치, 강사처럼 회차 또는 수업 단위로 일하는 전문가를 위한 간편한 관리 앱입니다.
+스케줄 관리
+오늘과 이번 주 일정을 확인하고 다음 수업의 회원, 시간, 수업 길이를 빠르">
+<meta property="og:image" content="https://sessions.haoapps.tech/assets/shots/ko/1.jpg">
 <link rel="icon" href="/assets/app-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=1">
-</head><body id="main">
+</head>
+<body id="main">
 <header class="nav"><div class="wrap nav-in">
-<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Client Session Tracker app icon"><span>Client Session Tracker</span></a>
-<nav class="nav-links"><a href="/features/">기능</a><a href="/blog/">블로그</a><a href="/docs/">문서</a>
-<details class="langsw"><summary>언어</summary><select onchange="location.href=this.value"><option value="/en/">English</option><option value="/zh-hant/">繁體中文</option><option value="/ja/">日本語</option><option value="/" selected>한국어</option><option value="/de/">Deutsch</option><option value="/fr/">Français</option><option value="/es/">Español</option></select></details></nav>
-<div class="nav-links-m"><details class="langsw"><summary>한국어</summary><select onchange="location.href=this.value"><option value="/en/">English</option><option value="/zh-hant/">繁體中文</option><option value="/ja/">日本語</option><option value="/" selected>한국어</option><option value="/de/">Deutsch</option><option value="/fr/">Français</option><option value="/es/">Español</option></select></details></div>
-<a class="btn small" href="https://apps.apple.com/kr/app/pt-%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC-%EC%88%98%EC%97%85%EA%B4%80%EB%A6%AC/id6766453138">다운로드</a>
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt=""><span>PT 회원관리·수업관리</span></a>
+<div class="nav-links-m" style="display:flex;margin-left:auto"><details class="langsw"><summary>한국어</summary><select onchange="location.href=this.value"><option value="/">English</option><option value="/zh-hans/">简体中文</option><option value="/zh-hant/">繁體中文</option><option value="/ja/">日本語</option><option value="/ko/" selected>한국어</option><option value="/de/">Deutsch</option><option value="/fr/">Français</option><option value="/es/">Español</option><option value="/pt/">Português</option><option value="/it/">Italiano</option><option value="/nl/">Nederlands</option><option value="/ru/">Русский</option><option value="/pl/">Polski</option><option value="/tr/">Türkçe</option><option value="/sv/">Svenska</option><option value="/no/">Norsk</option><option value="/da/">Dansk</option><option value="/fi/">Suomi</option><option value="/cs/">Čeština</option><option value="/sk/">Slovenčina</option><option value="/hu/">Magyar</option><option value="/ro/">Română</option><option value="/el/">Ελληνικά</option><option value="/he/">עברית</option><option value="/ar/">العربية</option><option value="/hi/">हिन्दी</option><option value="/th/">ไทย</option><option value="/vi/">Tiếng Việt</option><option value="/id/">Bahasa Indonesia</option><option value="/ms/">Bahasa Melayu</option><option value="/hr/">Hrvatski</option><option value="/uk/">Українська</option></select></details></div>
+<a class="btn small" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download</a>
 </div></header>
 <section class="hero grain"><div class="wrap hero-grid">
-<div><h1>회원·수업권·예약을 한 앱에 담는 트레이너 앱</h1>
-<p class="sub">수업에만 집중하세요. 기록은 앱이 합니다. 모든 회원, 수업권 잔여 횟수, 예약이 주간 달력에 들어갑니다. 데이터는 기기와 본인 iCloud에만 — 회사 서버도, 만들 계정도 없습니다.</p>
-<ul><li>수업 완료 횟수 자동 차감</li><li>빈 슬롯 탭 두 번으로 예약</li><li>정기 회원은 한 번 설정하면 매주 반복</li><li>매출·잔여 부족·만료 임박을 한 화면으로</li></ul>
-<div class="cta-row"><a class="btn" href="https://apps.apple.com/kr/app/pt-%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC-%EC%88%98%EC%97%85%EA%B4%80%EB%A6%AC/id6766453138">다운로드</a><span class="cta-note">무료 다운로드. iPhone·iPad 지원.</span></div></div>
-<div><img class="shot hero-shot" src="/assets/shots/ko/3.jpg" alt="회원·수업권·예약을 한 앱에 담는 트레이너 앱"><div style="text-align:center;margin-top:8px"><span class="annot">잔여 횟수, 늘 보이게</span></div></div>
+<div><h1>PT 회원관리·수업관리</h1><p class="sub">회원, 수업, 회차, 예약, 결제를 한곳에서 관리하세요.
+PT 회원관리·수업관리는 퍼스널 트레이너, 개인 코치, 강사처럼 회차 또는 수업 단위로 일하는 전문가를 위한 간편한 관리 앱입니다.
+스케줄 관리
+오늘과 이번 주 일정을 확인하고 다음 수업의 회원, 시간, 수업 길이를 빠르게 확인하세요.
+회차와 수강권 관리
+회원이 구매한 수강권을 등록하고 사용한 회차와 남은 회차를 한눈에 확인할 수 있습니다.
+회원 관리
+회원 정보, 수업 이력, 수강권 정보를 한곳에 정리해 필요한 순간 바로 확인하세요.
+결제와 매출 기록
+회원별 결제 내역을 기록하고 수업에서 발생한 수입을 간단하게 관리하세요.
+추천 대상
+• 퍼스널 트레이너
+• 피트니스 및 스포츠 코치
+• 요가·필라테스 강사
+• 과외 및 개인 교습 강사
+• 음악 강사
+• 회차 또는 수업 단위로 일하는 1인 전문가
+관리 업무는 줄이고 회원과 수업에 더 집중하세요.</p>
+<div class="cta-row"><a class="btn" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download</a><span class="cta-note">iPhone · iPad · Mac</span></div></div>
+<div><img class="shot" src="/assets/shots/ko/1.jpg" alt=""></div>
 </div></section>
-<section><div class="wrap">
-<h2>시간 뺏는 3가지, 제대로</h2><p class="lede">대부분의 트레이너 앱은 체육관·식단·커뮤니티를 다 하려 합니다. 이 앱은 저녁을 빼앗는 세 가지에만 집중합니다: 일정 파악, 횟수 계산, 갱신 신호.</p>
-<div class="grid c3"><div class="fcell"><img class="shot" src="/assets/shots/ko/1.jpg" alt="한 주를 한눈에"><a class="card" href="/features/week-calendar/" style="color:inherit;text-decoration:none"><h3>한 주를 한눈에</h3><p>빈 슬롯 탭 → 회원 선택 → 예약 끝. 완료·취소·노쇼, 상태는 셋뿐.</p></a></div><div class="fcell"><img class="shot" src="/assets/shots/ko/2.jpg" alt="정기 수업은 한 번만"><a class="card" href="/features/recurring-sessions/" style="color:inherit;text-decoration:none"><h3>정기 수업은 한 번만</h3><p>화요일 6시 정기 수업, 한 번 설정하면 매주 자동. 일요일 밤 다시 짜는 의식은 그만.</p></a></div><div class="fcell"><img class="shot" src="/assets/shots/ko/4.jpg" alt="장사의 현재"><a class="card" href="/features/business-view/" style="color:inherit;text-decoration:none"><h3>장사의 현재</h3><p>매출, 소화 횟수, 잔여 적은 수업권, 14일 내 만료권. 이번 주 챙길 사람이 보입니다.</p></a></div></div></div></section>
-<section class="alt grain"><div class="wrap">
-<h2>앱 안에 들어 있는 것</h2><div class="grid c3"><div class="card"><span class="ico">&#128101;</span><h3>회원</h3><p>이름·전화·이메일·메모. 행마다 잔여 횟수와 마지막 수업일.</p></div><div class="card"><span class="ico">&#127915;</span><h3>수업권</h3><p>횟수와 금액으로 등록. 완료 시 1회 자동 차감, 0이면 갱신 시점.</p></div><div class="card"><span class="ico">&#128197;</span><h3>일·주 달력</h3><p>시간순·주 그리드. 체험과 정기는 각자 표시.</p></div><div class="card"><span class="ico">&#128257;</span><h3>정기 예약</h3><p>매주 또는 지정 주기. 한 번 설정, 기록도 자동.</p></div><div class="card"><span class="ico">&#128225;</span><h3>갱신 레이더</h3><p>잔여 적음·0회·14일 내 만료를 앱이 셉니다 — 회원이 묻기 전에.</p></div><div class="card"><span class="ico">&#127757;</span><h3>언어와 통화</h3><p>당신의 언어, 당신의 통화. 미국 밖 트레이너를 위해 설계.</p></div></div></div></section>
-<section><div class="wrap hero-grid">
-<div><img class="shot" src="/assets/shots/ko/5.jpg" alt=""></div>
-<div><h2>회원 명부는, 당신의 기기에</h2><p class="lede">수업 기록은 iPhone에, 동기화는 본인 iCloud로 iPad·Mac까지. 회사 서버는 명부를 갖고 있지 않고, 계정 만들 필요도 없습니다.</p><ul class="plain"><li>가입·이메일·잊을 비밀번호 없음</li><li>데이터는 당신의 iCloud, 우리 DB 아님</li><li>비행기 안에서도 작동, 착륙 후 동기화</li></ul>
-<p style="margin-top:18px"><a href="/features/no-client-app/">데이터 저장 방식 &rarr;</a> &nbsp;&middot;&nbsp; <a href="/trainer-client-management-app/">큰 시스템 대신 고르는 이유 &rarr;</a></p></div>
-</div></section>
-<section class="alt"><div class="wrap">
-<h2>횟수 세는 실수를 0으로</h2><p class="lede">월 수입을 좌우하는 숫자는 "회원별 잔여 횟수". 앱은 모든 숫자를 자동으로 최신으로 유지하고, 잔여 부족·14일 내 만료 수업권에 깃발을 세웁니다. 갱신 대화는 어색해지기 전에.</p>
-<div class="grid c3"><a class="card" href="/features/session-packs/" style="color:inherit;text-decoration:none"><span class="ico">&#9660;</span><h3>완료 즉시 차감</h3><p>완료 표시하면 잔여 −1. 잘못하면 되돌리기.</p></a><a class="card" href="/session-pack-tracker/" style="color:inherit;text-decoration:none"><span class="ico">&#128203;</span><h3>잔여 필터</h3><p>3회 이하·0회 회원을 한 탭으로. 오늘 연락할 목록입니다.</p></a><a class="card" href="/features/business-view/" style="color:inherit;text-decoration:none"><span class="ico">&#9200;</span><h3>만료 감시</h3><p>14일 내 만료권을 경영 화면에 표시. 갱신이 놀라움이 아니게 됩니다.</p></a></div></div></section>
-<section><div class="wrap narrow">
-<h2>새 iPhone, 반나절이면</h2><p class="lede">새 iPhone에서 같은 iCloud로 로그인하면 회원·수업권·기록이 그대로 옵니다. 무료 플랜은 소규모 명부까지, Pro에서 무제한과 iCloud 백업. 가격은 앱 안에, 최신 수치는 App Store 페이지를 보세요.</p><ul class="plain"><li>iCloud가 iPad·Mac을 맞춤</li><li>기록은 내보내고 인쇄 가능</li><li>이행 의식도, 티켓도 필요 없음</li></ul>
-<p style="margin-top:18px"><a href="/docs/faq/">FAQ 읽기 &rarr;</a></p></div></section>
-<section class="alt"><div class="wrap narrow faq">
-<h2>옮기기 전 질문</h2><details><summary>회원이 앱을 설치해야 하나요?</summary><div class="a">아니요. 만지는 건 트레이너뿐. 회원은 그냥 오시면 됩니다.</div></details><details><summary>데이터는 어디에?</summary><div class="a">기기와 당신의 iCloud에만. 회사 서버 없습니다.<a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">개인정보 처리방침</a>.</div></details><details><summary>iPhone·iPad·Mac 공유?</summary><div class="a">네, iCloud로. 체육관에서 기록, 집에서 점검.</div></details><details><summary>노쇼·취소는?</summary><div class="a">취소·노쇼 표시. 기록은 남고 차감은 안 합니다.</div></details><details><summary>체육관 통합 시스템?</summary><div class="a">아니요, 의도적으로. 독립 트레이너의 고객 장부만: 명부·수업권·일정·갱신. 직원 스케줄·회원 과금·운동 편집기는 없습니다.</div></details><details><summary>가격은?</summary><div class="a">무료 다운로드, 소규모는 그대로. Pro에서 무제한과 iCloud 백업 — 최신 가격은 App Store.</div></details></div></section>
-<section><div class="wrap">
-<h2>다른 쓰임</h2><div class="grid c2"><a class="card" href="/session-pack-tracker/" style="color:inherit;text-decoration:none"><span class="ico">&#127915;</span><h3>수업권 카운터</h3><p>스프레드시트 없이 늘 정확한 잔여.</p></a><a class="card" href="/personal-trainer-scheduling-app/" style="color:inherit;text-decoration:none"><span class="ico">&#128197;</span><h3>트레이너 예약 앱</h3><p>2분이면 한 주 완성.</p></a><a class="card" href="/trainer-client-management-app/" style="color:inherit;text-decoration:none"><span class="ico">&#128101;</span><h3>회원 관리</h3><p>명부 질문은 이 목록 하나로.</p></a><a class="card" href="/excel-alternative-for-trainers/" style="color:inherit;text-decoration:none"><span class="ico">&#128202;</span><h3>엑셀 졸업</h3><p>회원 한 명 먼저, 차이를 느껴보세요.</p></a></div></div></section>
-<section><div class="wrap"><div class="final grain">
-<h2>오늘 밤, 가장 바쁜 회원 한 명부터</h2><p>가장 자주 오는 회원을 넣고, 잔여 횟수를 입력하고, 다음 주 정기 수업을 놓으세요. 스프레드시트는 한 달 더 병행하며 — 결국 어느 쪽을 믿는지 확인하세요.</p>
-<div class="cta-dl"><a class="btn" href="https://apps.apple.com/kr/app/pt-%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC-%EC%88%98%EC%97%85%EA%B4%80%EB%A6%AC/id6766453138">다운로드</a>
-<div class="qr"><img src="/assets/qr/ko.png" alt="QR"><span>스캔하여 휴대폰에서 바로 열기</span></div></div>
-</div></div></section><footer><div class="wrap">
-<div class="f-grid">
-<div><div class="f-brand">Client Session Tracker</div>
-<p>회원·수업권·예약을 위한 트레이너 앱. iPhone·iPad, 본인 iCloud 동기화. 서버 없음, 계정 없음, 회원 설치 없음.</p></div>
-<div><h2>Product</h2><ul>
-<li><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download on the App Store</a></li>
-<li><a href="/docs/faq/">FAQ</a></li>
-<li><a href="/docs/">문서</a></li></ul></div>
-<div><h2>기능</h2><ul>
-<li><a href="/features/">All features</a></li>
-<li><a href="/features/session-packs/">Session packs</a></li>
-<li><a href="/features/week-calendar/">Week calendar</a></li>
-<li><a href="/features/recurring-sessions/">Recurring sessions</a></li>
-<li><a href="/features/business-view/">Business view</a></li>
-<li><a href="/features/no-client-app/">No client app</a></li></ul></div>
-<div><h2>Solutions</h2><ul>
-<li><a href="/session-pack-tracker/">Session pack tracker</a></li>
-<li><a href="/personal-trainer-scheduling-app/">Trainer scheduling app</a></li>
-<li><a href="/trainer-client-management-app/">Client management app</a></li>
-<li><a href="/excel-alternative-for-trainers/">Excel alternative</a></li></ul></div>
-<div><h2>Resources</h2><ul>
-<li><a href="/blog/">블로그</a></li>
-<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy Policy</a></li>
-<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/terms.html">Terms of Service</a></li>
-<li><a href="mailto:cst.coachtools@gmail.com">Contact Support</a></li></ul></div>
-</div>
-<div class="f-bottom"><span>© 2026 Xiaohao Huang</span><span>당신의 사업은, 당신의 기기에.</span></div>
-</div></footer>
+<section><div class="wrap"><div class="grid c3"><div class="card"><h3>회원, 수업, 회차, 예약, 결제를 한곳에서 관리하세요.</h3><p></p></div><div class="card"><h3>스케줄 관리</h3><p>오늘과 이번 주 일정을 확인하고 다음 수업의 회원, 시간, 수업 길이를 빠르게 확인하세요.</p></div><div class="card"><h3>회차와 수강권 관리</h3><p>회원이 구매한 수강권을 등록하고 사용한 회차와 남은 회차를 한눈에 확인할 수 있습니다.</p></div><div class="card"><h3>회원 관리</h3><p>회원 정보, 수업 이력, 수강권 정보를 한곳에 정리해 필요한 순간 바로 확인하세요.</p></div><div class="card"><h3>결제와 매출 기록</h3><p>회원별 결제 내역을 기록하고 수업에서 발생한 수입을 간단하게 관리하세요.</p></div><div class="card"><h3>관리 업무는 줄이고 회원과 수업에 더 집중하세요.</h3><p>개인정보 처리방침: https://xiaohao7023.github.io/trainerschedule-legal/privacy.html</p></div></div></div></section>
+<section class="alt grain"><div class="wrap"><div class="shotrow"><img class="shot" src="/assets/shots/ko/2.jpg" alt=""><img class="shot" src="/assets/shots/ko/3.jpg" alt=""><img class="shot" src="/assets/shots/ko/4.jpg" alt=""><img class="shot" src="/assets/shots/ko/5.jpg" alt=""></div></div></section>
+<footer><div class="wrap"><div class="f-bottom"><span>© 2026 Xiaohao Huang</span><span><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy</a> · <a href="mailto:cst.coachtools@gmail.com">Support</a></span></div></div></footer>
 </body></html>

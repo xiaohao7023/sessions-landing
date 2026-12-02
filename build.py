@@ -73,11 +73,12 @@ def page(path,title,desc,body,extra=""):
 
 # ============ localized homes ============
 import i18n
+import langs as LANGREG
 QR_CAP={"en":"Scan to open on your phone","zh-hant":"掃碼，手機上直接開啟","ja":"スキャンしてスマホで開く","ko":"스캔하여 휴대폰에서 바로 열기","de":"Scannen, aufs Handy öffnen","fr":"Scanner pour ouvrir sur le téléphone","es":"Escanea y ábrelo en tu iPhone"}
 LOCS=["en","zh-hant","ja","ko","de","fr","es"]
 def shot(loc,n): return f"/assets/shots/{loc}/{n}.jpg"
 def nav_i18n(S,cur):
-    opts="".join(f'<option value="/{"" if c==cur else c+"/"}"{" selected" if c==cur else ""}>{i18n.L[c]["name"]}</option>' for c in LOCS)
+    opts=LANGREG.options_block(cur)
     return f'''<body id="main">
 <header class="nav"><div class="wrap nav-in">
 <a class="brand" href="/"><img src="/assets/app-icon.png" alt="Client Session Tracker app icon"><span>Client Session Tracker</span></a>
@@ -134,7 +135,7 @@ def home_html(loc):
 def home_page(loc):
     S=i18n.L[loc]
     path="/" if loc=="en" else f"/{loc}/"
-    alts="\n".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}{("" if c=="en" else "/"+c)}/">' for c in LOCS)+f'\n<link rel="alternate" hreflang="x-default" href="{BASE}/">'
+    alts=LANGREG.hreflang_block(BASE)
     html=head(S["title"],S["desc"],path,img=shot(loc,3),hreflang=alts)+nav_i18n(S,loc)+home_html(loc)+footer(S)
     out=os.path.join(ROOT,"index.html") if loc=="en" else os.path.join(ROOT,loc,"index.html")
     os.makedirs(os.path.dirname(out),exist_ok=True)
@@ -146,7 +147,7 @@ NAV='''<body id="main">
 <header class="nav"><div class="wrap nav-in">
 <a class="brand" href="/"><img src="/assets/app-icon.png" alt="Client Session Tracker app icon"><span>Client Session Tracker</span></a>
 <nav class="nav-links"><a href="/features/">Features</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a></nav>
-<div class="nav-links-m"><a href="/features/">Features</a><details class="langsw"><summary>EN</summary><select onchange="location.href=this.value">'''+"".join(f'<option value="/{"" if c=="en" else c+"/"}"{" selected" if c=="en" else ""}>{i18n.L[c]["name"]}</option>' for c in LOCS)+'''</select></details></div>
+<div class="nav-links-m"><a href="/features/">Features</a><details class="langsw"><summary>EN</summary><select onchange="location.href=this.value">'''+LANGREG.options_block("en")+'''</select></details></div>
 <a class="btn small" href="'''+STORE+'''">Download</a>
 </div></header>'''
 
@@ -412,7 +413,7 @@ import segno
 os.makedirs(os.path.join(ROOT,"assets/qr"),exist_ok=True)
 for loc,S in i18n.L.items():
     segno.make(S["store"],error="m").save(os.path.join(ROOT,"assets/qr",f"{loc}.png"),scale=6,border=2,dark="#2b2320",light="#ffffff")
-paths=["/","/zh-hant/","/ja/","/ko/","/de/","/fr/","/es/",
+paths=[LANGREG.url(c) for c in LANGREG.CODES]+[
  "/session-pack-tracker/","/personal-trainer-scheduling-app/","/trainer-client-management-app/","/excel-alternative-for-trainers/",
  "/features/","/features/session-packs/","/features/week-calendar/","/features/recurring-sessions/","/features/business-view/","/features/no-client-app/",
  "/docs/","/docs/faq/","/docs/moving-from-excel/","/docs/delete-account/",

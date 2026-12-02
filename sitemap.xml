@@ -1,12 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sessions.haoapps.tech/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/zh-hans/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/zh-hant/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/ja/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/ko/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/de/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/fr/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/es/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/it/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/nl/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ru/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pl/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/tr/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/sv/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/no/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/da/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/fi/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/cs/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/sk/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/hu/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ro/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/el/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/he/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ar/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/hi/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/th/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/vi/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/id/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ms/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/hr/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/uk/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/session-pack-tracker/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/personal-trainer-scheduling-app/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/trainer-client-management-app/</loc><lastmod>2026-12-02</lastmod></url>

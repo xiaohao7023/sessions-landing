@@ -1,93 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>教練課表：學員、課程包與排課，一個 App 管好</title>
-<meta name="description" content="用一支 iPhone 管理教練工作：學員名單、課程包剩餘堂數、週曆排課、固定課程。資料存在你自己的裝置與 iCloud，無伺服器、無帳號。">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>教練課表：學員課程管理 — 《教練課表》幫助私人教練、體能教練與獨立授課老師，在同一個 App 管理學員、課堂、堂數、約課與收費，不再用 LINE</title>
+<meta name="description" content="《教練課表》幫助私人教練、體能教練與獨立授課老師，在同一個 App 管理學員、課堂、堂數、約課與收費，不再用 LINE 訊息和紙本記事本湊合過。">
 <link rel="canonical" href="https://sessions.haoapps.tech/zh-hant/">
 <link rel="alternate" hreflang="en" href="https://sessions.haoapps.tech/">
+<link rel="alternate" hreflang="zh-hans" href="https://sessions.haoapps.tech/zh-hans/">
 <link rel="alternate" hreflang="zh-hant" href="https://sessions.haoapps.tech/zh-hant/">
 <link rel="alternate" hreflang="ja" href="https://sessions.haoapps.tech/ja/">
 <link rel="alternate" hreflang="ko" href="https://sessions.haoapps.tech/ko/">
 <link rel="alternate" hreflang="de" href="https://sessions.haoapps.tech/de/">
 <link rel="alternate" hreflang="fr" href="https://sessions.haoapps.tech/fr/">
 <link rel="alternate" hreflang="es" href="https://sessions.haoapps.tech/es/">
+<link rel="alternate" hreflang="pt" href="https://sessions.haoapps.tech/pt/">
+<link rel="alternate" hreflang="it" href="https://sessions.haoapps.tech/it/">
+<link rel="alternate" hreflang="nl" href="https://sessions.haoapps.tech/nl/">
+<link rel="alternate" hreflang="ru" href="https://sessions.haoapps.tech/ru/">
+<link rel="alternate" hreflang="pl" href="https://sessions.haoapps.tech/pl/">
+<link rel="alternate" hreflang="tr" href="https://sessions.haoapps.tech/tr/">
+<link rel="alternate" hreflang="sv" href="https://sessions.haoapps.tech/sv/">
+<link rel="alternate" hreflang="no" href="https://sessions.haoapps.tech/no/">
+<link rel="alternate" hreflang="da" href="https://sessions.haoapps.tech/da/">
+<link rel="alternate" hreflang="fi" href="https://sessions.haoapps.tech/fi/">
+<link rel="alternate" hreflang="cs" href="https://sessions.haoapps.tech/cs/">
+<link rel="alternate" hreflang="sk" href="https://sessions.haoapps.tech/sk/">
+<link rel="alternate" hreflang="hu" href="https://sessions.haoapps.tech/hu/">
+<link rel="alternate" hreflang="ro" href="https://sessions.haoapps.tech/ro/">
+<link rel="alternate" hreflang="el" href="https://sessions.haoapps.tech/el/">
+<link rel="alternate" hreflang="he" href="https://sessions.haoapps.tech/he/">
+<link rel="alternate" hreflang="ar" href="https://sessions.haoapps.tech/ar/">
+<link rel="alternate" hreflang="hi" href="https://sessions.haoapps.tech/hi/">
+<link rel="alternate" hreflang="th" href="https://sessions.haoapps.tech/th/">
+<link rel="alternate" hreflang="vi" href="https://sessions.haoapps.tech/vi/">
+<link rel="alternate" hreflang="id" href="https://sessions.haoapps.tech/id/">
+<link rel="alternate" hreflang="ms" href="https://sessions.haoapps.tech/ms/">
+<link rel="alternate" hreflang="hr" href="https://sessions.haoapps.tech/hr/">
+<link rel="alternate" hreflang="uk" href="https://sessions.haoapps.tech/uk/">
 <link rel="alternate" hreflang="x-default" href="https://sessions.haoapps.tech/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="教練課表：學員、課程包與排課，一個 App 管好">
-<meta property="og:description" content="用一支 iPhone 管理教練工作：學員名單、課程包剩餘堂數、週曆排課、固定課程。資料存在你自己的裝置與 iCloud，無伺服器、無帳號。">
-<meta property="og:url" content="https://sessions.haoapps.tech/zh-hant/">
-<meta property="og:image" content="https://sessions.haoapps.tech/assets/shots/zh-hant/3.jpg">
+<meta property="og:title" content="教練課表：學員課程管理"><meta property="og:description" content="《教練課表》幫助私人教練、體能教練與獨立授課老師，在同一個 App 管理學員、課堂、堂數、約課與收費，不再用 LINE 訊息和紙本記事本湊合過。">
+<meta property="og:image" content="https://sessions.haoapps.tech/assets/shots/zh-hant/1.jpg">
 <link rel="icon" href="/assets/app-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=1">
-</head><body id="main">
+</head>
+<body id="main">
 <header class="nav"><div class="wrap nav-in">
-<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Client Session Tracker app icon"><span>Client Session Tracker</span></a>
-<nav class="nav-links"><a href="/features/">功能</a><a href="/blog/">部落格</a><a href="/docs/">說明</a>
-<details class="langsw"><summary>語言</summary><select onchange="location.href=this.value"><option value="/en/">English</option><option value="/" selected>繁體中文</option><option value="/ja/">日本語</option><option value="/ko/">한국어</option><option value="/de/">Deutsch</option><option value="/fr/">Français</option><option value="/es/">Español</option></select></details></nav>
-<div class="nav-links-m"><details class="langsw"><summary>繁體中文</summary><select onchange="location.href=this.value"><option value="/en/">English</option><option value="/" selected>繁體中文</option><option value="/ja/">日本語</option><option value="/ko/">한국어</option><option value="/de/">Deutsch</option><option value="/fr/">Français</option><option value="/es/">Español</option></select></details></div>
-<a class="btn small" href="https://apps.apple.com/tw/app/%E6%95%99%E7%B7%B4%E8%AA%B2%E8%A1%A8-%E5%AD%B8%E5%93%A1%E8%AA%B2%E7%A8%8B%E7%AE%A1%E7%90%86/id6766453138">下載</a>
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt=""><span>教練課表：學員課程管理</span></a>
+<div class="nav-links-m" style="display:flex;margin-left:auto"><details class="langsw"><summary>繁體中文</summary><select onchange="location.href=this.value"><option value="/">English</option><option value="/zh-hans/">简体中文</option><option value="/zh-hant/" selected>繁體中文</option><option value="/ja/">日本語</option><option value="/ko/">한국어</option><option value="/de/">Deutsch</option><option value="/fr/">Français</option><option value="/es/">Español</option><option value="/pt/">Português</option><option value="/it/">Italiano</option><option value="/nl/">Nederlands</option><option value="/ru/">Русский</option><option value="/pl/">Polski</option><option value="/tr/">Türkçe</option><option value="/sv/">Svenska</option><option value="/no/">Norsk</option><option value="/da/">Dansk</option><option value="/fi/">Suomi</option><option value="/cs/">Čeština</option><option value="/sk/">Slovenčina</option><option value="/hu/">Magyar</option><option value="/ro/">Română</option><option value="/el/">Ελληνικά</option><option value="/he/">עברית</option><option value="/ar/">العربية</option><option value="/hi/">हिन्दी</option><option value="/th/">ไทย</option><option value="/vi/">Tiếng Việt</option><option value="/id/">Bahasa Indonesia</option><option value="/ms/">Bahasa Melayu</option><option value="/hr/">Hrvatski</option><option value="/uk/">Українська</option></select></details></div>
+<a class="btn small" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download</a>
 </div></header>
 <section class="hero grain"><div class="wrap hero-grid">
-<div><h1>把學員、課程包和排課，收進同一支 App 的教練課表</h1>
-<p class="sub">你專心教課，帳由 App 記。每位學員、每個課程包的剩餘堂數、每一堂排課都在週曆上——資料在你的裝置和自有 iCloud 裡，沒有公司伺服器，沒有要記的帳號。</p>
-<ul><li>課程包剩餘堂數自動扣</li><li>週曆點兩下就排好一堂</li><li>固定學員設一次、每週自動重複</li><li>生意總覽：低堂數與到期續課一眼看到</li></ul>
-<div class="cta-row"><a class="btn" href="https://apps.apple.com/tw/app/%E6%95%99%E7%B7%B4%E8%AA%B2%E8%A1%A8-%E5%AD%B8%E5%93%A1%E8%AA%B2%E7%A8%8B%E7%AE%A1%E7%90%86/id6766453138">下載</a><span class="cta-note">免費下載，支援 iPhone 和 iPad。</span></div></div>
-<div><img class="shot hero-shot" src="/assets/shots/zh-hant/3.jpg" alt="把學員、課程包和排課，收進同一支 App 的教練課表"><div style="text-align:center;margin-top:8px"><span class="annot">剩餘堂數，永遠看得見</span></div></div>
+<div><h1>教練課表：學員課程管理</h1><p class="sub">《教練課表》幫助私人教練、體能教練與獨立授課老師，在同一個 App 管理學員、課堂、堂數、約課與收費，不再用 LINE 訊息和紙本記事本湊合過。</p>
+<div class="cta-row"><a class="btn" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download</a><span class="cta-note">iPhone · iPad · Mac</span></div></div>
+<div><img class="shot" src="/assets/shots/zh-hant/1.jpg" alt=""></div>
 </div></section>
-<section><div class="wrap">
-<h2>三件最吃時間的事，做到好</h2><p class="lede">多數教練 App 想同時做健身房、食譜和社群。這支只做真正吃掉你晚上的三件事：看清行程、數對堂數、提前發現該續課的人。</p>
-<div class="grid c3"><div class="fcell"><img class="shot" src="/assets/shots/zh-hant/1.jpg" alt="一週行程，一眼看清"><a class="card" href="/features/week-calendar/" style="color:inherit;text-decoration:none"><h3>一週行程，一眼看清</h3><p>點空檔、選學員，一堂課就排好。完成、取消、未到——三個清楚狀態，沒有選項迷宮。</p></a></div><div class="fcell"><img class="shot" src="/assets/shots/zh-hant/2.jpg" alt="固定學員，排一次就好"><a class="card" href="/features/recurring-sessions/" style="color:inherit;text-decoration:none"><h3>固定學員，排一次就好</h3><p>每週二晚上六點的常設課，設一次自動重複，不用再每週日晚上重排。</p></a></div><div class="fcell"><img class="shot" src="/assets/shots/zh-hant/4.jpg" alt="生意跑得怎麼樣"><a class="card" href="/features/business-view/" style="color:inherit;text-decoration:none"><h3>生意跑得怎麼樣</h3><p>營收、已完成堂數、快見底的課程包、14 天內到期的包。一頁告訴你這週該跟進誰。</p></a></div></div></div></section>
-<section class="alt grain"><div class="wrap">
-<h2>App 裡放了什麼</h2><div class="grid c3"><div class="card"><span class="ico">&#128101;</span><h3>學員</h3><p>姓名、電話、Email、備註。每一列直接顯示剩餘堂數和上次上課日。</p></div><div class="card"><span class="ico">&#127915;</span><h3>課程包</h3><p>建包時填堂數與價格；標記完成自動扣一堂，剩零就是該續課。</p></div><div class="card"><span class="ico">&#128197;</span><h3>日曆與週曆</h3><p>課程按時間排列，含週視圖。體驗課、固定課各有自己的標記。</p></div><div class="card"><span class="ico">&#128257;</span><h3>固定排課</h3><p>每週或自訂間隔，設一次、自動留歷史。</p></div><div class="card"><span class="ico">&#128225;</span><h3>續課雷達</h3><p>低堂數、空包、14 天內到期都幫你數好——在學員開口之前。</p></div><div class="card"><span class="ico">&#127757;</span><h3>你的語言與貨幣</h3><p>介面用你的語言，金額用你的貨幣。為美國以外的教練而做。</p></div></div></div></section>
-<section><div class="wrap hero-grid">
-<div><img class="shot" src="/assets/shots/zh-hant/5.jpg" alt=""></div>
-<div><h2>你的學員名冊，留在你的裝置上</h2><p class="lede">課程記在你的 iPhone，透過你自己的 iCloud 同步到 iPad 和 Mac。沒有公司伺服器持有你的名冊，也沒有要註冊的帳號。</p><ul class="plain"><li>免註冊、免 Email、沒有會忘的密碼</li><li>資料在你的 iCloud，不在我們的資料庫</li><li>飛機上照樣用，落地再同步</li></ul>
-<p style="margin-top:18px"><a href="/features/no-client-app/">資料怎麼放 &rarr;</a> &nbsp;&middot;&nbsp; <a href="/trainer-client-management-app/">為什麼教練選它不選大型系統 &rarr;</a></p></div>
-</div></section>
-<section class="alt"><div class="wrap">
-<h2>堂數永遠不會數錯</h2><p class="lede">決定你這個月收入的是「每位學員還剩幾堂」。App 自動讓每個數字保持正確，並標出快見底和 14 天內到期的包——續課的談話，發生在尷尬之前。</p>
-<div class="grid c3"><a class="card" href="/features/session-packs/" style="color:inherit;text-decoration:none"><span class="ico">&#9660;</span><h3>完成即扣</h3><p>標記完成，堂數自動減一；按錯可復原，堂數回來。</p></a><a class="card" href="/session-pack-tracker/" style="color:inherit;text-decoration:none"><span class="ico">&#128203;</span><h3>低堂數篩選</h3><p>一鍵列出剩三堂以下和剩零的學員——那就是你的跟進名單。</p></a><a class="card" href="/features/business-view/" style="color:inherit;text-decoration:none"><span class="ico">&#9200;</span><h3>到期監控</h3><p>14 天內到期的課程包在生意總覽計數，續費不再是意外。</p></a></div></div></section>
-<section><div class="wrap narrow">
-<h2>換新手機，一個下午搞定</h2><p class="lede">買新 iPhone、登入同一個 iCloud，學員、課程包和歷史就搬過去。免費版可管理小型名冊；Pro 解鎖無限學員與 iCloud 備份。價格在 App 內，最新數字以 App Store 頁面為準。</p><ul class="plain"><li>iCloud 讓 iPad 和 Mac 保持同步</li><li>紀錄可匯出、可列印</li><li>不需要搬遷儀式，也不用發工單</li></ul>
-<p style="margin-top:18px"><a href="/docs/faq/">看常見問題 &rarr;</a></p></div></section>
-<section class="alt"><div class="wrap narrow faq">
-<h2>換過去之前你可能想問</h2><details><summary>學員要裝 App 嗎？</summary><div class="a">不用。學員完全不碰這支 App。你管排課，他們照常來上課。</div></details><details><summary>我的資料在哪？</summary><div class="a">在你的裝置，透過你自己的 iCloud 同步。沒有公司伺服器。<a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">隱私政策</a>。</div></details><details><summary>iPhone、iPad、Mac 能共用嗎？</summary><div class="a">能，透過 iCloud。在健身房記課，回家複盤。</div></details><details><summary>學員未到或取消怎麼記？</summary><div class="a">標記取消或未到。歷史留檔，但不扣課程包堂數。</div></details><details><summary>這是完整健身房系統嗎？</summary><div class="a">不是，而且是刻意不做。它管好獨立教練的客戶帳：名冊、課程包、排課、續課。員工調度、會員計費、課表編輯器不在裡面。</div></details><details><summary>多少錢？</summary><div class="a">免費下載，含小型名冊額度。Pro 解鎖無限學員與 iCloud 備份——最新價格以 App Store 頁面為準。</div></details></div></section>
-<section><div class="wrap">
-<h2>教練們的其他用法</h2><div class="grid c2"><a class="card" href="/session-pack-tracker/" style="color:inherit;text-decoration:none"><span class="ico">&#127915;</span><h3>課程包記堂</h3><p>不用試算表也永遠數是對的。</p></a><a class="card" href="/personal-trainer-scheduling-app/" style="color:inherit;text-decoration:none"><span class="ico">&#128197;</span><h3>教練排課 App</h3><p>兩分鐘排完一週。</p></a><a class="card" href="/trainer-client-management-app/" style="color:inherit;text-decoration:none"><span class="ico">&#128101;</span><h3>學員管理</h3><p>名單問題，一張清單回答。</p></a><a class="card" href="/excel-alternative-for-trainers/" style="color:inherit;text-decoration:none"><span class="ico">&#128202;</span><h3>告別試算表</h3><p>先搬一位學員，感受差別。</p></a></div></div></section>
-<section><div class="wrap"><div class="final grain">
-<h2>今晚先搬一位學員進來</h2><p>加入你最忙的那位學員，輸入他還剩的堂數，把下週的固定課排好。試算表留著當一個月的複核——然後看最後你信任哪一份。</p>
-<div class="cta-dl"><a class="btn" href="https://apps.apple.com/tw/app/%E6%95%99%E7%B7%B4%E8%AA%B2%E8%A1%A8-%E5%AD%B8%E5%93%A1%E8%AA%B2%E7%A8%8B%E7%AE%A1%E7%90%86/id6766453138">下載</a>
-<div class="qr"><img src="/assets/qr/zh-hant.png" alt="QR"><span>掃碼，手機上直接開啟</span></div></div>
-</div></div></section><footer><div class="wrap">
-<div class="f-grid">
-<div><div class="f-brand">Client Session Tracker</div>
-<p>管理學員、課程包與排課的教練 App。iPhone、iPad 可用，透過自有 iCloud 同步。無伺服器、無帳號、學員免裝。</p></div>
-<div><h2>Product</h2><ul>
-<li><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download on the App Store</a></li>
-<li><a href="/docs/faq/">FAQ</a></li>
-<li><a href="/docs/">說明</a></li></ul></div>
-<div><h2>功能</h2><ul>
-<li><a href="/features/">All features</a></li>
-<li><a href="/features/session-packs/">Session packs</a></li>
-<li><a href="/features/week-calendar/">Week calendar</a></li>
-<li><a href="/features/recurring-sessions/">Recurring sessions</a></li>
-<li><a href="/features/business-view/">Business view</a></li>
-<li><a href="/features/no-client-app/">No client app</a></li></ul></div>
-<div><h2>Solutions</h2><ul>
-<li><a href="/session-pack-tracker/">Session pack tracker</a></li>
-<li><a href="/personal-trainer-scheduling-app/">Trainer scheduling app</a></li>
-<li><a href="/trainer-client-management-app/">Client management app</a></li>
-<li><a href="/excel-alternative-for-trainers/">Excel alternative</a></li></ul></div>
-<div><h2>Resources</h2><ul>
-<li><a href="/blog/">部落格</a></li>
-<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy Policy</a></li>
-<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/terms.html">Terms of Service</a></li>
-<li><a href="mailto:cst.coachtools@gmail.com">Contact Support</a></li></ul></div>
-</div>
-<div class="f-bottom"><span>© 2026 黃小豪</span><span>你的生意，在你的裝置上。</span></div>
-</div></footer>
+<section><div class="wrap"><div class="grid c3"><div class="card"><h3>【學員課堂管理】</h3><p>每位學員的課堂紀錄一目了然：誰上了幾堂、剩幾堂、什麼時候上課，續課提醒不再靠記憶。</p></div><div class="card"><h3>【課程包與堂數】</h3><p>為學員建立 10 堂、20 堂課程包，自動追蹤已用與剩餘堂數，消課一鍵記錄。</p></div><div class="card"><h3>【收費記錄】</h3><p>記錄每筆課堂收費，收入統計即時可查，月收、年收一目了然。</p></div><div class="card"><h3>【排課與週視圖】</h3><p>日曆、週視圖雙模式：整週課堂與空檔一屏看盡，新學員約課拖曳即排。</p></div><div class="card"><h3>【固定排課】</h3><p>例行課堂設定一次：挑選星期、時間與頻率（每週、雙週或自訂），之後自動填入課表。適合固定團課、每週瑜伽班與樂器課。</p></div><div class="card"><h3>【隱私優先】</h3><p>學員資料保留在你的裝置與 iCloud 私有空間，我們不做第三方數據交易。</p></div></div></div></section>
+<section class="alt grain"><div class="wrap"><div class="shotrow"><img class="shot" src="/assets/shots/zh-hant/2.jpg" alt=""><img class="shot" src="/assets/shots/zh-hant/3.jpg" alt=""><img class="shot" src="/assets/shots/zh-hant/4.jpg" alt=""><img class="shot" src="/assets/shots/zh-hant/5.jpg" alt=""></div></div></section>
+<footer><div class="wrap"><div class="f-bottom"><span>© 2026 Xiaohao Huang</span><span><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy</a> · <a href="mailto:cst.coachtools@gmail.com">Support</a></span></div></div></footer>
 </body></html>
