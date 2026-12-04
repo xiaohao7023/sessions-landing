@@ -8,6 +8,9 @@ PRIV="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html"
 TERMS="https://xiaohao7023.github.io/trainerschedule-legal/terms.html"
 ROOT=os.path.dirname(os.path.abspath(__file__))
 
+# human-visitor-beacon
+BEACON_HTML = '''<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>'''
+
 def head(title,desc,path,img="/assets/app-icon.png",hreflang=""):
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -27,6 +30,7 @@ def head(title,desc,path,img="/assets/app-icon.png",hreflang=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=1">
+{BEACON_HTML}
 </head>'''
 
 FOOT_EN={"foot_desc":"The coach app for clients, session packs and bookings. Runs on iPhone and iPad, syncs through your own iCloud. No server, no login, no client app.","foot_copy":"&copy; 2026 Xiaohao Huang","foot_tag":"Your business, on your devices.","nav_features":"Features","nav_blog":"Blog","nav_docs":"Docs","nav_download":"Download"}
