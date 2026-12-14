@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trainer Rate Calculator: what your sessions should cost | Client Session Tracker</title>
+<meta name="description" content="Free calculator. Two numbers: the rate your income math requires, and the market band where you teach. Nothing uploaded, no signup.">
+<link rel="canonical" href="https://sessions.haoapps.tech/tools/trainer-rate-calculator/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trainer Rate Calculator: what your sessions should cost | Client Session Tracker">
+<meta property="og:description" content="Free calculator. Two numbers: the rate your income math requires, and the market band where you teach. Nothing uploaded, no signup.">
+<meta property="og:url" content="https://sessions.haoapps.tech/tools/trainer-rate-calculator/">
+<meta property="og:image" content="https://sessions.haoapps.tech/assets/app-icon.png">
+<link rel="icon" href="/assets/app-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>
+</head><body id="main">
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Client Session Tracker app icon"><span>Client Session Tracker</span></a>
+<nav class="nav-links"><a href="/features/">Features</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a></nav>
+<div class="nav-links-m"><a href="/features/">Features</a><details class="langsw"><summary>EN</summary><select onchange="location.href=this.value"><option value="/" selected>English</option><option value="/zh-hans/">简体中文</option><option value="/zh-hant/">繁體中文</option><option value="/ja/">日本語</option><option value="/ko/">한국어</option><option value="/de/">Deutsch</option><option value="/fr/">Français</option><option value="/es/">Español</option><option value="/pt/">Português</option><option value="/it/">Italiano</option><option value="/nl/">Nederlands</option><option value="/ru/">Русский</option><option value="/pl/">Polski</option><option value="/tr/">Türkçe</option><option value="/sv/">Svenska</option><option value="/no/">Norsk</option><option value="/da/">Dansk</option><option value="/fi/">Suomi</option><option value="/cs/">Čeština</option><option value="/sk/">Slovenčina</option><option value="/hu/">Magyar</option><option value="/ro/">Română</option><option value="/el/">Ελληνικά</option><option value="/he/">עברית</option><option value="/ar/">العربية</option><option value="/hi/">हिन्दी</option><option value="/th/">ไทย</option><option value="/vi/">Tiếng Việt</option><option value="/id/">Bahasa Indonesia</option><option value="/ms/">Bahasa Melayu</option><option value="/hr/">Hrvatski</option><option value="/uk/">Українська</option></select></details></div>
+<a class="btn small" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download</a>
+</div></header>
+<style>
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:6px}
+@media(max-width:820px){.calc{grid-template-columns:1fr}}
+.panel{background:#fffdf9;border:1px solid #e8ded2;border-radius:16px;padding:18px}
+.panel h2{margin:0 0 12px;font:700 17px/1.3 Urbanist,Inter,sans-serif;color:#2b2320}
+.fld{margin:0 0 12px}
+.fld label{display:block;font:600 12.5px/1.4 Inter,sans-serif;color:#6b5d52;letter-spacing:.02em;text-transform:uppercase}
+.fld input,.fld select{width:100%;margin-top:5px;padding:10px 12px;border:1px solid #d9ccbc;border-radius:10px;background:#fff;font:500 15px/1.2 Inter,sans-serif;color:#2b2320}
+.fld input:focus,.fld select:focus{outline:2px solid #c98a5e;border-color:#c98a5e}
+.hint{font:400 12px/1.45 Inter,sans-serif;color:#8b7c6f;margin-top:4px}
+.res{background:#2b2320;color:#f7f1e8;border-radius:16px;padding:18px}
+.big{font:800 34px/1.05 Urbanist,Inter,sans-serif;color:#ffd9a8;margin:2px 0}
+.k{font:600 11.5px/1.4 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#b9a693}
+.line{border-top:1px solid #46392f;padding:11px 0}
+.line:first-child{border-top:0;padding-top:0}
+.gap{color:#ffb3a8}
+.ok{color:#a8e0b8}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.mini{padding:9px 14px;border-radius:10px;border:1px solid #d9ccbc;background:#fff;font:600 13.5px/1 Inter,sans-serif;color:#5a4a3e;cursor:pointer}
+.mini:hover{border-color:#c98a5e;color:#2b2320}
+.note{font:400 12.5px/1.5 Inter,sans-serif;color:#8b7c6f;margin-top:10px}
+pre.copy{background:#f6efe6;border:1px dashed #d9ccbc;border-radius:12px;padding:14px;font:400 13px/1.6 Inter,sans-serif;white-space:pre-wrap;color:#4a3d33}
+</style>
+
+<section class="hero grain"><div class="wrap narrow pagehead">
+<div class="crumb"><a href="/">Home</a> &rsaquo; Free tools</div>
+<div class="kicker">Free tool · nothing is uploaded</div>
+<h1>What should you actually charge per session?</h1>
+<p class="lede">Not what a blog post says, and not what you guessed in 2023. Two numbers: what your income math requires, and what your market pays. Take the higher one.</p>
+</div></section>
+
+<section><div class="wrap narrow">
+<div class="calc">
+<div class="panel">
+<h2>Your inputs</h2>
+<div class="fld"><label>Where you teach</label>
+<select id="tier"><option value="0">Small town / low cost area</option><option value="1" selected>Mid-size city</option><option value="2">Big city (US, UK, DE, AU)</option></select></div>
+<div class="fld"><label>What you coach</label>
+<select id="disc"><option value="pt" selected>Personal training (1-to-1)</option><option value="yoga">Yoga / Pilates private</option><option value="rehab">Rehab-adjacent / clinical</option><option value="nutri">Nutrition coaching</option><option value="online">Online coaching only</option></select></div>
+<div class="fld"><label>Take-home you need per year (after tax)</label><input id="need" type="number" inputmode="numeric" value="50000"><div class="hint">Your real target, not a fantasy. Currency-agnostic: it is the same unit you use for prices.</div></div>
+<div class="fld"><label>Teachable hours per week</label><input id="hrs" type="number" inputmode="numeric" value="25"><div class="hint">Hours you could actually deliver, not the hours you are open.</div></div>
+<div class="fld"><label>Utilisation (% of those hours paid)</label><input id="util" type="number" inputmode="numeric" value="75"><div class="hint">Gaps, cancellations, admin weeks. 60–75% is normal for solo coaches.</div></div>
+<div class="fld"><label>Direct cost per session (venue, travel)</label><input id="dcost" type="number" inputmode="numeric" value="10"></div>
+<div class="fld"><label>Fixed costs per year (insurance, software, certs)</label><input id="fcost" type="number" inputmode="numeric" value="1500"></div>
+<div class="fld"><label>Tax rate (%)</label><input id="tax" type="number" inputmode="numeric" value="22"></div>
+<div class="fld"><label>What you charge now (optional)</label><input id="now" type="number" inputmode="numeric" placeholder="leave blank if unsure"></div>
+<div class="btns"><button class="mini" id="go" style="background:#c98a5e;color:#fff;border-color:#c98a5e">Calculate</button><button class="mini" id="rst">Reset</button></div>
+</div>
+
+<div class="panel" style="padding:0;border:0;background:transparent">
+<div class="res">
+<div class="line"><div class="k">Break-even (covers costs, pays you nothing)</div><div class="big" id="r_be">—</div></div>
+<div class="line"><div class="k">Your income needs this rate</div><div class="big" id="r_need">—</div></div>
+<div class="line"><div class="k">Market band where you are</div><div class="big" id="r_mkt">—</div></div>
+<div class="line"><div class="k">Charge in this range</div><div class="big" id="r_rec">—</div></div>
+<div class="line"><div class="k">Sessions per week at that rate</div><div class="big" id="r_sess">—</div></div>
+<div class="line"><div class="k">If you charge the market top instead</div><div class="big" id="r_take">—</div></div>
+<div class="line" id="gapline" style="display:none"><div class="k">If you stay at your current price</div><div class="big" id="r_gap">—</div></div>
+</div>
+<div class="btns"><button class="mini" id="png">Save result card</button><button class="mini" id="cp">Copy wording for my rate card</button></div>
+<div class="note" id="note">The market band is a range of what solo coaches report charging in 2026, grouped by cost of area. It is a reference point, not a survey. Your costs and your calendar are yours — they are the part that is arithmetic.</div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap narrow prose">
+<h2>How the two numbers are built</h2>
+<p><strong>Break-even</strong> is your fixed costs divided by the paid sessions you can deliver in a year, plus the cost of each session. Below that line you are paying to work.</p>
+<p><strong>Your income-needed rate</strong> solves the other direction: the take-home you want, grossed back up for tax, spread over the paid sessions your calendar can honestly hold. Paid sessions = teachable hours × 52 × utilisation.</p>
+<p><strong>The market band</strong> is what coaches near you report charging. It tells you what a client will accept without a conversation. It does not tell you what you need — and those two numbers disagree more often than people admit.</p>
+<h3>Why the higher number is the right one</h3>
+<p>If your income-needed rate sits above the market band, the market is not the problem — your capacity is. Either you need more paid sessions from the same hours (tighter scheduling, fewer gaps, shorter admin), or you need to sell outcomes instead of hours: packs, small groups, a 12-week programme. The calculator will happily show you a rate nobody pays; the useful reaction is to change the shape of what you sell.</p>
+<p>If the market band sits above your income-needed rate, you are undercharging and the fix is a number, not more clients. Most solo coaches in that position add hours instead of price, then discover they have bought themselves a second job.</p>
+<h3>What to do with the answer this week</h3>
+<ol class="steps">
+<li>Set your rate at the low end of the recommended range and write it down where you can see it.</li>
+<li>Apply it to new enquiries only. Existing clients keep their price until their pack ends — that is the quiet version of a price rise, and it never causes a fight.</li>
+<li>Track the number of enquiries that mention price. Two in ten is normal; eight in ten means the band, not the number, is wrong for who you serve.</li>
+<li>After two full packs at the new rate, decide whether to move again.</li>
+</ol>
+<p style="margin-top:14px"><em>Related:</em> <a href="/blog/how-many-clients-can-one-personal-trainer-handle/">how many clients you can actually carry</a> &nbsp;&middot;&nbsp; <a href="/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/">pack, membership or pay-per-session</a> &nbsp;&middot;&nbsp; <a href="/features/business-view/">what your book earns</a></p>
+</div></section>
+
+<section><div class="wrap"><div class="final grain"><h2>Price is a number. Keeping score is a habit.</h2><p>Once the rate is set, the next question is whether the pack math holds. That part is bookkeeping, and bookkeeping is what this app does.</p><a class="btn" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download</a></div></div></section>
+
+<script>
+(function(){
+ var BAND={pt:[[35,55],[45,75],[60,110]],yoga:[[30,45],[40,65],[55,95]],rehab:[[50,75],[65,95],[85,140]],nutri:[[40,60],[55,85],[70,120]],online:[[30,50],[45,70],[60,100]]};
+ function v(id){var x=parseFloat(document.getElementById(id).value);return isNaN(x)?0:x;}
+ function money(n){return n>=1000?Math.round(n).toLocaleString('en-US'):Math.round(n*100)/100;}
+ function calc(){
+  var tier=parseInt(document.getElementById('tier').value,10);
+  var disc=document.getElementById('disc').value;
+  var need=v('need'), hrs=v('hrs'), util=v('util')/100, dcost=v('dcost'), fcost=v('fcost'), tax=v('tax')/100, now=v('now');
+  var paid=hrs*52*Math.max(util,0.05);
+  var be=(fcost/paid)+dcost;
+  var gross=(need/Math.max(1-tax,0.05))+fcost;
+  var needRate=(gross/paid)+dcost;
+  var band=BAND[disc][tier];
+  var lo=Math.max(needRate,band[0]), hi=Math.max(needRate*1.15,band[1]);
+  if(hi<lo) hi=lo*1.1;
+  document.getElementById('r_be').textContent=money(be);
+  document.getElementById('r_need').textContent=money(needRate);
+  document.getElementById('r_mkt').textContent=band[0]+' – '+band[1];
+  document.getElementById('r_rec').textContent=Math.round(lo)+' – '+Math.round(hi);
+  document.getElementById('r_sess').textContent=(lo>0?Math.round((gross/lo)/52*10)/10:'—')+' / week';
+  document.getElementById('r_take').textContent=Math.round(((band[1]-dcost)*paid*Math.max(1-tax,0.05)-fcost)/1000)+'k a year take-home';
+  var gl=document.getElementById('gapline');
+  if(now>0){
+   var diff=(lo-now)*paid;
+   gl.style.display='block';
+   var el=document.getElementById('r_gap');
+   el.textContent=(diff<0?'−':'')+Math.abs(Math.round(diff)).toLocaleString('en-US')+' per year';
+   el.className='big '+(diff<0?'gap':'ok');
+  } else gl.style.display='none';
+  window.__res={lo:Math.round(lo),hi:Math.round(hi),be:Math.round(be),need:Math.round(needRate),paid:Math.round(paid),band:band,disc:disc,tier:tier,now:now};
+  try{navigator.sendBeacon('https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname+'?calculated=1')+'&r='+encodeURIComponent(document.referrer||''));}catch(e){}
+ }
+ function card(){
+  var r=window.__res||{}; var c=document.createElement('canvas'); c.width=1000; c.height=560; var x=c.getContext('2d');
+  x.fillStyle='#2b2320'; x.fillRect(0,0,1000,560);
+  x.fillStyle='#b9a693'; x.font='600 26px Inter,sans-serif'; x.fillText('MY SESSION RATE', 60, 90);
+  x.fillStyle='#ffd9a8'; x.font='800 120px Urbanist,Inter,sans-serif'; x.fillText('$'+r.lo+' – $'+r.hi, 60, 220);
+  x.fillStyle='#f7f1e8'; x.font='500 30px Inter,sans-serif';
+  x.fillText('Break-even: $'+r.be+'   ·   Income needs: $'+r.need, 60, 300);
+  x.fillText('Market band here: $'+(r.band?r.band[0]+'–'+r.band[1]:'-'), 60, 350);
+  x.fillText('Paid sessions a year: '+r.paid, 60, 400);
+  x.fillStyle='#8b7c6f'; x.font='400 24px Inter,sans-serif'; x.fillText('sessions.haoapps.tech/tools/trainer-rate-calculator', 60, 480);
+  var a=document.createElement('a'); a.download='my-session-rate.png'; a.href=c.toDataURL('image/png'); a.click();
+ }
+ document.getElementById('go').addEventListener('click',calc);
+ document.getElementById('png').addEventListener('click',card);
+ document.getElementById('rst').addEventListener('click',function(){document.getElementById('tier').value='1';document.getElementById('disc').value='pt';['need','hrs','util','dcost','fcost','tax','now'].forEach(function(i){var e=document.getElementById(i);e.value={need:50000,hrs:25,util:75,dcost:10,fcost:1500,tax:22,now:''}[i];});document.getElementById('r_gap').textContent='—';calc();});
+ document.getElementById('cp').addEventListener('click',function(){
+  var r=window.__res||{lo:0,hi:0};
+  var txt='1-to-1 session: $'+r.lo+' – $'+r.hi+'\n10-session pack: $'+Math.round(r.lo*9.4)+' (two bonus sessions held for rescheduling)\nNew clients from '+new Date().getFullYear()+' at this rate. Existing packs keep their price until they end.';
+  if(navigator.clipboard){navigator.clipboard.writeText(txt);}else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}
+  document.getElementById('note').textContent='Copied. Paste it into your rate card, your booking message or your website.';
+ });
+ calc();
+})();
+</script>
+<footer><div class="wrap">
+<div class="f-grid">
+<div><div class="f-brand">Client Session Tracker</div>
+<p>The coach app for clients, session packs and bookings. Runs on iPhone and iPad, syncs through your own iCloud. No server, no login, no client app.</p></div>
+<div><h2>Product</h2><ul>
+<li><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download on the App Store</a></li>
+<li><a href="/docs/faq/">FAQ</a></li>
+<li><a href="/docs/">Docs</a></li></ul></div>
+<div><h2>Features</h2><ul>
+<li><a href="/features/">All features</a></li>
+<li><a href="/features/session-packs/">Session packs</a></li>
+<li><a href="/features/week-calendar/">Week calendar</a></li>
+<li><a href="/features/recurring-sessions/">Recurring sessions</a></li>
+<li><a href="/features/business-view/">Business view</a></li>
+<li><a href="/features/no-client-app/">No client app</a></li></ul></div>
+<div><h2>Solutions</h2><ul>
+<li><a href="/session-pack-tracker/">Session pack tracker</a></li>
+<li><a href="/personal-trainer-scheduling-app/">Trainer scheduling app</a></li>
+<li><a href="/trainer-client-management-app/">Client management app</a></li>
+<li><a href="/excel-alternative-for-trainers/">Excel alternative</a></li></ul></div>
+<div><h2>Resources</h2><ul>
+<li><a href="/blog/">Blog</a></li>
+<li><a href="/tools/trainer-rate-calculator/">Trainer rate calculator</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy Policy</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/terms.html">Terms of Service</a></li>
+<li><a href="mailto:cst.coachtools@gmail.com">Contact Support</a></li></ul></div>
+</div>
+<div class="f-bottom"><span>&copy; 2026 Xiaohao Huang</span><span>Your business, on your devices.</span></div>
+</div></footer>
+</body></html>
