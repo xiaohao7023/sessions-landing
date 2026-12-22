@@ -58,6 +58,7 @@ def footer(S=None):
 <li><a href="/excel-alternative-for-trainers/">Excel alternative</a></li></ul></div>
 <div><h2>Resources</h2><ul>
 <li><a href="/blog/">{F["nav_blog"]}</a></li>
+<li><a href="/tools/trainer-rate-calculator/">Trainer rate calculator</a></li>
 <li><a href="{PRIV}">Privacy Policy</a></li>
 <li><a href="{TERMS}">Terms of Service</a></li>
 <li><a href="{MAIL}">Contact Support</a></li></ul></div>
@@ -374,6 +375,24 @@ page("/blog/","Blog | Client Session Tracker",
 <section><div class="wrap"><div class="grid c2">
 {card("/blog/how-many-sessions-left/","&#127915;","\"How many sessions do I have left?\"","The question that ends coaching relationships. Why it happens, and the boring fix that works.")}
 {card("/blog/trainer-no-show-policy/","&#128683;","Your no-show policy is a bookkeeping problem","24-hour rules are easy to announce and impossible to remember. Make the calendar keep score instead.")}
+{card("/blog/how-many-clients-can-one-personal-trainer-handle/","&#128101;","How many clients can one personal trainer actually handle?","The honest napkin math on capacity &mdash; sessions you can deliver, admin you can't see, and the signs your book is too big.")}
+{card("/blog/how-to-track-personal-training-sessions-left/","&#128203;","How to track personal training sessions left (2026)","A practical weekly system for remaining counts: methods compared, swaps and no-shows, and renewal triggers that never rely on memory.")}
+{card("/blog/personal-trainer-no-show-policy-that-clients-actually-accept/","&#128172;","A no-show policy clients actually accept (2026)","Policies fail at the agreement stage, not the enforcement stage: first-session wording, template sentences, grace rules, fair fee logic.")}
+{card("/blog/recurring-personal-training-schedule/","&#128257;","Recurring personal training schedule: set it once, run it for years (2026)","Standing weekly clients without re-booking every week: swaps, holidays, and what a recurring series does to your pack counts.")}
+{card("/blog/ptminder-shutting-down/","&#128230;","PTminder is reportedly shutting down: a migration plan (2026)","What customers were emailed, what nobody has answered about your data, and the export-first order of work &mdash; plus when a tracker beats a platform.")}
+{card("/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/","&#128176;","Session package ideas: 10-packs, memberships, or pay-per-session (2026)","What each model actually buys you: a side-by-side on cash, commitment and admin, the pricing logic behind pack discounts, and what to change first.")}
+{card("/blog/24-hour-cancellation-rule-wording-templates-for-trainers/","&#9997;","24-hour cancellation rule: word templates that clients accept (2026)","Copy-paste scripts for the five hard moments: setting the rule, the reminder, the late cancel, the no-show, and the pushback &mdash; plus where 24h beats 48h.")}
+{card("/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/","&#9201;","The 20-minute weekly admin audit for solo trainers (2026)","A fixed five-check ritual on one evening each week: pack balances, the week ahead, no-show follow-ups, a paid-vs-delivered cross-check, and one renewal action.")}
+{card("/blog/booking-clients-without-a-booking-website/","&#128285;","Booking clients without a booking website (2026): the text-and-calendars method","You do not need a portal to take bookings. How texts plus a shared calendar plus a session counter run a solo book, where it breaks, and what CST deliberately leaves out.")}
+{card("/blog/striive-alternative-for-session-tracking/","&#128300;","Striive alternative for session tracking: what actually fits (2026)","InGym Ltd dissolved in April 2026 &mdash; what that means for studios, plus the honest solo-coach comparison: what a studio system buys, when it is too much machine, and how to move your counts in one evening.")}
+{card("/blog/when-to-ask-a-client-to-renew-their-package/","&#128179;","When to ask a client to renew their package (2026)","Renewal talks fail on timing more than on price. The five renewal moments compared, the hold signals that mean wait, and how to anchor the ask on the remaining count instead of the calendar.")}
+{card("/blog/how-to-handle-makeup-sessions-without-losing-count/","&#128260;","How to handle makeup sessions without losing count (2026)","Three makeup policies compared on goodwill, revenue risk and bookkeeping &mdash; plus the wording that grants a session back without killing your rule or your pack count.")}
+{card("/blog/personal-trainer-pricing-why-per-client-saas-fees-eat-your-margin/","&#128184;","Personal trainer pricing: why per-client SaaS fees eat your margin (2026)","Flat, per-client or revenue-share: how each software fee model scales with your book, why small packs go underwater, and the arithmetic to run on your own numbers.")}
+{card("/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/","&#128197;","Google Calendar vs a trainer calendar: where counts break (2026)","Google Calendar keeps your week visible; it cannot keep your pack counts true. The five places the numbers break &mdash; statuses, reschedules, recurring edits, renewal signals &mdash; and the calendar-plus-ledger split that fixes them.")}
+{card("/blog/personal-training-package-expiry-dates/","&#8987;","Package expiry dates for personal training: should you use them? (2026)","Expiry dates protect cash flow but can burn goodwill. The prepaid-liability case for and against, a side-by-side table, the 1.5&times;-burn-time rule, and how to set dates that stay fair.")}
+{card("/blog/trainerize-alternatives-for-in-person-coaches-who-hate-portals/","&#128241;","Trainerize alternatives for in-person coaches who hate portals (2026)","What Trainerize is genuinely great at, where a portal-first platform is the wrong shape for face-to-face coaching, and the seat-price math before you commit.")}
+{card("/blog/my-pt-hub-alternative-smaller-offline-yours/","&#127919;","My PT Hub alternative: smaller, offline, yours (2026)","My PT Hub read honestly from its own pricing page: what the all-in-one is genuinely great at, where it is the wrong shape for face-to-face coaching, and when one number &mdash; sessions left &mdash; deserves a smaller tool.")}
+{card("/blog/moving-from-spreadsheet-to-app-the-one-evening-routine/","&#128190;","Moving from spreadsheet to app: the one-evening routine (2026)","The 60&ndash;90 minute migration ritual: map the three columns that matter, count the truth with each client, enter the packs once, then retire the sheet for good.")}
 </div></div></section>''')
 
 page("/blog/how-many-sessions-left/","How many sessions does each client have left? | Client Session Tracker",
@@ -411,17 +430,172 @@ page("/blog/trainer-no-show-policy/","Your no-show policy is a bookkeeping probl
 </div></section>
 <section><div class="wrap"><div class="final grain"><h2>Write the rule down once</h2><p>Two lines, recorded in the same place sessions close. Enforcement becomes bookkeeping, and bookkeeping never raises its voice.</p><a class="btn" href="{STORE}">Download</a></div></div></section>''')
 
+# ============ tool: trainer rate calculator ============
+TOOL_PATH = "/tools/trainer-rate-calculator/"
+TOOL_HTML = r'''
+<style>
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:6px}
+@media(max-width:820px){.calc{grid-template-columns:1fr}}
+.panel{background:#fffdf9;border:1px solid #e8ded2;border-radius:16px;padding:18px}
+.panel h2{margin:0 0 12px;font:700 17px/1.3 Urbanist,Inter,sans-serif;color:#2b2320}
+.fld{margin:0 0 12px}
+.fld label{display:block;font:600 12.5px/1.4 Inter,sans-serif;color:#6b5d52;letter-spacing:.02em;text-transform:uppercase}
+.fld input,.fld select{width:100%;margin-top:5px;padding:10px 12px;border:1px solid #d9ccbc;border-radius:10px;background:#fff;font:500 15px/1.2 Inter,sans-serif;color:#2b2320}
+.fld input:focus,.fld select:focus{outline:2px solid #c98a5e;border-color:#c98a5e}
+.hint{font:400 12px/1.45 Inter,sans-serif;color:#8b7c6f;margin-top:4px}
+.res{background:#2b2320;color:#f7f1e8;border-radius:16px;padding:18px}
+.big{font:800 34px/1.05 Urbanist,Inter,sans-serif;color:#ffd9a8;margin:2px 0}
+.k{font:600 11.5px/1.4 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#b9a693}
+.line{border-top:1px solid #46392f;padding:11px 0}
+.line:first-child{border-top:0;padding-top:0}
+.gap{color:#ffb3a8}
+.ok{color:#a8e0b8}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.mini{padding:9px 14px;border-radius:10px;border:1px solid #d9ccbc;background:#fff;font:600 13.5px/1 Inter,sans-serif;color:#5a4a3e;cursor:pointer}
+.mini:hover{border-color:#c98a5e;color:#2b2320}
+.note{font:400 12.5px/1.5 Inter,sans-serif;color:#8b7c6f;margin-top:10px}
+pre.copy{background:#f6efe6;border:1px dashed #d9ccbc;border-radius:12px;padding:14px;font:400 13px/1.6 Inter,sans-serif;white-space:pre-wrap;color:#4a3d33}
+</style>
+
+<section class="hero grain"><div class="wrap narrow pagehead">
+<div class="crumb"><a href="/">Home</a> &rsaquo; Free tools</div>
+<div class="kicker">Free tool · nothing is uploaded</div>
+<h1>What should you actually charge per session?</h1>
+<p class="lede">Not what a blog post says, and not what you guessed in 2023. Two numbers: what your income math requires, and what your market pays. Take the higher one.</p>
+</div></section>
+
+<section><div class="wrap narrow">
+<div class="calc">
+<div class="panel">
+<h2>Your inputs</h2>
+<div class="fld"><label>Where you teach</label>
+<select id="tier"><option value="0">Small town / low cost area</option><option value="1" selected>Mid-size city</option><option value="2">Big city (US, UK, DE, AU)</option></select></div>
+<div class="fld"><label>What you coach</label>
+<select id="disc"><option value="pt" selected>Personal training (1-to-1)</option><option value="yoga">Yoga / Pilates private</option><option value="rehab">Rehab-adjacent / clinical</option><option value="nutri">Nutrition coaching</option><option value="online">Online coaching only</option></select></div>
+<div class="fld"><label>Take-home you need per year (after tax)</label><input id="need" type="number" inputmode="numeric" value="50000"><div class="hint">Your real target, not a fantasy. Currency-agnostic: it is the same unit you use for prices.</div></div>
+<div class="fld"><label>Teachable hours per week</label><input id="hrs" type="number" inputmode="numeric" value="25"><div class="hint">Hours you could actually deliver, not the hours you are open.</div></div>
+<div class="fld"><label>Utilisation (% of those hours paid)</label><input id="util" type="number" inputmode="numeric" value="75"><div class="hint">Gaps, cancellations, admin weeks. 60–75% is normal for solo coaches.</div></div>
+<div class="fld"><label>Direct cost per session (venue, travel)</label><input id="dcost" type="number" inputmode="numeric" value="10"></div>
+<div class="fld"><label>Fixed costs per year (insurance, software, certs)</label><input id="fcost" type="number" inputmode="numeric" value="1500"></div>
+<div class="fld"><label>Tax rate (%)</label><input id="tax" type="number" inputmode="numeric" value="22"></div>
+<div class="fld"><label>What you charge now (optional)</label><input id="now" type="number" inputmode="numeric" placeholder="leave blank if unsure"></div>
+<div class="btns"><button class="mini" id="go" style="background:#c98a5e;color:#fff;border-color:#c98a5e">Calculate</button><button class="mini" id="rst">Reset</button></div>
+</div>
+
+<div class="panel" style="padding:0;border:0;background:transparent">
+<div class="res">
+<div class="line"><div class="k">Break-even (covers costs, pays you nothing)</div><div class="big" id="r_be">—</div></div>
+<div class="line"><div class="k">Your income needs this rate</div><div class="big" id="r_need">—</div></div>
+<div class="line"><div class="k">Market band where you are</div><div class="big" id="r_mkt">—</div></div>
+<div class="line"><div class="k">Charge in this range</div><div class="big" id="r_rec">—</div></div>
+<div class="line"><div class="k">Sessions per week at that rate</div><div class="big" id="r_sess">—</div></div>
+<div class="line"><div class="k">If you charge the market top instead</div><div class="big" id="r_take">—</div></div>
+<div class="line" id="gapline" style="display:none"><div class="k">If you stay at your current price</div><div class="big" id="r_gap">—</div></div>
+</div>
+<div class="btns"><button class="mini" id="png">Save result card</button><button class="mini" id="cp">Copy wording for my rate card</button></div>
+<div class="note" id="note">The market band is a range of what solo coaches report charging in 2026, grouped by cost of area. It is a reference point, not a survey. Your costs and your calendar are yours — they are the part that is arithmetic.</div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap narrow prose">
+<h2>How the two numbers are built</h2>
+<p><strong>Break-even</strong> is your fixed costs divided by the paid sessions you can deliver in a year, plus the cost of each session. Below that line you are paying to work.</p>
+<p><strong>Your income-needed rate</strong> solves the other direction: the take-home you want, grossed back up for tax, spread over the paid sessions your calendar can honestly hold. Paid sessions = teachable hours × 52 × utilisation.</p>
+<p><strong>The market band</strong> is what coaches near you report charging. It tells you what a client will accept without a conversation. It does not tell you what you need — and those two numbers disagree more often than people admit.</p>
+<h3>Why the higher number is the right one</h3>
+<p>If your income-needed rate sits above the market band, the market is not the problem — your capacity is. Either you need more paid sessions from the same hours (tighter scheduling, fewer gaps, shorter admin), or you need to sell outcomes instead of hours: packs, small groups, a 12-week programme. The calculator will happily show you a rate nobody pays; the useful reaction is to change the shape of what you sell.</p>
+<p>If the market band sits above your income-needed rate, you are undercharging and the fix is a number, not more clients. Most solo coaches in that position add hours instead of price, then discover they have bought themselves a second job.</p>
+<h3>What to do with the answer this week</h3>
+<ol class="steps">
+<li>Set your rate at the low end of the recommended range and write it down where you can see it.</li>
+<li>Apply it to new enquiries only. Existing clients keep their price until their pack ends — that is the quiet version of a price rise, and it never causes a fight.</li>
+<li>Track the number of enquiries that mention price. Two in ten is normal; eight in ten means the band, not the number, is wrong for who you serve.</li>
+<li>After two full packs at the new rate, decide whether to move again.</li>
+</ol>
+<p style="margin-top:14px"><em>Related:</em> <a href="/blog/how-many-clients-can-one-personal-trainer-handle/">how many clients you can actually carry</a> &nbsp;&middot;&nbsp; <a href="/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/">pack, membership or pay-per-session</a> &nbsp;&middot;&nbsp; <a href="/features/business-view/">what your book earns</a></p>
+</div></section>
+
+<section><div class="wrap"><div class="final grain"><h2>Price is a number. Keeping score is a habit.</h2><p>Once the rate is set, the next question is whether the pack math holds. That part is bookkeeping, and bookkeeping is what this app does.</p><a class="btn" href="@@STORE@@">Download</a></div></div></section>
+
+<script>
+(function(){
+ var BAND={pt:[[35,55],[45,75],[60,110]],yoga:[[30,45],[40,65],[55,95]],rehab:[[50,75],[65,95],[85,140]],nutri:[[40,60],[55,85],[70,120]],online:[[30,50],[45,70],[60,100]]};
+ function v(id){var x=parseFloat(document.getElementById(id).value);return isNaN(x)?0:x;}
+ function money(n){return n>=1000?Math.round(n).toLocaleString('en-US'):Math.round(n*100)/100;}
+ function calc(){
+  var tier=parseInt(document.getElementById('tier').value,10);
+  var disc=document.getElementById('disc').value;
+  var need=v('need'), hrs=v('hrs'), util=v('util')/100, dcost=v('dcost'), fcost=v('fcost'), tax=v('tax')/100, now=v('now');
+  var paid=hrs*52*Math.max(util,0.05);
+  var be=(fcost/paid)+dcost;
+  var gross=(need/Math.max(1-tax,0.05))+fcost;
+  var needRate=(gross/paid)+dcost;
+  var band=BAND[disc][tier];
+  var lo=Math.max(needRate,band[0]), hi=Math.max(needRate*1.15,band[1]);
+  if(hi<lo) hi=lo*1.1;
+  document.getElementById('r_be').textContent=money(be);
+  document.getElementById('r_need').textContent=money(needRate);
+  document.getElementById('r_mkt').textContent=band[0]+' – '+band[1];
+  document.getElementById('r_rec').textContent=Math.round(lo)+' – '+Math.round(hi);
+  document.getElementById('r_sess').textContent=(lo>0?Math.round((gross/lo)/52*10)/10:'—')+' / week';
+  document.getElementById('r_take').textContent=Math.round(((band[1]-dcost)*paid*Math.max(1-tax,0.05)-fcost)/1000)+'k a year take-home';
+  var gl=document.getElementById('gapline');
+  if(now>0){
+   var diff=(lo-now)*paid;
+   gl.style.display='block';
+   var el=document.getElementById('r_gap');
+   el.textContent=(diff<0?'−':'')+Math.abs(Math.round(diff)).toLocaleString('en-US')+' per year';
+   el.className='big '+(diff<0?'gap':'ok');
+  } else gl.style.display='none';
+  window.__res={lo:Math.round(lo),hi:Math.round(hi),be:Math.round(be),need:Math.round(needRate),paid:Math.round(paid),band:band,disc:disc,tier:tier,now:now};
+  try{navigator.sendBeacon('https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname+'?calculated=1')+'&r='+encodeURIComponent(document.referrer||''));}catch(e){}
+ }
+ function card(){
+  var r=window.__res||{}; var c=document.createElement('canvas'); c.width=1000; c.height=560; var x=c.getContext('2d');
+  x.fillStyle='#2b2320'; x.fillRect(0,0,1000,560);
+  x.fillStyle='#b9a693'; x.font='600 26px Inter,sans-serif'; x.fillText('MY SESSION RATE', 60, 90);
+  x.fillStyle='#ffd9a8'; x.font='800 120px Urbanist,Inter,sans-serif'; x.fillText('$'+r.lo+' – $'+r.hi, 60, 220);
+  x.fillStyle='#f7f1e8'; x.font='500 30px Inter,sans-serif';
+  x.fillText('Break-even: $'+r.be+'   ·   Income needs: $'+r.need, 60, 300);
+  x.fillText('Market band here: $'+(r.band?r.band[0]+'–'+r.band[1]:'-'), 60, 350);
+  x.fillText('Paid sessions a year: '+r.paid, 60, 400);
+  x.fillStyle='#8b7c6f'; x.font='400 24px Inter,sans-serif'; x.fillText('sessions.haoapps.tech/tools/trainer-rate-calculator', 60, 480);
+  var a=document.createElement('a'); a.download='my-session-rate.png'; a.href=c.toDataURL('image/png'); a.click();
+ }
+ document.getElementById('go').addEventListener('click',calc);
+ document.getElementById('png').addEventListener('click',card);
+ document.getElementById('rst').addEventListener('click',function(){document.getElementById('tier').value='1';document.getElementById('disc').value='pt';['need','hrs','util','dcost','fcost','tax','now'].forEach(function(i){var e=document.getElementById(i);e.value={need:50000,hrs:25,util:75,dcost:10,fcost:1500,tax:22,now:''}[i];});document.getElementById('r_gap').textContent='—';calc();});
+ document.getElementById('cp').addEventListener('click',function(){
+  var r=window.__res||{lo:0,hi:0};
+  var txt='1-to-1 session: $'+r.lo+' – $'+r.hi+'\n10-session pack: $'+Math.round(r.lo*9.4)+' (two bonus sessions held for rescheduling)\nNew clients from '+new Date().getFullYear()+' at this rate. Existing packs keep their price until they end.';
+  if(navigator.clipboard){navigator.clipboard.writeText(txt);}else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}
+  document.getElementById('note').textContent='Copied. Paste it into your rate card, your booking message or your website.';
+ });
+ calc();
+})();
+</script>
+'''
+
+page(TOOL_PATH, "Trainer Rate Calculator: what your sessions should cost | Client Session Tracker",
+ "Free calculator. Two numbers: the rate your income math requires, and the market band where you teach. Nothing uploaded, no signup.",
+ TOOL_HTML.replace('@@STORE@@', STORE))
+
 # ============ QR + sitemap ============
 
-import segno
+try:
+    import segno
+except ImportError:
+    segno = None          # QR 图已存在仓库时允许跳过（系统 python 无 segno，asc-venv 有）
 os.makedirs(os.path.join(ROOT,"assets/qr"),exist_ok=True)
-for loc,S in i18n.L.items():
-    segno.make(S["store"],error="m").save(os.path.join(ROOT,"assets/qr",f"{loc}.png"),scale=6,border=2,dark="#2b2320",light="#ffffff")
+if segno:
+    for loc,S in i18n.L.items():
+        segno.make(S["store"],error="m").save(os.path.join(ROOT,"assets/qr",f"{loc}.png"),scale=6,border=2,dark="#2b2320",light="#ffffff")
 paths=[LANGREG.url(c) for c in LANGREG.CODES]+[
  "/session-pack-tracker/","/personal-trainer-scheduling-app/","/trainer-client-management-app/","/excel-alternative-for-trainers/",
  "/features/","/features/session-packs/","/features/week-calendar/","/features/recurring-sessions/","/features/business-view/","/features/no-client-app/",
  "/docs/","/docs/faq/","/docs/moving-from-excel/","/docs/delete-account/",
- "/blog/","/blog/how-many-sessions-left/","/blog/trainer-no-show-policy/"]
+ "/blog/","/blog/how-many-sessions-left/","/tools/trainer-rate-calculator/","/blog/trainer-no-show-policy/","/blog/how-many-clients-can-one-personal-trainer-handle/","/blog/how-to-track-personal-training-sessions-left/","/blog/personal-trainer-no-show-policy-that-clients-actually-accept/","/blog/recurring-personal-training-schedule/","/blog/ptminder-shutting-down/","/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/","/blog/24-hour-cancellation-rule-wording-templates-for-trainers/","/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/","/blog/booking-clients-without-a-booking-website/","/blog/striive-alternative-for-session-tracking/","/blog/when-to-ask-a-client-to-renew-their-package/","/blog/how-to-handle-makeup-sessions-without-losing-count/","/blog/personal-trainer-pricing-why-per-client-saas-fees-eat-your-margin/","/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/","/blog/personal-training-package-expiry-dates/","/blog/trainerize-alternatives-for-in-person-coaches-who-hate-portals/","/blog/my-pt-hub-alternative-smaller-offline-yours/","/blog/moving-from-spreadsheet-to-app-the-one-evening-routine/"]
 open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>2026-12-02</lastmod></url>" for p in paths)+"\n</urlset>\n")
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 print("sitemap+robots,",len(paths),"urls")
