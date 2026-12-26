@@ -9,7 +9,7 @@ L["en"] = {
  "desc":"Run your coaching business from one iPhone app. Track clients, session packs with remaining counts, weekly bookings and recurring sessions. Data stays on your devices via iCloud. No server, no login.",
  "nav_features":"Features","nav_blog":"Blog","nav_docs":"Docs","nav_download":"Download","nav_lang":"Language",
  "hero_h1":"The coach app that keeps clients, session packs and bookings in one place",
- "hero_sub":"You coach. The app keeps the books. Every client, every session pack with its remaining count, every booking on a weekly calendar — on your devices, through iCloud. No server, no login, nothing to pay a software company every month.",
+ "hero_sub":"You coach. The app keeps the books. Every client, every session pack with its remaining count, every booking on a weekly calendar — on your devices, through iCloud. No account required. Free to start, with optional Pro.",
  "hero_b":["Session packs that count down themselves","Two-tap booking on a weekly calendar","Recurring sessions for regular clients","A business view: low packs and renewals due"],
  "hero_note":"Free to download. iPhone and iPad.","hero_annot":"remaining sessions, always visible",
  "s2_h2":"Three jobs, done properly",
