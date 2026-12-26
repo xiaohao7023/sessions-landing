@@ -9,7 +9,8 @@ TERMS="https://xiaohao7023.github.io/trainerschedule-legal/terms.html"
 ROOT=os.path.dirname(os.path.abspath(__file__))
 
 # human-visitor-beacon
-BEACON_HTML = '''<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>'''
+BEACON_HTML = '''<!-- human-visitor-beacon -->
+<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>'''
 
 def head(title,desc,path,img="/assets/app-icon.png",hreflang=""):
     return f'''<!DOCTYPE html>
@@ -103,6 +104,7 @@ def home_html(loc):
     exp="".join(card(h,ic,ti,bd) for (h,ic),(ti,bd) in zip(zip(["/features/session-packs/","/session-pack-tracker/","/features/business-view/"],["&#9660;","&#128203;","&#9200;"]),S["exp_cards"]))
     more="".join(card(h,ic,ti,bd) for (h,ti,bd),ic in zip(S["more"],["&#127915;","&#128197;","&#128101;","&#128202;"]))
     bl="".join(f"<li>{x}</li>" for x in S["hero_b"]); lb="".join(f"<li>{x}</li>" for x in S["lock_b"]); bb="".join(f"<li>{x}</li>" for x in S["bk_b"])
+    tool_link='<p style="margin-top:14px"><a href="/tools/session-pack-calculator/">Try the free session pack calculator &rarr;</a></p>' if loc=="en" else ""
     return f'''
 <section class="hero grain"><div class="wrap hero-grid">
 <div><h1>{S["hero_h1"]}</h1>
@@ -123,7 +125,7 @@ def home_html(loc):
 </div></section>
 <section class="alt"><div class="wrap">
 <h2>{S["exp_h2"]}</h2><p class="lede">{S["exp_lede"]}</p>
-<div class="grid c3">{exp}</div></div></section>
+<div class="grid c3">{exp}</div>{tool_link}</div></section>
 <section><div class="wrap narrow">
 <h2>{S["bk_h2"]}</h2><p class="lede">{S["bk_lede"]}</p><ul class="plain">{bb}</ul>
 <p style="margin-top:18px"><a href="/docs/faq/">{S["bk_link"]} &rarr;</a></p></div></section>
@@ -186,7 +188,8 @@ kw("/session-pack-tracker/","Session pack tracker",
  [("/features/session-packs/","&#127915;","Session packs","Counts that update the moment a session is done."),
   ("/features/business-view/","&#128202;","Business view","Low packs and expiring-soon, counted for you."),
   ("/personal-trainer-scheduling-app/","&#128197;","Scheduling app","The calendar the packs plug into."),
-  ("/excel-alternative-for-trainers/","&#128200;","Ditch the spreadsheet","One client tonight, the rest by Friday.")],
+  ("/excel-alternative-for-trainers/","&#128200;","Ditch the spreadsheet","One client tonight, the rest by Friday."),
+  ("/tools/session-pack-calculator/","&#127915;","Free session pack calculator","Check remaining sessions and their value. No sign-up.")],
  "Count your first pack tonight",
  "Move your busiest client in. Enter the real remaining number. Complete the next session and watch it drop — that single loop is the whole pitch.",
  "Session pack tracker for personal trainers: remaining sessions, auto-counted",
@@ -411,7 +414,7 @@ page("/blog/how-many-sessions-left/","How many sessions does each client have le
 <h3>The loop that fixes it</h3><ol class="steps">
 <li><strong>One record per client,</strong> with the pack\'s real starting count entered once.</li><li><strong>Completing a session deducts immediately</strong> — same tap, same screen, no second place to update.</li><li><strong>Swaps and no-shows don\'t deduct</strong> — the state decides the math, so a moved Tuesday never becomes two sessions.</li><li><strong>Low counts surface themselves</strong> — the renewal talk starts from a list, not from a client\'s surprise.</li></ol>
 <p>That loop is the whole feature: <a href="/features/session-packs/">session packs that count themselves</a>. The payoff is not tidiness — it is that every renewal conversation now begins with an agreed number, and you get to spend the rest of it talking about the client\'s goals instead of your bookkeeping.</p>
-<p style="margin-top:14px"><em>Related:</em> <a href="/session-pack-tracker/">session pack tracker</a> &nbsp;&middot;&nbsp; <a href="/blog/trainer-no-show-policy/">your no-show policy</a> &nbsp;&middot;&nbsp; <a href="/docs/moving-from-excel/">moving from Excel</a></p>
+<p style="margin-top:14px"><em>Related:</em> <a href="/tools/session-pack-calculator/">free session pack calculator</a> &nbsp;&middot;&nbsp; <a href="/session-pack-tracker/">session pack tracker</a> &nbsp;&middot;&nbsp; <a href="/blog/trainer-no-show-policy/">your no-show policy</a> &nbsp;&middot;&nbsp; <a href="/docs/moving-from-excel/">moving from Excel</a></p>
 </div></section>
 <section><div class="wrap"><div class="final grain"><h2>Enter the real number once</h2><p>Your busiest client, their true remaining count, tonight. The next "how many left?" text gets a two-second answer.</p><a class="btn" href="{STORE}">Download</a></div></div></section>''')
 
@@ -585,6 +588,76 @@ page(TOOL_PATH, "Trainer Rate Calculator: what your sessions should cost | Clien
  "Free calculator. Two numbers: the rate your income math requires, and the market band where you teach. Nothing uploaded, no signup.",
  TOOL_HTML.replace('@@STORE@@', STORE))
 
+# ============ free session pack balance calculator ============
+PACK_TOOL_PATH = "/tools/session-pack-calculator/"
+PACK_TOOL_HTML = r'''
+<style>
+.pack-intro{padding:44px 0 20px}.pack-intro h1{max-width:19ch}.pack-intro .sub{margin-bottom:0}.pack-work{padding:28px 0 48px}.pack-grid{display:grid;gap:20px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.pack-panel{border:1px solid #e8ded2;border-radius:20px;background:#fffdf9;padding:24px;min-width:0}.pack-panel h2{font-size:23px;margin-bottom:18px}.pack-field{margin-bottom:16px}.pack-field label{display:block;font-weight:600;font-size:14px;margin-bottom:5px}.pack-field input,.pack-field select{font:inherit;width:100%;border:1px solid #d5c8bb;background:#fff;border-radius:10px;padding:12px;min-height:46px;color:#2b2320}.pack-field input:focus,.pack-field select:focus{outline:2px solid #e8551f;outline-offset:2px}.pack-row{display:grid;grid-template-columns:1fr 110px;gap:10px}.pack-action{border:0;cursor:pointer;font:inherit;display:block;width:100%;margin-top:20px}.pack-result{scroll-margin-top:82px;background:#2b2320;color:#f7f1e8;border:0}.pack-result h2{color:#f7f1e8}.pack-label{font-size:13px;color:#ceb9a8}.pack-big{font:800 clamp(44px,8vw,68px)/1.05 var(--display);color:#ffd9a8;margin:6px 0}.pack-sub{font-size:14px;color:#d6c8bb}.pack-bar{height:9px;background:#66564b;border-radius:99px;margin:20px 0;overflow:hidden}.pack-bar span{display:block;height:100%;background:#f0b999;border-radius:99px;width:40%}.pack-stat{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:14px 0;border-top:1px solid #594a40}.pack-stat strong{font-size:clamp(18px,4vw,21px);text-align:right;white-space:nowrap;flex-shrink:0;margin-left:auto;font-variant-numeric:tabular-nums;color:#fff}.pack-chip{display:inline-block;border-radius:99px;background:#604a34;color:#ffdfba;padding:5px 12px;font-size:13px;font-weight:600;margin-bottom:4px}.pack-error{color:#a0281d;font-size:13px;min-height:1.5em}.pack-note{font-size:13px;color:#73665a;margin-top:12px}.pack-export{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.pack-export button{padding:10px 12px;border:1px solid #bba394;background:#fff;color:#2b2320;border-radius:10px;font:600 14px var(--sans);cursor:pointer;min-height:44px}.pack-export button:disabled{opacity:.45;cursor:not-allowed}.pack-help{margin-top:16px}.pack-help summary{font-weight:600;cursor:pointer}.pack-help p{margin-top:8px}.pack-result[aria-busy=true] .pack-big,.pack-result[aria-busy=true] .pack-stat{opacity:.45}.pack-cta .btn{display:inline-block}.pack-cta{margin-top:24px}.pack-cta h3{margin-bottom:8px}.pack-cta p{margin-bottom:12px}.pack-export a:focus,.pack-export button:focus{outline:2px solid #e8551f;outline-offset:2px}.pack-faq h3{margin-top:24px}
+@media(max-width:720px){.pack-grid{grid-template-columns:1fr}.pack-intro{padding-top:28px}.pack-work{padding-top:18px}.pack-panel{padding:19px}.pack-row{grid-template-columns:minmax(0,1fr) 95px}.pack-intro h1{font-size:34px}}
+</style>
+<section class="hero grain pack-intro"><div class="wrap">
+<div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/session-pack-tracker/">Session packs</a> &rsaquo; Free calculator</div>
+<div class="kicker">Free tool for personal trainers</div>
+<h1>Personal training session pack calculator</h1>
+<p class="sub">Find out how many prepaid sessions a client has left, what those sessions are worth, and when it's time to discuss a renewal. No sign-up.</p>
+</div></section>
+<section class="pack-work"><div class="wrap">
+<div class="pack-grid">
+<form class="pack-panel" id="pack-form" novalidate>
+<h2>Enter the session pack</h2>
+<div class="pack-field"><label for="pack-size">Sessions purchased</label><input type="number" min="1" max="10000" step="1" id="pack-size" inputmode="numeric" value="10" required></div>
+<div class="pack-field"><label for="pack-used">Sessions completed</label><input type="number" min="0" max="10000" step="1" id="pack-used" inputmode="numeric" value="4" required></div>
+<div class="pack-field"><label for="pack-price">Total package price</label><div class="pack-row"><input type="number" min="0" max="10000000" step="0.01" id="pack-price" inputmode="decimal" value="500" required><select id="pack-currency" aria-label="Currency"><option>USD</option><option>GBP</option><option>EUR</option><option>CAD</option><option>AUD</option><option>BRL</option><option>INR</option><option>JPY</option></select></div></div>
+<p class="pack-note">The starting values are an example. Replace them with your client's real pack.</p>
+<p class="pack-error" id="pack-error" role="alert"></p>
+<button class="btn pack-action" type="submit">Calculate balance</button>
+<p class="pack-note">Calculations happen in your browser. We do not send your entered values to our server.</p>
+</form>
+<div><div class="pack-panel pack-result" id="pack-result" aria-live="polite">
+<h2>Pack balance</h2><div class="pack-chip" id="pack-status">Active pack</div>
+<div class="pack-label">Sessions remaining</div><div class="pack-big" id="pack-left">6</div><div class="pack-sub" id="pack-summary">4 of 10 sessions completed</div>
+<div class="pack-bar" role="progressbar" aria-label="Sessions completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40" id="pack-progress"><span id="pack-fill"></span></div>
+<div class="pack-stat"><span>Value of remaining sessions</span><strong id="pack-balance">$300.00</strong></div>
+<div class="pack-stat"><span>Price per session</span><strong id="pack-rate">$50.00</strong></div>
+<p class="pack-sub">An allocation of the package price, not a refund amount or outstanding invoice.</p>
+</div><div class="pack-export"><button type="button" id="pack-csv">Download CSV</button><button type="button" id="pack-reset">Reset example</button></div>
+<div class="pack-cta pack-panel"><h3>Stop counting sessions by hand</h3><p>Manage clients, prepaid packs and bookings together. Client Session Tracker updates remaining sessions when you complete a booking.</p><a class="btn" id="pack-app" href="@@STORE@@">Get the iPhone &amp; iPad app</a></div></div>
+</div>
+<details class="pack-help"><summary>How is the balance calculated?</summary><p>Remaining sessions = purchased sessions − completed sessions. Price per session = package price ÷ purchased sessions. Remaining value = package price × remaining sessions ÷ sessions purchased. Any discounts or adjustments should already be included in the total package price.</p></details>
+</div></section>
+<section class="alt"><div class="wrap narrow prose pack-faq"><h2>A simple way to track prepaid training sessions</h2><p>If a client pays $500 for ten personal training sessions and completes four, six sessions are left. Their unused portion of the package price is $300. Keep this balance current after each completed session.</p><h3>When should I ask a client to renew?</h3><p>Consider checking in when two or fewer sessions remain. Choose a timing that works for your client and your booking policy.</p><h3>How do I track multiple clients?</h3><p>Use a separate balance for each pack. For ongoing bookings, cancellations and session history, explore <a href="/session-pack-tracker/">Client Session Tracker's session pack management</a>.</p><h3>Can I calculate the rate for a new package?</h3><p>Yes. Enter the planned number of sessions and total price, with zero completed sessions. For a suggested hourly rate based on your costs, try the <a href="/tools/trainer-rate-calculator/">trainer rate calculator</a>.</p></div></section>
+<script>
+(function(){
+ const $=id=>document.getElementById(id);
+ const money=(value,currency)=>new Intl.NumberFormat('en-US',{style:'currency',currency}).format(value);
+ const event=(name)=>{if(location.hostname!=='sessions.haoapps.tech')return;try{navigator.sendBeacon('https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname+'?event='+name)+'&r='+encodeURIComponent(document.referrer||''));}catch(e){}};
+ let result=null;
+ function read(){
+  const fields=['pack-size','pack-used','pack-price'];
+  const [size,used,price]=fields.map(id=>$(id).value.trim()===''?NaN:Number($(id).value));
+  if(!Number.isInteger(size)||size<1||size>10000)throw Error('Enter a whole number of purchased sessions from 1 to 10,000.');
+  if(!Number.isInteger(used)||used<0||used>size)throw Error('Completed sessions must be a whole number from 0 to the number purchased.');
+  if(!Number.isFinite(price)||price<0||price>10000000||Math.abs(price*100-Math.round(price*100))>1e-6)throw Error('Enter a valid package price with up to two decimal places.');
+  return {size,used,price,currency:$('pack-currency').value,left:size-used,rate:price/size,balance:price*(size-used)/size};
+ }
+ function render(){
+  try{result=read();$('pack-error').textContent='';$('pack-result').removeAttribute('aria-busy');$('pack-csv').disabled=false;
+   const r=result,p=Math.round(100*r.used/r.size);$('pack-left').textContent=r.left;$('pack-summary').textContent=r.used+' of '+r.size+' sessions completed';$('pack-fill').style.width=p+'%';$('pack-progress').setAttribute('aria-valuenow',p);$('pack-status').textContent=r.left===0?'Pack complete':r.left<=2?'Renewal soon':'Active pack';$('pack-rate').textContent=money(r.rate,r.currency);$('pack-balance').textContent=money(r.balance,r.currency);return true;
+  }catch(e){result=null;$('pack-error').textContent=e.message;$('pack-csv').disabled=true;$('pack-result').removeAttribute('aria-busy');$('pack-left').textContent='—';$('pack-summary').textContent='Check the numbers above';$('pack-status').textContent='Check your inputs';$('pack-rate').textContent='—';$('pack-balance').textContent='—';$('pack-fill').style.width='0%';$('pack-progress').setAttribute('aria-valuenow',0);return false;}
+ }
+ $('pack-form').addEventListener('submit',e=>{e.preventDefault();if(render()){event('calculated');if(matchMedia('(max-width:720px)').matches)$('pack-result').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}});
+ $('pack-form').addEventListener('input',render);
+ $('pack-form').addEventListener('change',render);
+ $('pack-reset').addEventListener('click',()=>{$('pack-form').reset();render();});
+ $('pack-csv').addEventListener('click',()=>{if(!render())return;const r=result;const csv='Purchased,Completed,Remaining,Currency,Package price,Price per session,Remaining value\r\n'+[r.size,r.used,r.left,r.currency,r.price.toFixed(2),r.rate.toFixed(2),r.balance.toFixed(2)].join(',')+'\r\n';const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='session-pack-balance.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);event('export_csv');});
+ $('pack-app').addEventListener('click',()=>event('app_store_click'));
+ render();
+})();
+</script>'''
+page(PACK_TOOL_PATH, "Personal Training Session Pack Calculator | Free Session Balance Tool",
+ "Calculate remaining prepaid personal training sessions, per-session price and unused package value. Free online calculator with CSV export, no signup.",
+ PACK_TOOL_HTML.replace('@@STORE@@', STORE))
+
 # ============ QR + sitemap ============
 
 try:
@@ -599,7 +672,7 @@ paths=[LANGREG.url(c) for c in LANGREG.CODES]+[
  "/session-pack-tracker/","/personal-trainer-scheduling-app/","/trainer-client-management-app/","/excel-alternative-for-trainers/",
  "/features/","/features/session-packs/","/features/week-calendar/","/features/recurring-sessions/","/features/business-view/","/features/no-client-app/",
  "/docs/","/docs/faq/","/docs/moving-from-excel/","/docs/delete-account/",
- "/blog/","/blog/how-many-sessions-left/","/tools/trainer-rate-calculator/","/blog/trainer-no-show-policy/","/blog/how-many-clients-can-one-personal-trainer-handle/","/blog/how-to-track-personal-training-sessions-left/","/blog/personal-trainer-no-show-policy-that-clients-actually-accept/","/blog/recurring-personal-training-schedule/","/blog/ptminder-shutting-down/","/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/","/blog/24-hour-cancellation-rule-wording-templates-for-trainers/","/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/","/blog/booking-clients-without-a-booking-website/","/blog/striive-alternative-for-session-tracking/","/blog/when-to-ask-a-client-to-renew-their-package/","/blog/how-to-handle-makeup-sessions-without-losing-count/","/blog/personal-trainer-pricing-why-per-client-saas-fees-eat-your-margin/","/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/","/blog/personal-training-package-expiry-dates/","/blog/trainerize-alternatives-for-in-person-coaches-who-hate-portals/","/blog/my-pt-hub-alternative-smaller-offline-yours/","/blog/moving-from-spreadsheet-to-app-the-one-evening-routine/","/blog/how-to-price-a-personal-training-package/","/blog/personal-training-package-agreement-what-to-put-in-writing/","/blog/punch-card-vs-spreadsheet-vs-app-for-tracking-pt-sessions/","/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/"]
-open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>2026-12-02</lastmod></url>" for p in paths)+"\n</urlset>\n")
+ "/blog/","/blog/how-many-sessions-left/","/tools/trainer-rate-calculator/",PACK_TOOL_PATH,"/blog/trainer-no-show-policy/","/blog/how-many-clients-can-one-personal-trainer-handle/","/blog/how-to-track-personal-training-sessions-left/","/blog/personal-trainer-no-show-policy-that-clients-actually-accept/","/blog/recurring-personal-training-schedule/","/blog/ptminder-shutting-down/","/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/","/blog/24-hour-cancellation-rule-wording-templates-for-trainers/","/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/","/blog/booking-clients-without-a-booking-website/","/blog/striive-alternative-for-session-tracking/","/blog/when-to-ask-a-client-to-renew-their-package/","/blog/how-to-handle-makeup-sessions-without-losing-count/","/blog/personal-trainer-pricing-why-per-client-saas-fees-eat-your-margin/","/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/","/blog/personal-training-package-expiry-dates/","/blog/trainerize-alternatives-for-in-person-coaches-who-hate-portals/","/blog/my-pt-hub-alternative-smaller-offline-yours/","/blog/moving-from-spreadsheet-to-app-the-one-evening-routine/","/blog/how-to-price-a-personal-training-package/","/blog/personal-training-package-agreement-what-to-put-in-writing/","/blog/punch-card-vs-spreadsheet-vs-app-for-tracking-pt-sessions/","/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/"]
+open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>{'2026-12-26' if p==PACK_TOOL_PATH else '2026-12-02'}</lastmod></url>" for p in paths)+"\n</urlset>\n")
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 print("sitemap+robots,",len(paths),"urls")
