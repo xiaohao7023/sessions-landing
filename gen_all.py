@@ -70,6 +70,8 @@ def clean_desc(desc):
     return paras[0] if paras else desc[:240]
 
 STORE_US="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138"
+STORE_BR="https://apps.apple.com/br/app/agenda-do-personal-coach/id6766453138"
+PT_TEMPLATE_HOME='<section class="template-home" id="free-session-template"><div class="wrap narrow"><h2>Controle seus pacotes de aulas em uma planilha gratuita</h2><p>Registre aulas de vários alunos, acompanhe o saldo de cada pacote e veja quais precisam de renovação.</p><p style="margin-top:14px"><a href="/pt/planilha-controle-de-aulas-personal-trainer/">Baixar a planilha gratuita &rarr;</a></p></div></section>'
 PRIV="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html"
 MAIL="mailto:cst.coachtools@gmail.com"
 BASE="https://sessions.haoapps.tech"
@@ -85,6 +87,9 @@ def first_sentence(desc):
     return ""
 def gen_home(code, src_lc):
     m=META[src_lc]; sd=shot_dir(code); rtl=code in RTL
+    store=STORE_BR if code=="pt" else STORE_US
+    download_label="Baixar" if code=="pt" else "Download"
+    template_home=PT_TEMPLATE_HOME if code=="pt" else ""
     name=NAMES.get(code) or m["name"] or "Client Session Tracker"
     disp=name
     sub=m["subtitle"] or first_sentence(m["desc"]) or "Manage clients, sessions & packages in one app"
@@ -120,13 +125,14 @@ def gen_home(code, src_lc):
 <header class="nav"><div class="wrap nav-in">
 <a class="brand" href="/"><img src="/assets/app-icon.png" alt=""><span>{esc(disp)}</span></a>
 <div class="nav-links-m" style="display:flex;margin-left:auto"><details class="langsw"><summary>{esc(NATIVE.get(code,code))}</summary><select onchange="location.href=this.value">{lang_opts}</select></details></div>
-<a class="btn small" href="{STORE_US}">{esc("Download")}</a>
+<a class="btn small" href="{store}">{esc(download_label)}</a>
 </div></header>
 <section class="hero grain"><div class="wrap hero-grid">
 <div><h1>{esc(disp)}</h1><p class="sub">{esc(lede)}</p>
-<div class="cta-row"><a class="btn" href="{STORE_US}">Download</a><span class="cta-note">iPhone · iPad · Mac</span></div></div>
+<div class="cta-row"><a class="btn" href="{store}">{esc(download_label)}</a><span class="cta-note">iPhone · iPad · Mac</span></div></div>
 <div>{hero_imgs}</div>
 </div></section>
+{template_home}
 <section><div class="wrap"><div class="grid c3">{feat_html}</div></div></section>
 {'<section class="alt grain"><div class="wrap"><div class="shotrow">'+strip+'</div></div></section>' if strip else ''}
 <footer><div class="wrap"><div class="f-bottom"><span>© 2026 Xiaohao Huang</span><span><a href="{PRIV}">Privacy</a> · <a href="{MAIL}">Support</a></span></div></div></footer>

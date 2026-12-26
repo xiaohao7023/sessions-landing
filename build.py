@@ -7,6 +7,9 @@ MAIL="mailto:cst.coachtools@gmail.com"
 PRIV="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html"
 TERMS="https://xiaohao7023.github.io/trainerschedule-legal/terms.html"
 ROOT=os.path.dirname(os.path.abspath(__file__))
+# Optional scoped output for additive updates. A normal build still generates every page.
+BUILD_TARGETS={p for p in os.environ.get("CST_BUILD_TARGETS","").split(",") if p}
+def write_target(path): return not BUILD_TARGETS or path in BUILD_TARGETS
 
 # human-visitor-beacon
 BEACON_HTML = '''<!-- human-visitor-beacon -->
@@ -71,6 +74,7 @@ def footer(S=None):
 def card(href,ico,title,body):
     return f'<a class="card" href="{href}" style="color:inherit;text-decoration:none"><span class="ico">{ico}</span><h3>{title}</h3><p>{body}</p></a>'
 def page(path,title,desc,body,extra=""):
+    if not write_target(path): return
     html=head(title,desc,path)+extra+NAV+body+footer()
     out=os.path.join(ROOT,"index.html") if path=="/" else os.path.join(ROOT,path.strip("/"),"index.html")
     os.makedirs(os.path.dirname(out),exist_ok=True)
@@ -104,7 +108,7 @@ def home_html(loc):
     exp="".join(card(h,ic,ti,bd) for (h,ic),(ti,bd) in zip(zip(["/features/session-packs/","/session-pack-tracker/","/features/business-view/"],["&#9660;","&#128203;","&#9200;"]),S["exp_cards"]))
     more="".join(card(h,ic,ti,bd) for (h,ti,bd),ic in zip(S["more"],["&#127915;","&#128197;","&#128101;","&#128202;"]))
     bl="".join(f"<li>{x}</li>" for x in S["hero_b"]); lb="".join(f"<li>{x}</li>" for x in S["lock_b"]); bb="".join(f"<li>{x}</li>" for x in S["bk_b"])
-    tool_link='<p style="margin-top:14px"><a href="/tools/session-pack-calculator/">Try the free session pack calculator &rarr;</a></p>' if loc=="en" else ""
+    tool_link='<p style="margin-top:14px"><a href="/tools/session-pack-calculator/">Try the free session pack calculator &rarr;</a> &nbsp;&middot;&nbsp; <a href="/templates/personal-trainer-session-log/">Free client session log spreadsheet &rarr;</a></p>' if loc=="en" else ""
     return f'''
 <section class="hero grain"><div class="wrap hero-grid">
 <div><h1>{S["hero_h1"]}</h1>
@@ -142,6 +146,7 @@ def home_html(loc):
 def home_page(loc):
     S=i18n.L[loc]
     path="/" if loc=="en" else f"/{loc}/"
+    if not write_target(path): return
     alts=LANGREG.hreflang_block(BASE)
     html=head(S["title"],S["desc"],path,img=shot(loc,3),hreflang=alts)+nav_i18n(S,loc)+home_html(loc)+footer(S)
     out=os.path.join(ROOT,"index.html") if loc=="en" else os.path.join(ROOT,loc,"index.html")
@@ -189,7 +194,8 @@ kw("/session-pack-tracker/","Session pack tracker",
   ("/features/business-view/","&#128202;","Business view","Low packs and expiring-soon, counted for you."),
   ("/personal-trainer-scheduling-app/","&#128197;","Scheduling app","The calendar the packs plug into."),
   ("/excel-alternative-for-trainers/","&#128200;","Ditch the spreadsheet","One client tonight, the rest by Friday."),
-  ("/tools/session-pack-calculator/","&#127915;","Free session pack calculator","Check remaining sessions and their value. No sign-up.")],
+  ("/tools/session-pack-calculator/","&#127915;","Free session pack calculator","Check remaining sessions and their value. No sign-up."),
+  ("/templates/personal-trainer-session-log/","&#128203;","Free client session log spreadsheet","Track multiple clients with a downloadable workbook.")],
  "Count your first pack tonight",
  "Move your busiest client in. Enter the real remaining number. Complete the next session and watch it drop — that single loop is the whole pitch.",
  "Session pack tracker for personal trainers: remaining sessions, auto-counted",
@@ -243,7 +249,8 @@ kw("/excel-alternative-for-trainers/","Excel alternative",
  [("/session-pack-tracker/","&#127915;","Session packs","The count that stopped needing you."),
   ("/trainer-client-management-app/","&#128101;","Client management","The roster, alive."),
   ("/features/week-calendar/","&#128197;","Week calendar","The grid, without cells."),
-  ("/docs/moving-from-excel/","&#128200;","Migration guide","The full one-evening routine.")],
+  ("/docs/moving-from-excel/","&#128200;","Migration guide","The full one-evening routine."),
+  ("/templates/personal-trainer-session-log/","&#128203;","Free client session log spreadsheet","Use Excel to log completed sessions and renewals.")],
  "Three clients tonight, the rest by Friday",
  "The spreadsheet dies the day the app turns out to be more current than it was. Usually that is day four.",
  "Excel alternative for personal trainers: sessions and packs that update themselves",
@@ -625,7 +632,7 @@ PACK_TOOL_HTML = r'''
 </div>
 <details class="pack-help"><summary>How is the balance calculated?</summary><p>Remaining sessions = purchased sessions − completed sessions. Price per session = package price ÷ purchased sessions. Remaining value = package price × remaining sessions ÷ sessions purchased. Any discounts or adjustments should already be included in the total package price.</p></details>
 </div></section>
-<section class="alt"><div class="wrap narrow prose pack-faq"><h2>A simple way to track prepaid training sessions</h2><p>If a client pays $500 for ten personal training sessions and completes four, six sessions are left. Their unused portion of the package price is $300. Keep this balance current after each completed session.</p><h3>When should I ask a client to renew?</h3><p>Consider checking in when two or fewer sessions remain. Choose a timing that works for your client and your booking policy.</p><h3>How do I track multiple clients?</h3><p>Use a separate balance for each pack. For ongoing bookings, cancellations and session history, explore <a href="/session-pack-tracker/">Client Session Tracker's session pack management</a>.</p><h3>Can I calculate the rate for a new package?</h3><p>Yes. Enter the planned number of sessions and total price, with zero completed sessions. For a suggested hourly rate based on your costs, try the <a href="/tools/trainer-rate-calculator/">trainer rate calculator</a>.</p></div></section>
+<section class="alt"><div class="wrap narrow prose pack-faq"><h2>A simple way to track prepaid training sessions</h2><p>If a client pays $500 for ten personal training sessions and completes four, six sessions are left. Their unused portion of the package price is $300. Keep this balance current after each completed session.</p><h3>When should I ask a client to renew?</h3><p>Consider checking in when two or fewer sessions remain. Choose a timing that works for your client and your booking policy.</p><h3>How do I track multiple clients?</h3><p>Use a separate balance for each pack. For a downloadable multi-client ledger, use the <a href="/templates/personal-trainer-session-log/">free session log spreadsheet</a>. For ongoing bookings, cancellations and session history, explore <a href="/session-pack-tracker/">Client Session Tracker's session pack management</a>.</p><h3>Can I calculate the rate for a new package?</h3><p>Yes. Enter the planned number of sessions and total price, with zero completed sessions. For a suggested hourly rate based on your costs, try the <a href="/tools/trainer-rate-calculator/">trainer rate calculator</a>.</p></div></section>
 <script>
 (function(){
  const $=id=>document.getElementById(id);
@@ -658,6 +665,196 @@ page(PACK_TOOL_PATH, "Personal Training Session Pack Calculator | Free Session B
  "Calculate remaining prepaid personal training sessions, per-session price and unused package value. Free online calculator with CSV export, no signup.",
  PACK_TOOL_HTML.replace('@@STORE@@', STORE))
 
+# ============ US / Brazil: original downloadable client ledger ============
+
+TEMPLATE_EN_PATH="/templates/personal-trainer-session-log/"
+TEMPLATE_BR_PATH="/pt/planilha-controle-de-aulas-personal-trainer/"
+STORE_BR="https://apps.apple.com/br/app/agenda-do-personal-coach/id6766453138"
+TEMPLATE_HOME_BR='<section class="template-home" id="free-session-template"><div class="wrap narrow"><h2>Controle seus pacotes de aulas em uma planilha gratuita</h2><p>Registre aulas de vários alunos, acompanhe o saldo de cada pacote e veja quais precisam de renovação.</p><p style="margin-top:14px"><a href="/pt/planilha-controle-de-aulas-personal-trainer/">Baixar a planilha gratuita &rarr;</a></p></div></section>\n'
+
+TEMPLATE_COPY={
+    "en":{
+        "path":TEMPLATE_EN_PATH,"other":TEMPLATE_BR_PATH,"locale":"en-US","home":"/",
+        "brand":"Client Session Tracker","store":STORE,"lang_switch":"Português (Brasil)",
+        "title":"Free Personal Trainer Client Session Log Spreadsheet (Excel)",
+        "desc":"Download an original free Excel session log for personal trainers. Track multiple clients' prepaid packs, completed sessions, remaining credits and renewal flags.",
+        "kicker":"FREE EXCEL TEMPLATE · ENGLISH (US)",
+        "headline":"Track every client and every prepaid session.",
+        "intro":"One workbook for your whole roster. Log completed sessions, see each package balance and spot who is ready to renew — without signing up.",
+        "blank":"Download blank workbook (.xlsx)","example":"Download filled example (.xlsx)",
+        "download_note":"Free · 100 packages · 500 session records · USD",
+        "fname":"personal-trainer-session-log-en-us",
+        "preview":"WORKBOOK PREVIEW • FICTIONAL CLIENTS",
+        "tablehead":["Client","Purchased","Used","Left","Review"],
+        "rows":[["Alex","10","5","5","Active"],["Sam","5","3","2","Renew soon"],["Jamie","8","1","7","Active"]],
+        "preview_note":"Example values are fictional; actual formulas update when you log a session.",
+        "how":"Three steps, one workbook",
+        "steps":[("1. Add prepaid packages","Use a unique package ID (letters, numbers and hyphens), client nickname, credits, purchase date, expiry date and price."),
+                 ("2. Record each session","Select the package and status. Completed and an explicitly charged no-show use one credit. Scheduled, cancelled, free or non-charged no-shows use none. Mark a no-show as charged only when your own agreed policy calls for it."),
+                 ("3. See the balance","The Packages sheet sums credits across the log, calculates remaining value and marks low or expiring packages for review.")],
+        "limits_title":"What is included",
+        "limits":"Two usable worksheets plus instructions: Packages, Session log, and Start here. Each workbook supports 100 packages and 500 session entries, with USD and US-style dates. No macros or login. Your file stays wherever you choose to save it.",
+        "notes_title":"A clear credit policy",
+        "notes":"For prepaid packages consuming one credit per billable attendance; this is not a non-package trial or variable-credit tracker. For group lessons, use one row for each participant. Update the existing scheduled row to its new status instead of making a duplicate. Use a fresh package ID for each renewal. Review dates before purchase or after expiry according to your agreed terms; the workbook does not decide contractual billing. A negative balance is flagged for review, never hidden or rounded to zero in the credit count. Remaining value is the unused share of the package price, not a refund or invoice.",
+        "cta_title":"When the spreadsheet starts slowing you down",
+        "cta":"Use Client Session Tracker to manage your roster, session packs, recurring bookings and payments from your iPhone or iPad. Log a completed session to keep its remaining balance current. Optional Apple Calendar integration is available in Settings.",
+        "app_button":"Get Client Session Tracker","trust":"Free to download · In-app purchases available",
+        "resources":"Other resources: <a href='/tools/session-pack-calculator/'>Session pack balance calculator</a> · <a href='/excel-alternative-for-trainers/'>Moving from Excel</a>",
+        "privacy":"Privacy","terms":"Terms","support":"Support","home_label":"Home",
+    },
+    "pt":{
+        "path":TEMPLATE_BR_PATH,"other":TEMPLATE_EN_PATH,"locale":"pt-BR","home":"/pt/",
+        "brand":"Agenda do Personal: Coach","store":STORE_BR,"lang_switch":"English (US)",
+        "title":"Planilha grátis de controle de aulas e pacotes para personal trainer (Excel)",
+        "desc":"Baixe uma planilha grátis de controle de aulas para personal trainer. Gerencie vários alunos, pacotes pré-pagos, aulas realizadas, saldo e renovação.",
+        "kicker":"PLANILHA GRÁTIS · PORTUGUÊS (BRASIL)",
+        "headline":"Controle as aulas e os pacotes de todos os seus alunos.",
+        "intro":"Uma planilha para organizar sua carteira de alunos. Registre aulas realizadas, acompanhe o saldo de cada pacote e identifique a hora de renovar — sem cadastro.",
+        "blank":"Baixar planilha em branco (.xlsx)","example":"Baixar exemplo preenchido (.xlsx)",
+        "download_note":"Grátis · 100 pacotes · 500 registros de aulas · BRL (R$)",
+        "fname":"personal-trainer-session-log-pt-br",
+        "preview":"PRÉVIA DA PLANILHA • ALUNOS FICTÍCIOS",
+        "tablehead":["Aluno","Contratadas","Usadas","Saldo","Status"],
+        "rows":[["Ana","10","5","5","Ativo"],["Bruno","5","3","2","Renovar"],["Camila","8","1","7","Ativo"]],
+        "preview_note":"Dados fictícios. As fórmulas se atualizam quando você registra uma aula.",
+        "how":"Três passos, uma planilha",
+        "steps":[("1. Cadastre os pacotes","Use um ID único (letras, números e hífens), apelido do aluno, quantidade de aulas, data de compra, validade e valor pago."),
+                 ("2. Registre cada aula","Escolha o pacote e o status. Realizada ou Falta cobrada descontam um crédito. Agendada, Cancelada, Cortesia e Falta sem cobrança não descontam. Defina a falta como cobrada apenas quando sua política combinada com o aluno permitir."),
+                 ("3. Confira o saldo","A aba Pacotes soma aulas usadas, calcula saldo e valor restante e sinaliza pacotes que precisam de revisão.")],
+        "limits_title":"O que está incluído",
+        "limits":"Três abas: Comece aqui, Pacotes e Registro de sessões. Capacidade para 100 pacotes e 500 registros de aulas, em reais (BRL) e datas no formato brasileiro. Sem macros e sem cadastro. O arquivo fica onde você o salvar.",
+        "notes_title":"Uma regra clara para o saldo",
+        "notes":"Para pacotes pré-pagos que descontam um crédito por aula cobrada; não abrange aulas avulsas experimentais nem descontos de créditos variáveis. Em aulas em grupo, use uma linha por aluno. Atualize o status do agendamento na linha existente, sem duplicar o registro. Na renovação, crie um novo ID. Revise datas anteriores à compra ou posteriores à validade conforme seu acordo; a planilha não decide cobranças contratuais. Um saldo negativo é sinalizado para revisão, sem ocultar o excesso. O valor restante representa a parte não utilizada do pacote; não é uma cobrança nem um reembolso.",
+        "cta_title":"Quando manter a planilha começa a tomar seu tempo",
+        "cta":"Com Agenda do Personal, organize alunos, pacotes, horários recorrentes e pagamentos pelo iPhone ou iPad. Registre cada aula realizada para manter o saldo atualizado. Ative a integração opcional com o Calendário da Apple nos ajustes.",
+        "app_button":"Baixar Agenda do Personal","trust":"Download gratuito · Compras dentro do app",
+        "resources":"Veja também: <a href='/pt/'>Agenda do Personal: Coach</a>",
+        "privacy":"Privacidade","terms":"Termos de uso","support":"Suporte","home_label":"Início",
+    },
+}
+TEMPLATE_STYLE='''<style>
+.template-hero {padding:56px 0 42px}
+.template-hero .hero-grid {gap:34px}
+.template-hero .cta-row {align-items:stretch;gap:10px;flex-direction:column;max-width:376px}
+.template-hero .cta-row .btn {display:block;text-align:center;white-space:normal;}
+.template-hero .btn:not(.ghost),.final .btn:not(.ghost){background:#c2410c}
+.template-hero .btn.ghost{color:#c2410c!important;border-color:#c2410c}
+.template-hero .kicker{color:#c2410c}
+.final .cta-row{justify-content:center}
+.final .cta-note{color:#cfd3ff}
+.template-hero .cta-note {display:block;margin-top:12px}
+.template-preview {background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 28px rgba(43,35,32,.08);min-width:0}
+.template-preview .label {font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--ink);margin-bottom:16px}
+.template-preview table {width:100%;border-collapse:collapse;font-size:12px;table-layout:auto}
+.template-preview th,.template-preview td {padding:10px 5px;text-align:right;vertical-align:middle;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.template-preview th:first-child,.template-preview td:first-child {text-align:left}
+.template-preview th {font-weight:700;color:var(--navy);font-size:11px}
+.template-preview td:last-child {color:#247650;font-weight:650}
+.template-preview tr:nth-child(2) td:last-child {color:#985523}
+.template-preview .caption {margin-top:14px;color:#6b625b;font-size:12px;line-height:1.55}
+.template-step {padding:22px;border:1px solid var(--line);border-radius:16px;background:white}
+.template-step h3 {font-size:18px;margin-bottom:10px;color:var(--navy)}
+.template-footer {padding:26px 0;border-top:1px solid var(--line);font-size:13px}
+.template-footer .wrap {display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.template-nav {position:static!important}
+.template-nav .nav-in {gap:12px;min-height:64px;height:auto;padding-top:10px;padding-bottom:10px}
+.template-nav .brand {min-width:0;font-size:15px;line-height:1.2}
+.template-nav .brand span {overflow-wrap:break-word}
+.template-nav .lang-link {white-space:nowrap;font-size:13px}
+@media(max-width:390px){.template-preview {padding:12px}.template-preview th,.template-preview td {padding:8px 3px;font-size:10px}.template-nav .brand {font-size:13px}.template-hero {padding-top:38px}}
+</style>'''
+# No referrer, input, user ID, email, workbook data or third-party fonts in new page telemetry.
+TEMPLATE_TRACKER='''<script>
+(function(){
+ if(location.hostname!=="sessions.haoapps.tech")return;
+ function record(event){
+   try{
+     const url="https://hit.haoapps.tech/c?h="+encodeURIComponent(location.hostname)+"&p="+encodeURIComponent(location.pathname+"?event="+event);
+     if(navigator.sendBeacon){navigator.sendBeacon(url);}else{new Image().src=url;}
+   }catch(e){}
+ }
+ record("template_view");
+ document.addEventListener("click",function(e){
+   const target=e.target.closest("[data-template-event]");
+   if(target){record(target.getAttribute("data-template-event"));}
+ });
+})();
+</script>'''
+
+def template_page(lang):
+    d=TEMPLATE_COPY[lang]
+    if not write_target(d["path"]): return
+    alts=(f'<link rel="alternate" hreflang="en-US" href="{BASE}{TEMPLATE_EN_PATH}">\n'
+          f'<link rel="alternate" hreflang="pt-BR" href="{BASE}{TEMPLATE_BR_PATH}">\n'
+          f'<link rel="alternate" hreflang="x-default" href="{BASE}{TEMPLATE_EN_PATH}">')
+    h=head(d['title'],d['desc'],d['path'],hreflang=alts).replace('<html lang="en">',f'<html lang="{d["locale"]}">')
+    # New pages don't pass website referrer to the aggregate hit endpoint or third-party fonts.
+    h=h.replace(BEACON_HTML,"")
+    h='\n'.join(line for line in h.split('\n') if "fonts.googleapis.com" not in line)
+    h=h.replace("<head>","<head>\n<meta name=\"referrer\" content=\"no-referrer\">")
+    table_head="".join(f"<th scope='col'>{t}</th>" for t in d['tablehead'])
+    table_rows="".join("<tr>"+"".join(f"<td>{v}</td>" for v in row)+"</tr>" for row in d['rows'])
+    step_cards="".join(f'<article class="template-step"><h3>{t}</h3><p>{b}</p></article>' for t,b in d['steps'])
+    blank=f'/assets/templates/{d["fname"]}.xlsx'
+    example=f'/assets/templates/{d["fname"]}-example.xlsx'
+    body=f'''<body id="main">
+<header class="nav template-nav"><div class="wrap nav-in">
+<a class="brand" href="{d["home"]}"><img src="/assets/app-icon.png" alt=""><span>{d["brand"]}</span></a>
+<a class="lang-link" href="{d["other"]}" hreflang="{'pt-BR' if lang=='en' else 'en-US'}">{d["lang_switch"]} &rarr;</a>
+</div></header>
+<main>
+<section class="hero grain template-hero"><div class="wrap hero-grid">
+<div><div class="kicker">{d["kicker"]}</div><h1>{d["headline"]}</h1><p class="sub">{d["intro"]}</p>
+<div class="cta-row">
+<a class="btn" href="{blank}" download data-template-event="template_download_blank">{d["blank"]}</a>
+<a class="btn ghost" href="{example}" download data-template-event="template_download_example">{d["example"]}</a>
+</div><span class="cta-note">{d["download_note"]}</span></div>
+<div class="template-preview" aria-label="{d["preview"]}"><div class="label">{d["preview"]}</div>
+<table><thead><tr>{table_head}</tr></thead><tbody>{table_rows}</tbody></table>
+<p class="caption">{d["preview_note"]}</p></div>
+</div></section>
+<section><div class="wrap">
+<h2>{d["how"]}</h2><div class="grid c3">{step_cards}</div></div></section>
+<section class="alt"><div class="wrap narrow prose">
+<h2>{d["limits_title"]}</h2><p>{d["limits"]}</p><h3>{d["notes_title"]}</h3><p>{d["notes"]}</p>
+<p style="margin-top:16px">{d["resources"]}</p></div></section>
+<section><div class="wrap"><div class="final grain"><h2>{d["cta_title"]}</h2><p>{d["cta"]}</p>
+<div class="cta-row"><a class="btn" href="{d["store"]}" data-template-event="template_store_click">{d["app_button"]}</a><span class="cta-note">{d["trust"]}</span></div>
+</div></div></section>
+</main>
+<footer class="template-footer"><div class="wrap"><span>&copy; 2026 Xiaohao Huang</span><span><a href="{PRIV}">{d["privacy"]}</a> · <a href="{TERMS}">{d["terms"]}</a> · <a href="{MAIL}">{d["support"]}</a></span></div></footer>
+{TEMPLATE_TRACKER}</body></html>'''
+    html=h.replace("</head>",TEMPLATE_STYLE+"</head>")+body
+    out=os.path.join(ROOT,d["path"].strip("/"),"index.html")
+    os.makedirs(os.path.dirname(out),exist_ok=True)
+    open(out,"w",encoding="utf-8").write(html)
+    print("wrote",out,len(html))
+
+for _template_lang in ("en","pt"):
+    template_page(_template_lang)
+
+def sync_portuguese_entry():
+    """Idempotently correct the pre-existing generated pt home in the current checkout.
+    gen_all.py's per-locale source also contains the same BR-only links for future rebuilds.
+    The old generator consumes a private local metadata export; keep all non-PT homes intact.
+    """
+    if not write_target("/pt/"): return
+    pt=os.path.join(ROOT,"pt/index.html")
+    if not os.path.isfile(pt):
+        return
+    s=open(pt,encoding="utf-8").read()
+    # Replace only this locale's exact existing Apple product CTA.
+    s=s.replace(STORE,STORE_BR)
+    s=s.replace(f'href="{STORE_BR}">Download</a>',f'href="{STORE_BR}">Baixar</a>')
+    if 'id="free-session-template"' not in s:
+        anchor='<section><div class="wrap"><div class="grid c3">'
+        if s.count(anchor)!=1: raise RuntimeError("Portuguese home template anchor changed; inspect before building")
+        s=s.replace(anchor,TEMPLATE_HOME_BR+anchor,1)
+    open(pt,"w",encoding="utf-8").write(s)
+
+sync_portuguese_entry()
+
+
 # ============ QR + sitemap ============
 
 try:
@@ -665,14 +862,14 @@ try:
 except ImportError:
     segno = None          # QR 图已存在仓库时允许跳过（系统 python 无 segno，asc-venv 有）
 os.makedirs(os.path.join(ROOT,"assets/qr"),exist_ok=True)
-if segno:
+if segno and not BUILD_TARGETS:
     for loc,S in i18n.L.items():
         segno.make(S["store"],error="m").save(os.path.join(ROOT,"assets/qr",f"{loc}.png"),scale=6,border=2,dark="#2b2320",light="#ffffff")
 paths=[LANGREG.url(c) for c in LANGREG.CODES]+[
  "/session-pack-tracker/","/personal-trainer-scheduling-app/","/trainer-client-management-app/","/excel-alternative-for-trainers/",
  "/features/","/features/session-packs/","/features/week-calendar/","/features/recurring-sessions/","/features/business-view/","/features/no-client-app/",
  "/docs/","/docs/faq/","/docs/moving-from-excel/","/docs/delete-account/",
- "/blog/","/blog/how-many-sessions-left/","/tools/trainer-rate-calculator/",PACK_TOOL_PATH,"/blog/trainer-no-show-policy/","/blog/how-many-clients-can-one-personal-trainer-handle/","/blog/how-to-track-personal-training-sessions-left/","/blog/personal-trainer-no-show-policy-that-clients-actually-accept/","/blog/recurring-personal-training-schedule/","/blog/ptminder-shutting-down/","/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/","/blog/24-hour-cancellation-rule-wording-templates-for-trainers/","/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/","/blog/booking-clients-without-a-booking-website/","/blog/striive-alternative-for-session-tracking/","/blog/when-to-ask-a-client-to-renew-their-package/","/blog/how-to-handle-makeup-sessions-without-losing-count/","/blog/personal-trainer-pricing-why-per-client-saas-fees-eat-your-margin/","/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/","/blog/personal-training-package-expiry-dates/","/blog/trainerize-alternatives-for-in-person-coaches-who-hate-portals/","/blog/my-pt-hub-alternative-smaller-offline-yours/","/blog/moving-from-spreadsheet-to-app-the-one-evening-routine/","/blog/how-to-price-a-personal-training-package/","/blog/personal-training-package-agreement-what-to-put-in-writing/","/blog/punch-card-vs-spreadsheet-vs-app-for-tracking-pt-sessions/","/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/"]
-open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>{'2026-12-26' if p==PACK_TOOL_PATH else '2026-12-02'}</lastmod></url>" for p in paths)+"\n</urlset>\n")
+ "/blog/","/blog/how-many-sessions-left/","/tools/trainer-rate-calculator/",PACK_TOOL_PATH,TEMPLATE_EN_PATH,TEMPLATE_BR_PATH,"/blog/trainer-no-show-policy/","/blog/how-many-clients-can-one-personal-trainer-handle/","/blog/how-to-track-personal-training-sessions-left/","/blog/personal-trainer-no-show-policy-that-clients-actually-accept/","/blog/recurring-personal-training-schedule/","/blog/ptminder-shutting-down/","/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/","/blog/24-hour-cancellation-rule-wording-templates-for-trainers/","/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/","/blog/booking-clients-without-a-booking-website/","/blog/striive-alternative-for-session-tracking/","/blog/when-to-ask-a-client-to-renew-their-package/","/blog/how-to-handle-makeup-sessions-without-losing-count/","/blog/personal-trainer-pricing-why-per-client-saas-fees-eat-your-margin/","/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/","/blog/personal-training-package-expiry-dates/","/blog/trainerize-alternatives-for-in-person-coaches-who-hate-portals/","/blog/my-pt-hub-alternative-smaller-offline-yours/","/blog/moving-from-spreadsheet-to-app-the-one-evening-routine/","/blog/how-to-price-a-personal-training-package/","/blog/personal-training-package-agreement-what-to-put-in-writing/","/blog/punch-card-vs-spreadsheet-vs-app-for-tracking-pt-sessions/","/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/"]
+open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>{'2026-12-26' if p in (PACK_TOOL_PATH,TEMPLATE_EN_PATH,TEMPLATE_BR_PATH,'/','/pt/','/session-pack-tracker/','/excel-alternative-for-trainers/') else '2026-12-02'}</lastmod></url>" for p in paths)+"\n</urlset>\n")
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 print("sitemap+robots,",len(paths),"urls")
