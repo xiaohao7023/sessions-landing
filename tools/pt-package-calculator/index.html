@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PT Package Calculator: how many sessions to sell (and for how long) | Client Session Tracker</title>
+<meta name="description" content="Free calculator. Frequency x goal block gives the pack size, price, real per-session rate and expiry window. Nothing uploaded, no signup.">
+<link rel="canonical" href="https://sessions.haoapps.tech/tools/pt-package-calculator/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="PT Package Calculator: how many sessions to sell (and for how long) | Client Session Tracker">
+<meta property="og:description" content="Free calculator. Frequency x goal block gives the pack size, price, real per-session rate and expiry window. Nothing uploaded, no signup.">
+<meta property="og:url" content="https://sessions.haoapps.tech/tools/pt-package-calculator/">
+<meta property="og:image" content="https://sessions.haoapps.tech/assets/app-icon.png">
+<link rel="icon" href="/assets/app-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>
+</head><body id="main">
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Client Session Tracker app icon"><span>Client Session Tracker</span></a>
+<nav class="nav-links"><a href="/features/">Features</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a></nav>
+<div class="nav-links-m"><a href="/features/">Features</a><details class="langsw"><summary>EN</summary><select onchange="location.href=this.value"><option value="/" selected>English</option><option value="/zh-hans/">简体中文</option><option value="/zh-hant/">繁體中文</option><option value="/ja/">日本語</option><option value="/ko/">한국어</option><option value="/de/">Deutsch</option><option value="/fr/">Français</option><option value="/es/">Español</option><option value="/pt/">Português</option><option value="/it/">Italiano</option><option value="/nl/">Nederlands</option><option value="/ru/">Русский</option><option value="/pl/">Polski</option><option value="/tr/">Türkçe</option><option value="/sv/">Svenska</option><option value="/no/">Norsk</option><option value="/da/">Dansk</option><option value="/fi/">Suomi</option><option value="/cs/">Čeština</option><option value="/sk/">Slovenčina</option><option value="/hu/">Magyar</option><option value="/ro/">Română</option><option value="/el/">Ελληνικά</option><option value="/he/">עברית</option><option value="/ar/">العربية</option><option value="/hi/">हिन्दी</option><option value="/th/">ไทย</option><option value="/vi/">Tiếng Việt</option><option value="/id/">Bahasa Indonesia</option><option value="/ms/">Bahasa Melayu</option><option value="/hr/">Hrvatski</option><option value="/uk/">Українська</option></select></details></div>
+<a class="btn small" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download</a>
+</div></header>
+<section class="hero grain"><div class="wrap narrow pagehead">
+<div class="crumb"><a href="/">Home</a> &rsaquo; Free tools</div>
+<div class="kicker">Free tool · nothing is uploaded</div>
+<h1>How many sessions should this client's pack have?</h1>
+<p class="lede">Not "we do tens here." Pack size is the client's realistic frequency times their goal block — this runs the multiplication, picks the tier, prices it and sets the expiry window in one go.</p>
+</div></section>
+
+<section><div class="wrap narrow">
+<div class="calc">
+<div class="panel">
+<h2>Your inputs</h2>
+<div class="fld"><label>Sessions per week (defensible on a bad month)</label><input id="f" type="number" inputmode="decimal" value="2"><div class="hint">For a new client, the number they can hold when work gets busy — usually 1 or 2, not 3.</div></div>
+<div class="fld"><label>Goal block length (weeks)</label><input id="w" type="number" inputmode="numeric" value="12"><div class="hint">Technique or habit block: 6–8. Fat-loss or strength block: 10–16. Event prep: longer.</div></div>
+<div class="fld"><label>Planned absence weeks (holidays, seasons)</label><input id="a" type="number" inputmode="numeric" value="2"></div>
+<div class="fld"><label>Single-session rate</label><input id="h" type="number" inputmode="numeric" value="70"><div class="hint">The honest one-off price. No number yet? The <a href="/tools/trainer-rate-calculator/">trainer rate calculator</a> builds it.</div></div>
+<div class="fld"><label>Package discount (%)</label><input id="d" type="number" inputmode="numeric" value="12"><div class="hint">10–15% is the normal band for a mid-size pack in 2026. Deeper means you are auditioning for a cheaper market.</div></div>
+<div class="fld"><label>This client is…</label><select id="kind"><option value="new" selected>New — frequency untested</option><option value="back">Returning — attendance proven</option></select><div class="hint">New clients get the first half of the block, not the whole thing. The renewal conversation comes free at the halfway mark.</div></div>
+<div class="btns"><button class="mini" id="go" style="background:#c98a5e;color:#fff;border-color:#c98a5e">Calculate</button><button class="mini" id="rst">Reset</button></div>
+</div>
+
+<div class="panel" style="padding:0;border:0;background:transparent">
+<div class="res">
+<div class="line"><div class="k">Sessions this block really needs</div><div class="big" id="r_raw">—</div></div>
+<div class="line"><div class="k">Sell this pack</div><div class="big" id="r_pack">—</div></div>
+<div class="line"><div class="k">Package price</div><div class="big" id="r_price">—</div></div>
+<div class="line"><div class="k">Sticker per session</div><div class="big" id="r_sticker">—</div></div>
+<div class="line"><div class="k">Real rate per delivered session</div><div class="big" id="r_real">—</div></div>
+<div class="line"><div class="k">Set the expiry at</div><div class="big" id="r_exp">—</div></div>
+<div class="line" id="halfbox" style="display:none"><div class="k">Because the client is new</div><div class="big" id="r_half">—</div></div>
+<div class="line" id="warnbox" style="display:none"><div class="k">Watch out</div><div class="big" id="r_warn">—</div></div>
+</div>
+<div class="btns"><button class="mini" id="png">Save plan card</button><button class="mini" id="cp">Copy the pitch message</button></div>
+<div class="note" id="note">Assumes roughly one leaked extra session per ten delivered (makeups honoured, late cancellations run anyway). Change your habits, change the real rate — that is the point of writing it down.</div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap narrow prose">
+<h2>How the numbers are built</h2>
+<p><strong>Block need</strong> = sessions per week × (goal weeks − absence weeks). That is the whole method: the client's calendar decides the count, never a round number that "sounds serious".</p>
+<p><strong>The tier</strong> rounds block need up to the nearest stock size (8 / 12 / 16 / 20 / 24). Custom counts like "23 just for you" double your bookkeeping for no goodwill.</p>
+<p><strong>Real rate per delivered session</strong> is the number that matters: pack price ÷ (sessions owed × 1.1 leakage allowance). The sticker is what the client sees; the real rate is what you earned.</p>
+<p><strong>The expiry window</strong> is the pack's natural length (count ÷ weekly frequency) plus a four-week buffer. Shorter and you run the guilt conversation; longer and the pack goes stale into a dispute.</p>
+<h3>Why new clients get half</h3>
+<p>A new client's weekly frequency is a promise; a returning client's is a record. Selling the untested promise the full block converts your best intention into your biggest stale balance. Sell the first half, let the low-count warning trigger the halfway conversation, and the second half sells itself with evidence attached.</p>
+<p style="margin-top:14px"><em>Related:</em> <a href="/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/">how many sessions to sell: the full method</a> &nbsp;&middot;&nbsp; <a href="/blog/how-to-price-a-personal-training-package/">how to price the package</a> &nbsp;&middot;&nbsp; <a href="/blog/personal-training-package-agreement-what-to-put-in-writing/">the 10-line package agreement</a> &nbsp;&middot;&nbsp; <a href="/blog/personal-training-package-expiry-dates/">expiry dates that hold up</a></p>
+</div></section>
+
+<section><div class="wrap"><div class="final grain"><h2>A pack is a number you have to keep.</h2><p>Once the size is set, someone has to count it honestly — sessions run, sessions left, the warning before the pile goes stale. That is the one job this app exists for.</p><a class="btn" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download</a></div></div></section>
+
+<script>
+(function(){
+ var TIERS=[8,12,16,20,24];
+ function v(id){var x=parseFloat(document.getElementById(id).value);return isNaN(x)?0:x;}
+ function tier(n){for(var i=0;i<TIERS.length;i++){if(n<=TIERS[i])return TIERS[i];}return 24;}
+ function calc(){
+  var f=v('f'),w=v('w'),a=v('a'),h=v('h'),d=v('d')/100,kind=document.getElementById('kind').value;
+  f=Math.max(f,0.5);
+  var block=f*Math.max(w-a,1);
+  var full=tier(block);
+  var pack=(kind==='new')?tier(Math.max(block/2,4)):full;
+  var price=pack*h*(1-d), sticker=h*(1-d), real=price/(pack*1.1);
+  var weeks=pack/f, exp=Math.ceil(weeks)+4;
+  document.getElementById('r_raw').textContent=Math.round(block)+' sessions';
+  document.getElementById('r_pack').textContent=pack+' sessions';
+  document.getElementById('r_price').textContent='$'+Math.round(price).toLocaleString('en-US');
+  document.getElementById('r_sticker').textContent='$'+Math.round(sticker);
+  document.getElementById('r_real').textContent='$'+Math.round(real)+' / delivered session';
+  document.getElementById('r_exp').textContent=exp+' weeks from first session';
+  var hb=document.getElementById('halfbox');
+  if(kind==='new'&&full>pack){hb.style.display='block';document.getElementById('r_half').textContent='First half: '+pack+'. Full block needs ~'+full+' — renew at the halfway mark.';}
+  else hb.style.display='none';
+  var wb=document.getElementById('warnbox');
+  if(real<h*0.7){wb.style.display='block';document.getElementById('r_warn').textContent='Discount + leakage leaves you below 70% of your rate. Shrink d or the pack.';}
+  else if(pack>=24){wb.style.display='block';document.getElementById('r_warn').textContent='24+ prepaid sessions: the stale-pack risk zone. Expiry discipline matters more than the sale.';}
+  else wb.style.display='none';
+  window.__res={pack:pack,price:Math.round(price),sticker:Math.round(sticker),exp:exp,f:f,h:h,d:d};
+  try{navigator.sendBeacon('https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname+'?calculated=1')+'&r='+encodeURIComponent(document.referrer||''));}catch(e){}
+ }
+ function card(){
+  var r=window.__res||{}; var c=document.createElement('canvas'); c.width=1000; c.height=560; var x=c.getContext('2d');
+  x.fillStyle='#2b2320'; x.fillRect(0,0,1000,560);
+  x.fillStyle='#b9a693'; x.font='600 26px Inter,sans-serif'; x.fillText('MY PT PACK PLAN', 60, 90);
+  x.fillStyle='#ffd9a8'; x.font='800 110px Urbanist,Inter,sans-serif'; x.fillText(r.pack+' sessions · $'+r.price, 60, 220);
+  x.fillStyle='#f7f1e8'; x.font='500 30px Inter,sans-serif';
+  x.fillText('$'+r.sticker+' per session   ·   '+r.f+'x per week', 60, 300);
+  x.fillText('Expires '+r.exp+' weeks after the first session', 60, 350);
+  x.fillStyle='#8b7c6f'; x.font='400 24px Inter,sans-serif'; x.fillText('sessions.haoapps.tech/tools/pt-package-calculator', 60, 480);
+  var a2=document.createElement('a'); a2.download='my-pt-pack-plan.png'; a2.href=c.toDataURL('image/png'); a2.click();
+ }
+ document.getElementById('go').addEventListener('click',calc);
+ document.getElementById('png').addEventListener('click',card);
+ document.getElementById('rst').addEventListener('click',function(){var D={f:2,w:12,a:2,h:70,d:12};for(var k in D){document.getElementById(k).value=D[k];}document.getElementById('kind').value='new';calc();});
+ document.getElementById('cp').addEventListener('click',function(){
+  var r=window.__res||{pack:0,price:0,sticker:0,exp:0};
+  var txt='Your package: '+r.pack+' sessions — $'+r.price+' ($'+r.sticker+' per session, saving vs single sessions).\nBooks at '+r.f+'x a week, expires '+r.exp+' weeks after the first session.\nUnused sessions: '+r.pack+'-session count, not cash — bring the misses to me before they lapse.';
+  if(navigator.clipboard){navigator.clipboard.writeText(txt);}else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}
+  document.getElementById('note').textContent='Copied. Paste it into the message you send after the first session.';
+ });
+ calc();
+})();
+</script>
+<footer><div class="wrap">
+<div class="f-grid">
+<div><div class="f-brand">Client Session Tracker</div>
+<p>The coach app for clients, session packs and bookings. Runs on iPhone and iPad, syncs through your own iCloud. No server, no login, no client app.</p></div>
+<div><h2>Product</h2><ul>
+<li><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download on the App Store</a></li>
+<li><a href="/docs/faq/">FAQ</a></li>
+<li><a href="/docs/">Docs</a></li></ul></div>
+<div><h2>Features</h2><ul>
+<li><a href="/features/">All features</a></li>
+<li><a href="/features/session-packs/">Session packs</a></li>
+<li><a href="/features/week-calendar/">Week calendar</a></li>
+<li><a href="/features/recurring-sessions/">Recurring sessions</a></li>
+<li><a href="/features/business-view/">Business view</a></li>
+<li><a href="/features/no-client-app/">No client app</a></li></ul></div>
+<div><h2>Solutions</h2><ul>
+<li><a href="/session-pack-tracker/">Session pack tracker</a></li>
+<li><a href="/personal-trainer-scheduling-app/">Trainer scheduling app</a></li>
+<li><a href="/trainer-client-management-app/">Client management app</a></li>
+<li><a href="/excel-alternative-for-trainers/">Excel alternative</a></li></ul></div>
+<div><h2>Resources</h2><ul>
+<li><a href="/blog/">Blog</a></li>
+<li><a href="/tools/trainer-rate-calculator/">Trainer rate calculator</a></li>
+<li><a href="/tools/pt-package-calculator/">PT package calculator</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy Policy</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/terms.html">Terms of Service</a></li>
+<li><a href="mailto:cst.coachtools@gmail.com">Contact Support</a></li></ul></div>
+</div>
+<div class="f-bottom"><span>&copy; 2026 Xiaohao Huang</span><span>Your business, on your devices.</span></div>
+</div></footer>
+</body></html>
