@@ -71,7 +71,7 @@ def clean_desc(desc):
 
 STORE_US="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138"
 STORE_BR="https://apps.apple.com/br/app/agenda-do-personal-coach/id6766453138"
-PT_TEMPLATE_HOME='<section class="template-home" id="free-session-template"><div class="wrap narrow"><h2>Controle seus pacotes de aulas em uma planilha gratuita</h2><p>Registre aulas de vários alunos, acompanhe o saldo de cada pacote e veja quais precisam de renovação.</p><p style="margin-top:14px"><a href="/pt/planilha-controle-de-aulas-personal-trainer/">Baixar a planilha gratuita &rarr;</a></p></div></section>'
+PT_TEMPLATE_HOME='<section class="template-home" id="free-session-template"><div class="wrap narrow"><h2>Controle seus pacotes de aulas em uma planilha gratuita</h2><p>Registre aulas de vários alunos, acompanhe o saldo de cada pacote e veja quais precisam de renovação.</p><p style="margin-top:14px"><a href="/pt/planilha-controle-de-aulas-personal-trainer/">Baixar a planilha gratuita &rarr;</a> &nbsp;&middot;&nbsp; <a href="/pt/calculadora-preco-aula-personal/">Calcular preço por aula &rarr;</a></p></div></section>'
 PRIV="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html"
 MAIL="mailto:cst.coachtools@gmail.com"
 BASE="https://sessions.haoapps.tech"

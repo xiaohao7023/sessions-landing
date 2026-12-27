@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=1">
+<!-- human-visitor-beacon -->
 <script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>
 </head><body id="main">
 <header class="nav"><div class="wrap nav-in">
@@ -140,7 +141,7 @@ pre.copy{background:#f6efe6;border:1px dashed #d9ccbc;border-radius:12px;padding
    el.className='big '+(diff<0?'gap':'ok');
   } else gl.style.display='none';
   window.__res={lo:Math.round(lo),hi:Math.round(hi),be:Math.round(be),need:Math.round(needRate),paid:Math.round(paid),band:band,disc:disc,tier:tier,now:now};
-  try{navigator.sendBeacon('https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname+'?calculated=1')+'&r='+encodeURIComponent(document.referrer||''));}catch(e){}
+
  }
  function card(){
   var r=window.__res||{}; var c=document.createElement('canvas'); c.width=1000; c.height=560; var x=c.getContext('2d');
@@ -154,7 +155,36 @@ pre.copy{background:#f6efe6;border:1px dashed #d9ccbc;border-radius:12px;padding
   x.fillStyle='#8b7c6f'; x.font='400 24px Inter,sans-serif'; x.fillText('sessions.haoapps.tech/tools/trainer-rate-calculator', 60, 480);
   var a=document.createElement('a'); a.download='my-session-rate.png'; a.href=c.toDataURL('image/png'); a.click();
  }
- document.getElementById('go').addEventListener('click',calc);
+ // Rendering is intentionally unchanged: initial results, Reset and even
+ // non-billable input still use the original calculator. Completion is a
+ // separate measurement and requires a genuine, valid explicit action.
+ function validCompletion(){
+  function number(id,optional){
+   var raw=document.getElementById(id).value.trim();
+   if(raw==='') return optional?0:NaN;
+   return Number(raw);
+  }
+  var need=number('need',false), hrs=number('hrs',false), util=number('util',false),
+    dcost=number('dcost',false), fcost=number('fcost',false), tax=number('tax',false), now=number('now',true);
+  var tier=document.getElementById('tier').value, disc=document.getElementById('disc').value;
+  var r=window.__res||{};
+  return Object.prototype.hasOwnProperty.call(BAND,disc)&&['0','1','2'].indexOf(tier)>=0
+    && [need,hrs,util,dcost,fcost,tax,now,r.lo,r.hi,r.be,r.need,r.paid].every(Number.isFinite)
+    && need>=0 && hrs>0 && hrs<=168 && util>0 && util<=100
+    && dcost>=0 && fcost>=0 && tax>=0 && tax<100 && now>=0 && r.paid>0;
+ }
+ function complete(event){
+  calc();
+  if(!event || event.isTrusted!==true || !validCompletion()) return;
+  document.dispatchEvent(new CustomEvent('en_rate_calculation_success_v2'));
+  // Existing collector only; fixed public route + version; never send form
+  // values, result, referrer, user/device ID or arbitrary page parameters.
+  // Local previews/tests emit the local event but cannot send a live beacon.
+  if(location.protocol!=='https:' || location.hostname!=='sessions.haoapps.tech' ||
+      location.pathname!=='/tools/trainer-rate-calculator/') return;
+  try{if(navigator.sendBeacon) navigator.sendBeacon('https://hit.haoapps.tech/c?h=sessions.haoapps.tech&p='+encodeURIComponent('/tools/trainer-rate-calculator/?tool_completed=v2')+'&r=');}catch(e){}
+ }
+ document.getElementById('go').addEventListener('click',complete);
  document.getElementById('png').addEventListener('click',card);
  document.getElementById('rst').addEventListener('click',function(){document.getElementById('tier').value='1';document.getElementById('disc').value='pt';['need','hrs','util','dcost','fcost','tax','now'].forEach(function(i){var e=document.getElementById(i);e.value={need:50000,hrs:25,util:75,dcost:10,fcost:1500,tax:22,now:''}[i];});document.getElementById('r_gap').textContent='—';calc();});
  document.getElementById('cp').addEventListener('click',function(){
