@@ -30,6 +30,7 @@ def head(title,desc,path,img="/assets/app-icon.png",hreflang=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=1">
+<!-- human-visitor-beacon -->
 {BEACON_HTML}
 </head>'''
 
@@ -70,7 +71,13 @@ def footer(S=None):
 
 def card(href,ico,title,body):
     return f'<a class="card" href="{href}" style="color:inherit;text-decoration:none"><span class="ico">{ico}</span><h3>{title}</h3><p>{body}</p></a>'
+HAND_OWNED={"/de/","/es/","/fr/","/ja/","/ko/","/zh-hant/"}   # 12-26/12-27 由另一位写入方整页重写（新模板+本地化商店链），build.py 不得覆盖
+
+
 def page(path,title,desc,body,extra=""):
+    if path in HAND_OWNED:
+        print("skip (hand-owned):",path)
+        return
     html=head(title,desc,path)+extra+NAV+body+footer()
     out=os.path.join(ROOT,"index.html") if path=="/" else os.path.join(ROOT,path.strip("/"),"index.html")
     os.makedirs(os.path.dirname(out),exist_ok=True)
@@ -124,7 +131,7 @@ def home_html(loc):
 </div></section>
 <section class="alt"><div class="wrap">
 <h2>{S["exp_h2"]}</h2><p class="lede">{S["exp_lede"]}</p>
-<div class="grid c3">{exp}</div></div></section>
+<div class="grid c3">{exp}</div><p style="margin-top:14px"><a href="/tools/session-pack-calculator/">Try the free session pack calculator &rarr;</a> &nbsp;&middot;&nbsp; <a href="/templates/personal-trainer-session-log/">Free client session log spreadsheet &rarr;</a></p></div></section>
 <section><div class="wrap narrow">
 <h2>{S["bk_h2"]}</h2><p class="lede">{S["bk_lede"]}</p><ul class="plain">{bb}</ul>
 <p style="margin-top:18px"><a href="/docs/faq/">{S["bk_link"]} &rarr;</a></p></div></section>
@@ -139,6 +146,9 @@ def home_html(loc):
 </div></div></section>'''
 
 def home_page(loc):
+    if f"/{loc}/" in HAND_OWNED:      # 同 page()：对方整页重写过的语言首页不覆盖（12-28 合并规则）
+        print("skip (hand-owned):",loc)
+        return
     S=i18n.L[loc]
     path="/" if loc=="en" else f"/{loc}/"
     alts=LANGREG.hreflang_block(BASE)
@@ -187,6 +197,8 @@ kw("/session-pack-tracker/","Session pack tracker",
  [("/features/session-packs/","&#127915;","Session packs","Counts that update the moment a session is done."),
   ("/features/business-view/","&#128202;","Business view","Low packs and expiring-soon, counted for you."),
   ("/personal-trainer-scheduling-app/","&#128197;","Scheduling app","The calendar the packs plug into."),
+  ("/tools/session-pack-calculator/","&#127915;","Free session pack calculator","Check remaining sessions and their value. No sign-up."),
+  ("/templates/personal-trainer-session-log/","&#128203;","Free client session log spreadsheet","Track multiple clients with a downloadable workbook."),
   ("/excel-alternative-for-trainers/","&#128200;","Ditch the spreadsheet","One client tonight, the rest by Friday.")],
  "Count your first pack tonight",
  "Move your busiest client in. Enter the real remaining number. Complete the next session and watch it drop — that single loop is the whole pitch.",
@@ -241,6 +253,7 @@ kw("/excel-alternative-for-trainers/","Excel alternative",
  [("/session-pack-tracker/","&#127915;","Session packs","The count that stopped needing you."),
   ("/trainer-client-management-app/","&#128101;","Client management","The roster, alive."),
   ("/features/week-calendar/","&#128197;","Week calendar","The grid, without cells."),
+  ("/templates/personal-trainer-session-log/","&#128203;","Free client session log spreadsheet","Use Excel to log completed sessions and renewals."),
   ("/docs/moving-from-excel/","&#128200;","Migration guide","The full one-evening routine.")],
  "Three clients tonight, the rest by Friday",
  "The spreadsheet dies the day the app turns out to be more current than it was. Usually that is day four.",
@@ -414,7 +427,7 @@ page("/blog/how-many-sessions-left/","How many sessions does each client have le
 <h3>The loop that fixes it</h3><ol class="steps">
 <li><strong>One record per client,</strong> with the pack\'s real starting count entered once.</li><li><strong>Completing a session deducts immediately</strong> — same tap, same screen, no second place to update.</li><li><strong>Swaps and no-shows don\'t deduct</strong> — the state decides the math, so a moved Tuesday never becomes two sessions.</li><li><strong>Low counts surface themselves</strong> — the renewal talk starts from a list, not from a client\'s surprise.</li></ol>
 <p>That loop is the whole feature: <a href="/features/session-packs/">session packs that count themselves</a>. The payoff is not tidiness — it is that every renewal conversation now begins with an agreed number, and you get to spend the rest of it talking about the client\'s goals instead of your bookkeeping.</p>
-<p style="margin-top:14px"><em>Related:</em> <a href="/session-pack-tracker/">session pack tracker</a> &nbsp;&middot;&nbsp; <a href="/blog/trainer-no-show-policy/">your no-show policy</a> &nbsp;&middot;&nbsp; <a href="/docs/moving-from-excel/">moving from Excel</a></p>
+<p style="margin-top:14px"><em>Related:</em> <a href="/tools/session-pack-calculator/">free session pack calculator</a> &nbsp;&middot;&nbsp; <a href="/session-pack-tracker/">session pack tracker</a> &nbsp;&middot;&nbsp; <a href="/blog/trainer-no-show-policy/">your no-show policy</a> &nbsp;&middot;&nbsp; <a href="/docs/moving-from-excel/">moving from Excel</a></p>
 </div></section>
 <section><div class="wrap"><div class="final grain"><h2>Enter the real number once</h2><p>Your busiest client, their true remaining count, tonight. The next "how many left?" text gets a two-second answer.</p><a class="btn" href="{STORE}">Download</a></div></div></section>''')
 
@@ -556,7 +569,6 @@ pre.copy{background:#f6efe6;border:1px dashed #d9ccbc;border-radius:12px;padding
    el.className='big '+(diff<0?'gap':'ok');
   } else gl.style.display='none';
   window.__res={lo:Math.round(lo),hi:Math.round(hi),be:Math.round(be),need:Math.round(needRate),paid:Math.round(paid),band:band,disc:disc,tier:tier,now:now};
-  try{navigator.sendBeacon('https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname+'?calculated=1')+'&r='+encodeURIComponent(document.referrer||''));}catch(e){}
  }
  function card(){
   var r=window.__res||{}; var c=document.createElement('canvas'); c.width=1000; c.height=560; var x=c.getContext('2d');
@@ -570,7 +582,36 @@ pre.copy{background:#f6efe6;border:1px dashed #d9ccbc;border-radius:12px;padding
   x.fillStyle='#8b7c6f'; x.font='400 24px Inter,sans-serif'; x.fillText('sessions.haoapps.tech/tools/trainer-rate-calculator', 60, 480);
   var a=document.createElement('a'); a.download='my-session-rate.png'; a.href=c.toDataURL('image/png'); a.click();
  }
- document.getElementById('go').addEventListener('click',calc);
+  // Rendering is intentionally unchanged: initial results, Reset and even
+ // non-billable input still use the original calculator. Completion is a
+ // separate measurement and requires a genuine, valid explicit action.
+ function validCompletion(){
+  function number(id,optional){
+   var raw=document.getElementById(id).value.trim();
+   if(raw==='') return optional?0:NaN;
+   return Number(raw);
+  }
+  var need=number('need',false), hrs=number('hrs',false), util=number('util',false),
+    dcost=number('dcost',false), fcost=number('fcost',false), tax=number('tax',false), now=number('now',true);
+  var tier=document.getElementById('tier').value, disc=document.getElementById('disc').value;
+  var r=window.__res||{};
+  return Object.prototype.hasOwnProperty.call(BAND,disc)&&['0','1','2'].indexOf(tier)>=0
+    && [need,hrs,util,dcost,fcost,tax,now,r.lo,r.hi,r.be,r.need,r.paid].every(Number.isFinite)
+    && need>=0 && hrs>0 && hrs<=168 && util>0 && util<=100
+    && dcost>=0 && fcost>=0 && tax>=0 && tax<100 && now>=0 && r.paid>0;
+ }
+ function complete(event){
+  calc();
+  if(!event || event.isTrusted!==true || !validCompletion()) return;
+  document.dispatchEvent(new CustomEvent('en_rate_calculation_success_v2'));
+  // Existing collector only; fixed public route + version; never send form
+  // values, result, referrer, user/device ID or arbitrary page parameters.
+  // Local previews/tests emit the local event but cannot send a live beacon.
+  if(location.protocol!=='https:' || location.hostname!=='sessions.haoapps.tech' ||
+      location.pathname!=='/tools/trainer-rate-calculator/') return;
+  try{if(navigator.sendBeacon) navigator.sendBeacon('https://hit.haoapps.tech/c?h=sessions.haoapps.tech&p='+encodeURIComponent('/tools/trainer-rate-calculator/?tool_completed=v2')+'&r=');}catch(e){}
+ }
+ document.getElementById('go').addEventListener('click',complete);
  document.getElementById('png').addEventListener('click',card);
  document.getElementById('rst').addEventListener('click',function(){document.getElementById('tier').value='1';document.getElementById('disc').value='pt';['need','hrs','util','dcost','fcost','tax','now'].forEach(function(i){var e=document.getElementById(i);e.value={need:50000,hrs:25,util:75,dcost:10,fcost:1500,tax:22,now:''}[i];});document.getElementById('r_gap').textContent='—';calc();});
  document.getElementById('cp').addEventListener('click',function(){
@@ -714,6 +755,38 @@ paths=[LANGREG.url(c) for c in LANGREG.CODES]+[
  "/features/","/features/session-packs/","/features/week-calendar/","/features/recurring-sessions/","/features/business-view/","/features/no-client-app/",
  "/docs/","/docs/faq/","/docs/moving-from-excel/","/docs/delete-account/",
  "/blog/","/blog/how-many-sessions-left/","/tools/trainer-rate-calculator/","/tools/pt-package-calculator/","/blog/trainer-no-show-policy/","/blog/how-many-clients-can-one-personal-trainer-handle/","/blog/how-to-track-personal-training-sessions-left/","/blog/personal-trainer-no-show-policy-that-clients-actually-accept/","/blog/recurring-personal-training-schedule/","/blog/ptminder-shutting-down/","/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/","/blog/24-hour-cancellation-rule-wording-templates-for-trainers/","/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/","/blog/booking-clients-without-a-booking-website/","/blog/striive-alternative-for-session-tracking/","/blog/when-to-ask-a-client-to-renew-their-package/","/blog/how-to-handle-makeup-sessions-without-losing-count/","/blog/personal-trainer-pricing-why-per-client-saas-fees-eat-your-margin/","/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/","/blog/personal-training-package-expiry-dates/","/blog/trainerize-alternatives-for-in-person-coaches-who-hate-portals/","/blog/my-pt-hub-alternative-smaller-offline-yours/","/blog/moving-from-spreadsheet-to-app-the-one-evening-routine/","/blog/how-to-price-a-personal-training-package/","/blog/personal-training-package-agreement-what-to-put-in-writing/","/blog/punch-card-vs-spreadsheet-vs-app-for-tracking-pt-sessions/","/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/","/blog/personal-trainer-invoice-what-to-include/","/blog/client-moving-out-of-town-pt-package/"]
-open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>2026-12-02</lastmod></url>" for p in paths)+"\n</urlset>\n")
+# ---- 自愈式 sitemap：显式清单 ∪ 磁盘上真实存在的每个页面 ----
+# 目的：另一个写入方（另一个 AI）新增的工具页/落地页，绝不能被本次重新生成抹掉（12-28 曾漏掉 4 个页面）
+def _disk_pages():
+    out=set(); skip={".git","__pycache__","assets","node_modules",".github",".astro"}
+    for dp,dn,fn in os.walk(ROOT):
+        dn[:]=[d for d in dn if d not in skip]
+        if "index.html" in fn:
+            rel=os.path.relpath(dp,ROOT).replace(os.sep,"/")
+            out.add("/" if rel=="." else "/"+rel+"/")
+    return out
+
+def _lastmods():
+    import subprocess
+    d={}; cur=None
+    try:
+        t=subprocess.run(["git","-C",ROOT,"log","--pretty=format:@%ad","--name-only","--date=short","-n","400"],
+                         capture_output=True,text=True,timeout=90).stdout
+    except Exception:
+        return d
+    for line in t.splitlines():
+        if line.startswith("@"): cur=line[1:].strip()
+        elif line.strip() and cur and line.strip() not in d: d[line.strip()]=cur
+    return d
+_LM=_lastmods()
+import datetime as _dt
+def _lm(p):
+    f="index.html" if p=="/" else p.strip("/")+"/index.html"
+    return _LM.get(f) or _dt.date.today().isoformat()
+
+_exp=set(paths)
+paths=sorted(_exp|_disk_pages(), key=lambda p:(p.count("/"),p))
+print("sitemap: 显式 %d + 磁盘补 %d = %d"%(len(_exp),len(set(paths)-_exp),len(paths)))
+open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>{_lm(p)}</lastmod></url>" for p in paths)+"\n</urlset>\n")
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 print("sitemap+robots,",len(paths),"urls")

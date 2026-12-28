@@ -141,7 +141,6 @@ pre.copy{background:#f6efe6;border:1px dashed #d9ccbc;border-radius:12px;padding
    el.className='big '+(diff<0?'gap':'ok');
   } else gl.style.display='none';
   window.__res={lo:Math.round(lo),hi:Math.round(hi),be:Math.round(be),need:Math.round(needRate),paid:Math.round(paid),band:band,disc:disc,tier:tier,now:now};
-
  }
  function card(){
   var r=window.__res||{}; var c=document.createElement('canvas'); c.width=1000; c.height=560; var x=c.getContext('2d');
@@ -155,7 +154,7 @@ pre.copy{background:#f6efe6;border:1px dashed #d9ccbc;border-radius:12px;padding
   x.fillStyle='#8b7c6f'; x.font='400 24px Inter,sans-serif'; x.fillText('sessions.haoapps.tech/tools/trainer-rate-calculator', 60, 480);
   var a=document.createElement('a'); a.download='my-session-rate.png'; a.href=c.toDataURL('image/png'); a.click();
  }
- // Rendering is intentionally unchanged: initial results, Reset and even
+  // Rendering is intentionally unchanged: initial results, Reset and even
  // non-billable input still use the original calculator. Completion is a
  // separate measurement and requires a genuine, valid explicit action.
  function validCompletion(){
@@ -219,6 +218,7 @@ pre.copy{background:#f6efe6;border:1px dashed #d9ccbc;border-radius:12px;padding
 <div><h2>Resources</h2><ul>
 <li><a href="/blog/">Blog</a></li>
 <li><a href="/tools/trainer-rate-calculator/">Trainer rate calculator</a></li>
+<li><a href="/tools/pt-package-calculator/">PT package calculator</a></li>
 <li><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy Policy</a></li>
 <li><a href="https://xiaohao7023.github.io/trainerschedule-legal/terms.html">Terms of Service</a></li>
 <li><a href="mailto:cst.coachtools@gmail.com">Contact Support</a></li></ul></div>
