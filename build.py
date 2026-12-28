@@ -101,6 +101,32 @@ def nav_i18n(S,cur):
 <a class="btn small" href="{S["store"]}">{S["nav_download"]}</a>
 </div></header>'''
 
+# The English landing page has crawlable, accessible locale links as well as the selector.
+# English is the current page, not a duplicate link to itself.
+HOME_LANG_CSS = """<style>
+.home-languages{padding:0 0 32px}
+.home-languages details{border:1px solid var(--line);border-radius:16px;background:var(--white);padding:0 16px}
+.home-languages summary{cursor:pointer;color:var(--navy);font-weight:600;min-height:44px;padding:12px 0}
+.home-languages p{margin:0 0 8px}
+.home-languages-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px;margin:0;padding:0 0 12px}
+.home-languages-list li{min-width:0}
+.home-languages-list a,.home-languages-list span{display:flex;align-items:center;min-height:44px;padding:6px 0;overflow-wrap:anywhere}
+.home-languages-list [aria-current="page"]{color:var(--ink);font-weight:600}
+.home-languages a:focus-visible,.home-languages summary:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+@media(min-width:760px){.home-languages-list{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>"""
+
+def home_languages():
+    from html import escape
+    items=[]
+    for code,name in LANGREG.LANGS:
+        label=escape(name)
+        if code=="en":
+            items.append(f'<li><span lang="en" aria-current="page">{label}</span></li>')
+        else:
+            items.append(f'<li><a href="{escape(LANGREG.url(code),quote=True)}" lang="{escape(code,quote=True)}" hreflang="{escape(code,quote=True)}" dir="auto">{label}</a></li>')
+    return '<section class="home-languages" aria-label="Languages"><div class="wrap"><details><summary>Languages</summary><p>Choose your language.</p><ul class="home-languages-list">'+''.join(items)+'</ul></details></div></section>'
+
 def home_html(loc):
     S=i18n.L[loc]
     faq="".join(f'<details><summary>{q}</summary><div class="a">{a.format(priv=PRIV)}</div></details>' for q,a in S["faq"])
@@ -111,6 +137,7 @@ def home_html(loc):
     exp="".join(card(h,ic,ti,bd) for (h,ic),(ti,bd) in zip(zip(["/features/session-packs/","/session-pack-tracker/","/features/business-view/"],["&#9660;","&#128203;","&#9200;"]),S["exp_cards"]))
     more="".join(card(h,ic,ti,bd) for (h,ti,bd),ic in zip(S["more"],["&#127915;","&#128197;","&#128101;","&#128202;"]))
     bl="".join(f"<li>{x}</li>" for x in S["hero_b"]); lb="".join(f"<li>{x}</li>" for x in S["lock_b"]); bb="".join(f"<li>{x}</li>" for x in S["bk_b"])
+    tutoring_link='<p style="margin-top:8px"><a href="/templates/tutoring-session-log/">Tutoring session log template &rarr;</a> Track prepaid lessons and the sessions you have left.</p>' if loc=="en" else ""
     return f'''
 <section class="hero grain"><div class="wrap hero-grid">
 <div><h1>{S["hero_h1"]}</h1>
@@ -131,7 +158,7 @@ def home_html(loc):
 </div></section>
 <section class="alt"><div class="wrap">
 <h2>{S["exp_h2"]}</h2><p class="lede">{S["exp_lede"]}</p>
-<div class="grid c3">{exp}</div><p style="margin-top:14px"><a href="/tools/session-pack-calculator/">Try the free session pack calculator &rarr;</a> &nbsp;&middot;&nbsp; <a href="/templates/personal-trainer-session-log/">Free client session log spreadsheet &rarr;</a></p></div></section>
+<div class="grid c3">{exp}</div><p style="margin-top:14px"><a href="/tools/session-pack-calculator/">Try the free session pack calculator &rarr;</a> &nbsp;&middot;&nbsp; <a href="/templates/personal-trainer-session-log/">Free client session log spreadsheet &rarr;</a></p>{tutoring_link}</div></section>
 <section><div class="wrap narrow">
 <h2>{S["bk_h2"]}</h2><p class="lede">{S["bk_lede"]}</p><ul class="plain">{bb}</ul>
 <p style="margin-top:18px"><a href="/docs/faq/">{S["bk_link"]} &rarr;</a></p></div></section>
@@ -152,7 +179,10 @@ def home_page(loc):
     S=i18n.L[loc]
     path="/" if loc=="en" else f"/{loc}/"
     alts=LANGREG.hreflang_block(BASE)
-    html=head(S["title"],S["desc"],path,img=shot(loc,3),hreflang=alts)+nav_i18n(S,loc)+home_html(loc)+footer(S)
+    home_head=head(S["title"],S["desc"],path,img=shot(loc,3),hreflang=alts)
+    if loc=="en":
+        home_head=home_head.replace("</head>",HOME_LANG_CSS+"\n</head>")
+    html=home_head+nav_i18n(S,loc)+home_html(loc)+(home_languages() if loc=="en" else "")+footer(S)
     out=os.path.join(ROOT,"index.html") if loc=="en" else os.path.join(ROOT,loc,"index.html")
     os.makedirs(os.path.dirname(out),exist_ok=True)
     open(out,"w",encoding="utf-8").write(html)
