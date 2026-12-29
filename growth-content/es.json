@@ -1,0 +1,179 @@
+[
+  {
+    "locale": "es",
+    "slug": "record-partial-package-payments",
+    "title": "Cómo controlar pagos parciales de paquetes de clases",
+    "desc": "Distingue las cantidades recibidas, el importe pendiente y las clases disponibles.",
+    "intro": "Cuando un cliente paga un paquete en varios plazos, lleva los pagos por separado del historial de asistencia. Así sabes cuánto falta por cobrar sin confundirlo con las clases restantes.",
+    "example": "Ejemplo: 10 clases por 500 unidades de tu moneda. Recibes 200 y luego 150. Quedan 150 pendientes. Si ya hizo cuatro clases, quedan seis créditos.",
+    "steps": [
+      "Anota el precio acordado, moneda, número de clases y fechas de pago.",
+      "Registra cada importe únicamente cuando lo recibas, con fecha y medio de pago.",
+      "Suma los pagos y resta el total al precio; anota aparte cualquier exceso.",
+      "Usa Client Session Tracker para citas y créditos; lleva los abonos en un registro financiero aparte."
+    ],
+    "cautions": [
+      "La aplicación no procesa pagos ni permite registrar varios abonos en este flujo.",
+      "No confundas un compromiso de pago con dinero recibido."
+    ],
+    "faq": [
+      [
+        "¿El importe pendiente depende de las clases restantes?",
+        "No; el dinero recibido y los créditos consumidos son datos distintos."
+      ],
+      [
+        "¿Puedo cobrar al cliente desde la aplicación?",
+        "No; cobra por tu medio habitual y registra los importes aparte."
+      ]
+    ],
+    "more": "/features/session-packs/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "track-trial-sessions",
+    "title": "Cómo registrar clases de prueba gratuitas",
+    "desc": "Conserva las sesiones de prueba en el historial sin contarlas como ingresos.",
+    "intro": "Una primera sesión gratuita puede ayudar a conocer al cliente antes de acordar un paquete. Registrarla como prueba evita que aparezca como una clase pagada.",
+    "example": "Ejemplo: una persona asiste a una prueba de 30 minutos sin coste y después compra ocho clases. La prueba permanece en el historial; el nuevo paquete tiene ocho créditos.",
+    "steps": [
+      "Selecciona el cliente y el horario.",
+      "Marca la sesión como prueba gratuita.",
+      "Registra su finalización cuando ocurra.",
+      "Si más tarde contrata clases, crea el nuevo paquete por separado."
+    ],
+    "cautions": [
+      "La prueba gratuita no genera ingresos ni debe consumir un crédito pagado."
+    ],
+    "faq": [
+      [
+        "¿Necesito crear un paquete ficticio?",
+        "No; selecciona la modalidad de prueba."
+      ],
+      [
+        "¿Pierdo el historial al vender un paquete después?",
+        "No; la prueba y el nuevo paquete tienen registros separados."
+      ]
+    ],
+    "more": "/features/session-packs/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "log-a-completed-session",
+    "title": "Cómo registrar una clase realizada que olvidaste anotar",
+    "desc": "Actualiza el historial y los créditos con la fecha real de la sesión.",
+    "intro": "Si ayer impartiste una clase y no la registraste, no necesitas crear una cita falsa hoy. Registra la clase como realizada en la fecha en que tuvo lugar.",
+    "example": "Ejemplo: un paquete tenía siete créditos disponibles. Al registrar la clase de ayer como completada, quedan seis, siempre que no estuviera ya registrada.",
+    "steps": [
+      "Abre el flujo para reservar o registrar una sesión.",
+      "Selecciona cliente, fecha y hora reales y el paquete correspondiente.",
+      "Elige registrar como completada.",
+      "Revisa el historial y los créditos; si te equivocaste, utiliza Deshacer mientras esté disponible."
+    ],
+    "cautions": [
+      "Antes de registrar, verifica si la clase ya figura en el calendario."
+    ],
+    "faq": [
+      [
+        "¿Reservar equivale a completar?",
+        "No. Una reserva futura no confirma asistencia."
+      ],
+      [
+        "¿Puedo corregir un registro accidental?",
+        "Usa Deshacer durante el breve plazo mostrado y revisa el historial antes de volver a registrarlo."
+      ]
+    ],
+    "more": "/blog/how-to-track-personal-training-sessions-left/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "monthly-client-session-summary",
+    "title": "Cómo revisar y compartir el resumen mensual de clases de un cliente",
+    "desc": "Consulta las sesiones completadas de cada cliente en su calendario mensual.",
+    "intro": "Al terminar el mes, comprueba las clases que realmente tuvieron lugar. El calendario del cliente te ayuda a responder preguntas sobre la asistencia y los créditos utilizados.",
+    "example": "Ejemplo: en marzo hubo ocho reservas y seis completadas. No afirmes que se realizaron ocho sin revisar el estado de las demás.",
+    "steps": [
+      "Abre la ficha del cliente y su historial de sesiones.",
+      "Elige el mes y verifica las sesiones completadas.",
+      "Contrasta fechas y créditos con el paquete, teniendo en cuenta ausencias y cancelaciones.",
+      "Revisa el resumen antes de compartirlo únicamente con el destinatario correspondiente."
+    ],
+    "cautions": [
+      "Protege los datos del cliente al enviar un resumen."
+    ],
+    "faq": [
+      [
+        "¿Todas las reservas son clases realizadas?",
+        "No; revisa su estado."
+      ],
+      [
+        "¿El resumen es una factura?",
+        "No; es un resumen de sesiones, no un documento fiscal."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "group-session-booking",
+    "title": "Cómo reservar clases para varios clientes a la misma hora",
+    "desc": "Reserva un horario compartido y conserva los créditos y el historial de cada cliente.",
+    "intro": "En una sesión de grupo pequeño, los participantes comparten horario, pero cada uno debe tener su propio seguimiento.",
+    "example": "Ejemplo: tres clientes tienen cuatro, cinco y dos créditos. Reserva un único horario para el grupo comprobando el paquete de cada persona.",
+    "steps": [
+      "Abre una nueva reserva y selecciona varios clientes.",
+      "Elige fecha y hora; verifica que cada persona tiene un paquete válido con créditos.",
+      "Guarda y comprueba los registros individuales.",
+      "Cuando termine la clase, revisa el estado de cada sesión y sus créditos."
+    ],
+    "cautions": [
+      "La opción de prueba se aplica a toda la selección; no mezcles pruebas y sesiones pagadas.",
+      "Registra las pruebas por separado según permita la aplicación. La selección múltiple no admite reservas recurrentes."
+    ],
+    "faq": [
+      [
+        "¿Se suman los créditos de todos?",
+        "No; cada cliente tiene su registro individual."
+      ],
+      [
+        "¿Puedo mezclar prueba gratuita y clases pagadas en una selección?",
+        "No; el tipo se aplica al conjunto."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "export-session-and-payment-records",
+    "title": "Cómo exportar los registros de sesiones y ventas de paquetes",
+    "desc": "Revisa cada periodo con los archivos CSV adecuados.",
+    "intro": "Al revisar tu actividad mensual, distingue las sesiones registradas de los importes de ventas. No representan necesariamente el mismo periodo.",
+    "example": "Ejemplo: durante un mes impartiste 18 clases y vendiste dos paquetes. El número de clases no representa por sí solo lo cobrado.",
+    "steps": [
+      "Abre la sección de negocio y selecciona el intervalo de fechas.",
+      "Exporta ventas de paquetes para revisar sus registros financieros disponibles.",
+      "Exporta registros de sesiones para revisar las sesiones consumidas.",
+      "Abre ambos CSV, comprueba fechas y contenido y guarda los archivos de forma segura."
+    ],
+    "cautions": [
+      "Los archivos pueden contener nombres de clientes; compártelos solo cuando sea necesario.",
+      "No los consideres un justificante bancario o documento fiscal."
+    ],
+    "faq": [
+      [
+        "¿Por qué los totales pueden ser diferentes?",
+        "La venta de un paquete y las clases impartidas pueden ocurrir en distintos meses."
+      ],
+      [
+        "¿Se cobran los pagos al exportar?",
+        "No; la exportación sirve para revisar registros."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Prueba Client Session Tracker"
+  }
+]

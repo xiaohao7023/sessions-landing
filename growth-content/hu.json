@@ -1,0 +1,61 @@
+[
+  {
+    "locale": "hu",
+    "slug": "record-partial-package-payments",
+    "title": "Edzésbérletek részletfizetésének nyomon követése",
+    "desc": "Válaszd külön a beérkezett összeget, a fennmaradó tartozást és a még felhasználható alkalmakat.",
+    "intro": "Ha a vendég több részletben fizet, vezesd a befizetéseket az edzésnaplótól elkülönítve. Így a tartozás nem keveredik a felhasználható alkalmak számával.",
+    "example": "Példa: egy tízalkalmas bérlet ára 60 000 Ft. A vendég először 40 000, majd 10 000 forintot fizet. Még 10 000 Ft van hátra. Négy megtartott edzés után hat alkalom marad.",
+    "steps": [
+      "Jegyezd fel a megbeszélt árat, pénznemet, alkalomszámot és a fizetési határidőket.",
+      "Csak a ténylegesen beérkezett összegeket rögzítsd dátummal és fizetési móddal.",
+      "Add össze a befizetéseket, és vond le a bérlet árából. A túlfizetést külön jelöld.",
+      "A Client Session Trackerben kövesd a foglalásokat és a maradék alkalmakat; a részletekhez használj külön pénzügyi nyilvántartást."
+    ],
+    "cautions": [
+      "Az alkalmazás nem dolgoz fel fizetéseket, és ebben a folyamatban nem rögzíthető több részlet.",
+      "A megígért összeget ne kezeld beérkezett pénzként."
+    ],
+    "faq": [
+      [
+        "A tartozás azonos a fennmaradó alkalmak értékével?",
+        "Nem. A két nyilvántartás egymástól különbözik."
+      ],
+      [
+        "Az alkalmazásban lehet a vendégtől pénzt beszedni?",
+        "Nem. A szokásos fizetési módodat használd, és külön rögzítsd a tényleges befizetést."
+      ]
+    ],
+    "more": "/features/session-packs/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "log-a-completed-session",
+    "title": "Elfelejtett, már megtartott edzés rögzítése",
+    "desc": "Frissítsd az edzésnaplót és a bérlet egyenlegét a tényleges dátummal.",
+    "intro": "Ha tegnap megtartottál egy edzést, de nem jegyezted fel, ne hozz létre egy kitalált mai időpontot. A tényleges dátumot és a megfelelő bérletet használd.",
+    "example": "Példa: a vendégnek hét alkalma maradt. A tegnapi edzés teljesítettként rögzítése után hat marad, feltéve, hogy korábban még nem rögzítetted.",
+    "steps": [
+      "Nyisd meg az edzésfoglalási vagy rögzítési felületet.",
+      "Válaszd ki a vendéget, a tényleges dátumot és időpontot, valamint a megfelelő bérletet.",
+      "Válaszd a teljesített edzés rögzítését.",
+      "Ellenőrizd a naplót és a fennmaradó alkalmakat. Téves rögzítésnél használd a Visszavonás lehetőséget, amíg megjelenik."
+    ],
+    "cautions": [
+      "Először ellenőrizd, szerepel-e már az edzés a naptárban."
+    ],
+    "faq": [
+      [
+        "A foglalás teljesített edzést jelent?",
+        "Nem, a jövőbeni időpont még nem igazolja a részvételt."
+      ],
+      [
+        "Hogyan javíthatok egy téves rögzítést?",
+        "Használd a rövid ideig elérhető Visszavonás lehetőséget, majd ellenőrizd a naplót."
+      ]
+    ],
+    "more": "/blog/how-to-track-personal-training-sessions-left/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  }
+]

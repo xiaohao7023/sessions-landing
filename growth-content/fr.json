@@ -1,0 +1,62 @@
+[
+  {
+    "locale": "fr",
+    "slug": "record-partial-package-payments",
+    "title": "Suivre les paiements en plusieurs fois des forfaits de coaching",
+    "desc": "Distinguez le prix du forfait, les versements réellement reçus et le solde restant à payer, sans les confondre avec les séances restantes.",
+    "intro": "Un client réserve dix séances et souhaite payer en plusieurs fois. Le nombre de séances utilisées et l’argent reçu évoluent séparément. Pour éviter les malentendus, consignez les versements dans un relevé distinct du suivi des séances.",
+    "example": "Exemple : forfait de 500 €, premier versement de 200 €, second de 150 €. Montant reçu : 350 €. Reste à payer : 150 €. Si quatre séances sur dix ont eu lieu, il en reste six, indépendamment des versements.",
+    "steps": [
+      "Notez le prix total convenu, la devise, le nombre de séances et les échéances attendues.",
+      "Pour chaque forfait, créez un tableau de suivi : date, montant réellement reçu, moyen de paiement, commentaire éventuel. Ne comptabilisez pas une promesse comme un encaissement.",
+      "Additionnez les versements reçus. Le reste à payer correspond au prix convenu moins les sommes reçues; notez séparément un éventuel trop-perçu.",
+      "Utilisez Client Session Tracker pour suivre les rendez-vous et les séances restantes. Conservez les versements partiels et le solde monétaire dans un relevé séparé tant qu’un parcours de paiement fractionné n’est pas disponible.",
+      "Vérifiez le relevé avant de demander un règlement supplémentaire. Corrigez les montants ou les dates en concertation avec le client."
+    ],
+    "cautions": [
+      "Le prix des séances non utilisées n’est pas nécessairement remboursable. Distinguez le suivi des séances du suivi financier.",
+      "Ce relevé ne constitue ni une facture, ni un conseil fiscal, ni un service d’encaissement. Notez les remboursements et les changements de prix à part.",
+      "Ne saisissez pas de données personnelles de clients dans un calculateur public."
+    ],
+    "faq": [
+      [
+        "Les échéances sont-elles prélevées automatiquement ?",
+        "Non. Il s’agit d’une méthode de suivi manuel; aucun paiement n’est prélevé."
+      ],
+      [
+        "Puis-je inscrire un versement prévu comme reçu ?",
+        "Non. Attendez d’avoir confirmé son encaissement."
+      ]
+    ]
+  },
+  {
+    "locale": "fr",
+    "slug": "log-a-completed-session",
+    "title": "Enregistrer une séance de coaching déjà réalisée",
+    "desc": "Ajoutez une séance passée au calendrier de coaching sans créer de doublon ni modifier incorrectement le solde du forfait.",
+    "intro": "Une séance imprévue ou oubliée dans le calendrier ne doit pas faire perdre le fil du forfait. Enregistrez-la lorsqu’elle a réellement eu lieu. Si un rendez-vous existe déjà pour le même créneau, vérifiez-le avant d’en créer un autre.",
+    "example": "Exemple : mercredi à 17 h, une séance de 60 minutes a eu lieu. Un forfait comporte encore six séances; après un seul enregistrement, il en reste cinq. Une véritable séance d’essai gratuite ne décompte aucune séance du forfait.",
+    "steps": [
+      "Ouvrez le calendrier et le formulaire de rendez-vous. Sélectionnez le client, la date, l’heure de début et la durée réelle.",
+      "Vérifiez le forfait sélectionné : pour une séance décomptée, au moins une séance doit rester disponible. Pour un véritable essai gratuit, choisissez le mode approprié.",
+      "Touchez « Noter la séance ». Si le créneau recouvre un rendez-vous déjà prévu, examinez le message et terminez ce rendez-vous existant au lieu de le saisir deux fois.",
+      "Une fois enregistrée, la séance est terminée. Dans le cas d’une séance de forfait, une seule unité est décomptée. Vérifiez le nombre restant.",
+      "En cas d’erreur immédiate, utilisez la commande d’annulation proposée tant qu’elle est visible. Si vous constatez l’erreur plus tard, contrôlez la fiche et l’historique du forfait avant toute correction."
+    ],
+    "cautions": [
+      "Ne marquez comme terminées que les séances effectivement réalisées; distinguez les annulations et les absences.",
+      "Sans séance disponible dans le forfait, ne transformez pas une séance payante en essai gratuit par défaut.",
+      "Les séances récurrentes futures doivent être planifiées, pas enregistrées comme déjà terminées."
+    ],
+    "faq": [
+      [
+        "Faut-il d’abord réserver la séance ?",
+        "Non. Le formulaire permet de noter directement une séance qui a déjà eu lieu."
+      ],
+      [
+        "Une séance déjà prévue est-elle comptée deux fois ?",
+        "Non, si vous terminez le rendez-vous existant au lieu d’en créer un deuxième."
+      ]
+    ]
+  }
+]

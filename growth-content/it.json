@@ -1,0 +1,62 @@
+[
+  {
+    "locale": "it",
+    "slug": "record-partial-package-payments",
+    "title": "Come registrare i pagamenti rateali dei pacchetti di personal training",
+    "desc": "Tieni separati il prezzo del pacchetto, gli importi effettivamente ricevuti e il saldo da incassare dalle sessioni ancora disponibili.",
+    "intro": "Un cliente acquista dieci sessioni e preferisce pagare a rate. Il saldo del pacchetto e quello dei pagamenti non sono la stessa cosa. Un registro separato delle somme incassate aiuta a evitare discussioni e doppie registrazioni.",
+    "example": "Esempio: prezzo concordato 500 €, primo pagamento 200 €, secondo pagamento 150 €. Incassati 350 €, da ricevere 150 €. Se il cliente ha svolto quattro sessioni su dieci, ne restano sei, indipendentemente dalle rate.",
+    "steps": [
+      "Annota il prezzo totale concordato, la valuta, il numero di sessioni e le scadenze previste.",
+      "Per ciascun pacchetto prepara una tabella con data, importo ricevuto, metodo di pagamento ed eventuali note. Registra un incasso solamente dopo averlo verificato.",
+      "Somma gli importi ricevuti. Il saldo da incassare è il prezzo concordato meno quanto ricevuto; segnala separatamente eventuali importi in eccesso.",
+      "Usa Client Session Tracker per gestire gli appuntamenti e le sessioni rimanenti. Tieni i versamenti parziali e il saldo monetario in un registro separato finché non è disponibile una funzione specifica per le rate.",
+      "Prima di chiedere un altro pagamento, confronta il registro con gli incassi effettivi e con gli accordi presi con il cliente."
+    ],
+    "cautions": [
+      "Il valore delle sessioni inutilizzate non equivale automaticamente al rimborso dovuto. Mantieni distinti i due saldi.",
+      "Questo registro non è una fattura, non è consulenza fiscale e non è un servizio di riscossione. Segna a parte rimborsi e modifiche di prezzo.",
+      "Non inserire dati personali dei clienti in un calcolatore pubblico."
+    ],
+    "faq": [
+      [
+        "Le rate vengono addebitate automaticamente?",
+        "No. È un metodo per registrare manualmente gli incassi; non esegue pagamenti."
+      ],
+      [
+        "Posso segnare come ricevuta una rata prevista?",
+        "No. Registrala come incassata solo dopo aver verificato il pagamento."
+      ]
+    ]
+  },
+  {
+    "locale": "it",
+    "slug": "log-a-completed-session",
+    "title": "Registrare una sessione di allenamento già svolta",
+    "desc": "Inserisci nel calendario una lezione già svolta, controllando il pacchetto ed evitando appuntamenti duplicati.",
+    "intro": "Una lezione improvvisata o dimenticata nel calendario si può registrare a posteriori. L’importante è annotarla come svolta una sola volta: se esiste già un appuntamento per lo stesso orario, controllalo prima di creare un’altra registrazione.",
+    "example": "Esempio: mercoledì alle 17 si è svolto un allenamento di 60 minuti. Restano sei sessioni nel pacchetto; dopo una sola registrazione ne rimangono cinque. Una vera prova gratuita non scala alcuna sessione.",
+    "steps": [
+      "Apri il calendario e il modulo di un nuovo appuntamento. Scegli il cliente, la data, l’ora di inizio e la durata effettiva.",
+      "Controlla il pacchetto: deve avere almeno una sessione disponibile per registrare una prestazione compresa nel pacchetto. Se si tratta davvero di una prova gratuita, seleziona l’opzione corrispondente.",
+      "Tocca «Registra sessione». Se c’è un appuntamento già programmato nello stesso intervallo, verifica il messaggio e completa quello esistente anziché duplicarlo.",
+      "Una volta salvata, la lezione risulta completata. Se è inclusa nel pacchetto, viene scalata una sola sessione. Controlla il saldo rimanente.",
+      "Se hai appena commesso un errore, usa subito l’opzione di annullamento finché è visibile. Per un errore scoperto successivamente, verifica la registrazione e lo storico del pacchetto prima di correggere."
+    ],
+    "cautions": [
+      "Registra come svolte solo le lezioni effettivamente avvenute. Distingui appuntamenti annullati e assenze.",
+      "Se non ci sono sessioni disponibili, non registrare una lezione a pagamento come prova gratuita per aggirare il problema.",
+      "Gli appuntamenti ricorrenti futuri vanno programmati, non segnati come già svolti."
+    ],
+    "faq": [
+      [
+        "Devo prenotare una lezione prima di registrarla?",
+        "No. Il modulo permette di registrare direttamente una sessione già svolta."
+      ],
+      [
+        "Una sessione già prenotata viene scalata due volte?",
+        "No, se completi l’appuntamento esistente invece di crearne un altro."
+      ]
+    ]
+  }
+]

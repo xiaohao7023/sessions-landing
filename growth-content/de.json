@@ -1,0 +1,62 @@
+[
+  {
+    "locale": "de",
+    "slug": "record-partial-package-payments",
+    "title": "Teilzahlungen für Personaltraining-Pakete dokumentieren",
+    "desc": "So behalten selbstständige Trainer vereinbarte Paketpreise, erhaltene Raten und offene Beträge im Blick, ohne sie mit Reststunden zu verwechseln.",
+    "intro": "Ein Kunde kauft zehn Trainingsstunden, möchte aber in zwei Raten bezahlen. Halte zwei Dinge getrennt: den vereinbarten Paketpreis und den tatsächlichen Zahlungseingang. Die noch nicht absolvierten Stunden sind kein Maß für offene Zahlungen. Eine kleine zusätzliche Zahlungsliste reicht aus, um den Überblick zu behalten.",
+    "example": "Beispiel: Vereinbarter Paketpreis 500 €, erste Zahlung 200 €, zweite Zahlung 150 €. Tatsächlich eingegangen: 350 €. Noch offen: 150 €. Hat der Kunde bereits vier von zehn Einheiten absolviert, sind unabhängig davon sechs Einheiten übrig.",
+    "steps": [
+      "Notiere vor Beginn den vereinbarten Gesamtpreis, die Währung, die Anzahl der Einheiten und die vorgesehenen Zahlungstermine.",
+      "Lege je Paket eine einfache Liste an: Datum, tatsächlich erhaltener Betrag, Zahlungsart, kurzer Vermerk. Trage erst ein, wenn das Geld angekommen ist.",
+      "Addiere die erhaltenen Beträge. Offener Betrag = vereinbarter Preis minus tatsächlich eingegangene Zahlungen; erfasse Überzahlungen separat.",
+      "Nutze Client Session Tracker, um Termine und verbleibende Einheiten zu verwalten. Führe Ratenzahlungen und den offenen Geldbetrag in deiner separaten Liste, solange kein eigener Ratenzahlungsablauf verfügbar ist.",
+      "Prüfe die Liste beim nächsten Gespräch: stimmt der Zahlungseingang mit der Vereinbarung überein? Aktualisiere Beträge und Termine, bevor du eine Erinnerung sendest."
+    ],
+    "cautions": [
+      "Eine nicht genutzte Einheit entspricht nicht automatisch einem Erstattungsanspruch. Geldsaldo und Trainingssaldo getrennt halten.",
+      "Die Liste ist keine Rechnung, keine Steuerberatung und kein Zahlungsdienst. Rückzahlungen oder Preisänderungen dokumentierst du gesondert.",
+      "Keine privaten Kundendaten in einen öffentlichen Rechner eingeben."
+    ],
+    "faq": [
+      [
+        "Wird eine Rate automatisch eingezogen?",
+        "Nein. Der Leitfaden dient der manuellen Dokumentation; es wird kein Geld eingezogen."
+      ],
+      [
+        "Soll ich eine offene Rate als bezahlt markieren?",
+        "Nein. Notiere sie zunächst nur als vereinbart, bis du den Zahlungseingang bestätigt hast."
+      ]
+    ]
+  },
+  {
+    "locale": "de",
+    "slug": "log-a-completed-session",
+    "title": "Eine abgeschlossene Personaltraining-Stunde nachträglich erfassen",
+    "desc": "So erfasst du eine bereits absolvierte Einheit im Kalender und vermeidest doppelte Buchungen oder einen falschen Paketstand.",
+    "intro": "Nicht jede Stunde wird im Voraus geplant. Ein spontanes Training oder ein vergessener Kalendereintrag kann später erfasst werden, ohne erst einen neuen zukünftigen Termin anzulegen. Prüfe zuerst, ob derselbe Termin bereits im Kalender liegt.",
+    "example": "Beispiel: Mittwoch, 17 Uhr, 60 Minuten Training; das Paket enthält noch sechs Einheiten. Nach einmaliger Erfassung einer abgeschlossenen Paketeinheit bleiben fünf. Bei einer echten kostenlosen Probestunde wird keine Paketeinheit abgezogen.",
+    "steps": [
+      "Öffne den Kalender und den Dialog für einen neuen Termin. Wähle den richtigen Kunden, das Datum, die Startzeit und die tatsächliche Dauer der bereits absolvierten Stunde.",
+      "Prüfe das Paket. Für eine normale Paketeinheit muss mindestens eine Einheit verfügbar sein; bei einer echten Probestunde wähle die entsprechende Option.",
+      "Tippe auf „Stunde erfassen“. Falls ein bereits geplanter Termin denselben Zeitraum überlappt, prüfe den Hinweis und schließe den vorhandenen Termin ab, statt ihn doppelt zu erfassen.",
+      "Nach erfolgreicher Speicherung ist die Einheit abgeschlossen; bei einem Paket wird genau eine Einheit abgezogen. Kontrolliere den Reststand.",
+      "War der Eintrag falsch, nutze unmittelbar die angebotene Rückgängig-Funktion, solange sie sichtbar ist. Bei einer später entdeckten Abweichung prüfe den Eintrag und den Paketverlauf, bevor du eine Korrektur vornimmst."
+    ],
+    "cautions": [
+      "Erfasse nur tatsächlich absolvierte Stunden als abgeschlossen. Abgesagte oder ausgefallene Termine sind davon zu unterscheiden.",
+      "Ohne verfügbares Paket nicht versehentlich eine reguläre bezahlte Stunde als kostenlose Probe erfassen.",
+      "Wiederkehrende zukünftige Termine werden geplant, nicht als bereits absolviert erfasst."
+    ],
+    "faq": [
+      [
+        "Muss ich die Stunde zuerst als Termin buchen?",
+        "Nein. Im Dialog kannst du eine tatsächlich absolvierte einzelne Stunde unmittelbar erfassen."
+      ],
+      [
+        "Werden zwei Einheiten abgezogen, wenn die Stunde bereits geplant war?",
+        "Nein, wenn du den vorhandenen geplanten Termin abschließt und keinen zweiten Eintrag anlegst."
+      ]
+    ]
+  }
+]

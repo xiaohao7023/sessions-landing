@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "en",
+    "slug": "record-partial-package-payments",
+    "title": "How to Track Partial Payments for a Session Package",
+    "desc": "Keep the total agreed price, cash received, outstanding balance and session credits separate using a manual installment record and a package tracker.",
+    "intro": "A client can owe you money even when they have sessions left. A separate payment ledger and the remaining session count answer different questions: how much cash has arrived, and how much coaching remains.",
+    "example": "A client agrees to 10 sessions at $60 each, for $600. They pay $400 on Monday and complete three sessions. Your record shows seven sessions remaining and $200 outstanding. Receiving the last $200 does not change the seven-session balance.",
+    "steps": [
+      "Write the agreed package price and session count in your private records. Set up the corresponding session package in Client Session Tracker to track session credits.",
+      "Keep a separate payment ledger: add the $400 actually received, with date and payment note. The calculator below can check the outstanding amount.",
+      "Log completed sessions against the package as you coach. Review the credit balance independently of your payment ledger.",
+      "When the remaining $200 arrives, add it to the manual ledger and recheck the balance before sending a payment summary."
+    ],
+    "cautions": [
+      "Do not mark an agreed payment as received before it arrives.",
+      "A delayed payment, a session credit and a cancellation are different events. Keep the records distinct.",
+      "This workflow uses an external payment ledger and this website's local calculator; Client Session Tracker tracks packages and sessions, not installment collection or automatic payment processing."
+    ],
+    "faq": [
+      [
+        "Does a partial payment change the number of sessions left?",
+        "No. The example assumes the agreed package has ten credits. Record payments as money received and complete sessions separately."
+      ],
+      [
+        "What if the client overpays?",
+        "Check the payment record and agreement first. The calculator shows excess received separately rather than a negative outstanding amount. Do not silently convert extra money into sessions."
+      ]
+    ]
+  },
+  {
+    "locale": "en",
+    "slug": "track-trial-sessions",
+    "title": "How to Track Free Trial Sessions Without Counting Revenue",
+    "desc": "Record an introductory coaching session at zero cost and distinguish trial activity from package sales and payments.",
+    "intro": "A free introduction is useful history, but it is not a paid session or a package sale. Record the actual trial appointment and its outcome without manufacturing a payment.",
+    "example": "A new client attends a 30-minute $0 introduction on Tuesday. The visit happened, so keep the completed trial record. If the client agrees to a paid eight-session package on Thursday, create that package separately and record only the payment actually received.",
+    "steps": [
+      "Create or select the prospective client and schedule the time as a trial where applicable.",
+      "After the introduction, record the real outcome. Leave the trial at zero cost.",
+      "Keep the actual attendance in the client's history. Do not consume a paid package credit for an unrelated trial.",
+      "Only after the client accepts a paid offer, add the agreed package and any payment they actually make."
+    ],
+    "cautions": [
+      "An attended trial is not evidence of a paid sale.",
+      "Do not turn a trial into a paid completed session to inflate revenue.",
+      "If a client already has a package, verify whether the appointment belongs to that package or is genuinely a separate trial."
+    ],
+    "faq": [
+      [
+        "Can I count a free trial in my client history?",
+        "Yes, preserve the trial and outcome as the actual activity, separately from revenue."
+      ],
+      [
+        "Should I create a paid package before the client agrees?",
+        "No. Keep the trial separate until a paid package is agreed."
+      ]
+    ]
+  },
+  {
+    "locale": "en",
+    "slug": "log-a-completed-session",
+    "title": "How to Log a Session You Forgot to Record",
+    "desc": "Recover a completed coaching session that was never booked, with the actual date and package, without recording it twice.",
+    "intro": "If yesterday's appointment happened but never reached the calendar, add the completed session once rather than pretending it is a new upcoming booking. Start by checking the client history for a duplicate.",
+    "example": "A client has an eight-session package. You coached them yesterday at 6 pm, but forgot to mark it. Their history shows no matching completed appointment. Log that real session against the package once; the remaining count goes from eight to seven.",
+    "steps": [
+      "Open the client record and check the relevant day and history. Make sure a completed or no-show record does not already represent the appointment.",
+      "Choose the client, actual session date and time, and correct package.",
+      "Use Log completed to record the session as delivered. Confirm that one appropriate credit has been consumed.",
+      "Review the updated history and remaining credits. If you immediately made a mistake, use the available short Undo action, then recheck."
+    ],
+    "cautions": [
+      "Do not log the same session twice because it appears in two places on a paper calendar.",
+      "Do not backdate sessions that never happened.",
+      "A cancelled appointment is not a completed session; if a no-show consumes a credit under the existing rule, do not add a separate duplicate completion."
+    ],
+    "faq": [
+      [
+        "Can I enter a session that was never booked?",
+        "Yes: after checking history, use the completed-session logging flow with the actual date and correct client."
+      ],
+      [
+        "Will it use a credit?",
+        "A completed package session consumes one credit. Confirm the selected package and the resulting balance."
+      ]
+    ]
+  },
+  {
+    "locale": "en",
+    "slug": "monthly-client-session-summary",
+    "title": "How to Review and Share a Monthly Client Session Summary",
+    "desc": "Prepare a monthly coaching attendance summary from completed session history and remaining package credits.",
+    "intro": "A useful monthly summary answers three things: when the client actually trained, how many sessions were consumed, and what remains. It is not a list of all bookings and is not an invoice.",
+    "example": "In March, one client scheduled eight appointments. Six were completed, one was cancelled, and one was a no-show. Review the status of each appointment and your applicable no-show rule before explaining their balance; six completed does not necessarily equal six consumed.",
+    "steps": [
+      "Open the individual client's history or calendar and review the chosen month.",
+      "Reconcile completed sessions with actual attendance, and keep cancellations and no-shows identified separately.",
+      "Check current package credits and relevant payment records; avoid presenting unrelated transactions as attendance.",
+      "Use the monthly calendar's Share action if a shareable summary is useful. Confirm the month and recipient; include only this client's necessary details."
+    ],
+    "cautions": [
+      "Do not count future or cancelled bookings as training delivered.",
+      "A shareable session summary is not an invoice or tax receipt.",
+      "Do not send another client's details or a full client export to the recipient."
+    ],
+    "faq": [
+      [
+        "Is my monthly summary the total number of booked sessions?",
+        "No. Separate actual completions from other appointment statuses."
+      ],
+      [
+        "Can I use the summary as a payment receipt?",
+        "It is a coaching record, not a formal payment receipt. Keep payment records separate."
+      ]
+    ]
+  },
+  {
+    "locale": "en",
+    "slug": "group-session-booking",
+    "title": "How to Book Several Clients for the Same Time",
+    "desc": "Record a shared coaching time with separate clients, packages and attendance, without mixing their remaining credits.",
+    "intro": "When several people attend one coaching slot, each person's record still needs its own attendance and credits. A small-group session should not turn three client histories into one shared balance.",
+    "example": "Three clients attend at 7 am, each with an active package. The time is shared; A, B and C each have their own completed booking and remaining credits. If the session is a free group trial instead, choose trial for the group, rather than mixing paid and trial statuses in one multi-client selection.",
+    "steps": [
+      "Create the booking and select the clients who are actually expected to attend.",
+      "For a paid multi-client booking, ensure each selected client has a package with credits; the app selects each client's active package. The trial option applies to the entire multi-client selection.",
+      "After the appointment, record the actual attendance of each client in the relevant booking record.",
+      "Review each independent remaining package balance rather than copying one client's result to everyone."
+    ],
+    "cautions": [
+      "A shared coaching time does not mean a shared balance or a group membership pool.",
+      "Record cancelled or absent participants according to the actual status, not automatically as completed.",
+      "Client Session Tracker is coach-managed; it is not a client self-booking or class marketplace."
+    ],
+    "faq": [
+      [
+        "Do I need to put three clients under the same package?",
+        "No. Preserve each client's own package and attendance record."
+      ],
+      [
+        "Can I mix paid and free trial clients in the same group booking?",
+        "The multi-client booking flow uses one booking type for the selection. Record a trial separately from paid clients when applicable; do not assume it can mix the two."
+      ]
+    ]
+  },
+  {
+    "locale": "en",
+    "slug": "export-session-and-payment-records",
+    "title": "How to Export Session Records and Package Payment History",
+    "desc": "Export the two Business-view CSV reports for coaching sessions and package sales, and keep actual payment receipts separate.",
+    "intro": "A package sales report and coaching activity report answer different questions. Use the two Business-view CSV exports for package sales information and session records; compare each with your own actual cash receipts when reconciling payments.",
+    "example": "In April a trainer receives $400 toward a package agreed on March 30 and delivers six sessions from earlier packages. Their cash ledger and April session history answer different questions; package sales and payment receipts also need not represent the same timing.",
+    "steps": [
+      "Open Business and select the relevant date range. Use the same period when comparing reports.",
+      "Choose Export Package Sales to inspect the recorded payment rows (date, client, package, sessions, total price, unit price and type). Reconcile with your own actual cash ledger.",
+      "Choose Export Session Records for session-level activity. Check relevant completed and no-show statuses and their actual dates.",
+      "Open the two CSV files locally to reconcile the records. Protect client names and only share the needed records with the intended recipient."
+    ],
+    "cautions": [
+      "Do not treat bookings, consumed credits and cash received as identical numbers.",
+      "Review the date range before using exported records.",
+      "The exports are recordkeeping tools, not an online payment processor, automatically compliant tax return or invoice generator."
+    ],
+    "faq": [
+      [
+        "Why might the two CSVs disagree?",
+        "Package sales, payments received and training delivered can occur on different dates. Reconcile the cash ledger and chosen reports rather than forcing the totals to match."
+      ],
+      [
+        "What should I check before sharing an export?",
+        "Review any client names, dates and payment information and remove details that the recipient does not need."
+      ]
+    ]
+  }
+]

@@ -359,6 +359,7 @@ page("/docs/","Documentation | Client Session Tracker",
 <h1>Documentation</h1><p class="sub">The short answers, before you move your roster.</p></div></section>
 <section><div class="wrap"><div class="grid c2">
 {card("/docs/faq/","&#10067;","FAQ","Data, sync, clients, pricing questions — answered straight.")}
+{card("/guides/","&#128203;","Practical coaching workflows","Worked examples, detailed steps and local calculators for day-to-day recording.")}
 {card("/docs/moving-from-excel/","&#128200;","Moving from Excel","The one-evening migration routine.")}
 {card("/docs/delete-account/","&#129529;","Deleting your data","There is no account. Here is what deleting the app does.")}
 {card(PRIV,"&#128737;","Privacy policy","What the app collects: nothing.")}
@@ -418,7 +419,8 @@ page("/blog/","Blog | Client Session Tracker",
 <section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; Blog</div>
 <h1>The blog</h1><p class="sub">Questions coaches actually text at 9 pm.</p></div></section>
 <section><div class="wrap"><div class="grid c2">
-{card("/blog/how-many-sessions-left/","&#127915;","\"How many sessions do I have left?\"","The question that ends coaching relationships. Why it happens, and the boring fix that works.")}
+{card("/guides/","&#128203;","Coaching workflow guides and tools","Practical guides to payment records, trials, session logging and export.")}
+{card("/blog/how-many-sessions-left/","&#127915;",chr(34)+"How many sessions do I have left?"+chr(34),"The question that ends coaching relationships. Why it happens, and the boring fix that works.")}
 {card("/blog/trainer-no-show-policy/","&#128683;","Your no-show policy is a bookkeeping problem","24-hour rules are easy to announce and impossible to remember. Make the calendar keep score instead.")}
 {card("/blog/how-many-clients-can-one-personal-trainer-handle/","&#128101;","How many clients can one personal trainer actually handle?","The honest napkin math on capacity &mdash; sessions you can deliver, admin you can't see, and the signs your book is too big.")}
 {card("/blog/how-to-track-personal-training-sessions-left/","&#128203;","How to track personal training sessions left (2026)","A practical weekly system for remaining counts: methods compared, swaps and no-shows, and renewal triggers that never rely on memory.")}
@@ -878,6 +880,10 @@ _tutor_out=os.path.join(ROOT,TUTOR_PATH.strip("/"),"index.html")
 os.makedirs(os.path.dirname(_tutor_out),exist_ok=True)
 with open(_tutor_out,"w",encoding="utf-8") as _tutor_file:
     _tutor_file.write(TUTOR_HTML.replace("@@STORE@@",STORE).replace("@@PRIV@@",PRIV).replace("@@TERMS@@",TERMS).replace("@@MAIL@@",MAIL))
+
+# Independent practical guides. All output is produced by this entry point.
+from growth import render as render_growth
+_growth_paths=render_growth(ROOT, BASE, STORE, head, footer)
 
 # ============ QR + sitemap ============
 

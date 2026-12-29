@@ -13,6 +13,7 @@
   <url><loc>https://sessions.haoapps.tech/features/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/fi/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/fr/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/guides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/he/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/hi/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/hr/</loc><lastmod>2026-12-04</lastmod></url>
@@ -39,6 +40,7 @@
   <url><loc>https://sessions.haoapps.tech/vi/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/zh-hans/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/zh-hant/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ar/guides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/blog/24-hour-cancellation-rule-wording-templates-for-trainers/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/blog/booking-clients-without-a-booking-website/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/blog/client-moving-out-of-town-pt-package/</loc><lastmod>2026-12-28</lastmod></url>
@@ -65,19 +67,60 @@
   <url><loc>https://sessions.haoapps.tech/blog/trainer-no-show-policy/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/blog/trainerize-alternatives-for-in-person-coaches-who-hate-portals/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/blog/when-to-ask-a-client-to-renew-their-package/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/de/guides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/docs/delete-account/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/docs/faq/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/docs/moving-from-excel/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/es/guides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/features/business-view/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/features/no-client-app/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/features/recurring-sessions/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/features/session-packs/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/features/week-calendar/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/fr/guides/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/guides/export-session-and-payment-records/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/guides/group-session-booking/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/guides/log-a-completed-session/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/guides/monthly-client-session-summary/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/guides/record-partial-package-payments/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/guides/track-trial-sessions/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/hu/guides/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/it/guides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/pt/calculadora-preco-aula-personal/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/guides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/pt/planilha-controle-de-aulas-personal-trainer/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ru/guides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/templates/personal-trainer-session-log/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/templates/tutoring-session-log/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/tools/package-payment-balance-calculator/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/tools/pt-package-calculator/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/tools/recurring-session-date-planner/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/tools/session-pack-calculator/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://sessions.haoapps.tech/tools/trainer-rate-calculator/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://sessions.haoapps.tech/templates/tutoring-session-log/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ar/guides/log-a-completed-session/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ar/guides/record-partial-package-payments/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/de/guides/log-a-completed-session/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/de/guides/record-partial-package-payments/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/es/guides/export-session-and-payment-records/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/es/guides/group-session-booking/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/es/guides/log-a-completed-session/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/es/guides/monthly-client-session-summary/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/es/guides/record-partial-package-payments/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/es/guides/track-trial-sessions/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/fr/guides/log-a-completed-session/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/fr/guides/record-partial-package-payments/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/hu/guides/log-a-completed-session/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/hu/guides/record-partial-package-payments/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/it/guides/log-a-completed-session/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/it/guides/record-partial-package-payments/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/guides/export-session-and-payment-records/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/guides/group-session-booking/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/guides/log-a-completed-session/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/guides/monthly-client-session-summary/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/guides/record-partial-package-payments/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/guides/track-trial-sessions/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/tools/package-payment-balance-calculator/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/pt/tools/recurring-session-date-planner/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ru/guides/log-a-completed-session/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://sessions.haoapps.tech/ru/guides/record-partial-package-payments/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>

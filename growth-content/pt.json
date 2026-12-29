@@ -1,0 +1,180 @@
+[
+  {
+    "locale": "pt",
+    "slug": "record-partial-package-payments",
+    "title": "Como controlar pagamentos parcelados de pacotes de aulas",
+    "desc": "Separe parcelas recebidas, saldo a pagar e aulas disponíveis.",
+    "intro": "Quando um aluno paga um pacote em etapas, mantenha o controle financeiro separado da frequência. Uma planilha simples de recebimentos evita confundir dinheiro pendente com aulas restantes.",
+    "example": "Exemplo: 10 aulas por R$ 1.000, com R$ 600 recebidos hoje e R$ 300 depois. Faltam R$ 100; se 4 aulas foram realizadas, restam 6.",
+    "steps": [
+      "Anote o valor combinado, a moeda, o número de aulas e os vencimentos.",
+      "Registre cada pagamento somente quando recebido: data, valor e forma de pagamento.",
+      "Some os recebimentos e subtraia do valor combinado; se houver pagamento a maior, registre à parte.",
+      "Use o Client Session Tracker para acompanhar agendamentos e créditos; mantenha as parcelas em um registro financeiro separado."
+    ],
+    "cautions": [
+      "O aplicativo não é um meio de cobrança nem oferece lançamento de várias parcelas nesse fluxo.",
+      "Não marque promessa de pagamento como dinheiro recebido."
+    ],
+    "faq": [
+      [
+        "O saldo a pagar é o mesmo que aulas restantes?",
+        "Não. Um aluno pode ter saldo financeiro pendente e já ter usado parte do pacote."
+      ],
+      [
+        "O app recebe pagamentos?",
+        "Não. Use seu meio de cobrança habitual e registre os valores efetivamente recebidos à parte."
+      ]
+    ],
+    "more": "/features/session-packs/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "track-trial-sessions",
+    "title": "Como registrar aulas experimentais gratuitas",
+    "desc": "Organize aulas de avaliação sem misturá-las com receitas e pacotes pagos.",
+    "intro": "Uma aula experimental permite conhecer o aluno sem vender uma aula que ainda não foi contratada. Registre a presença separadamente: assim você sabe quem participou e não infla a receita.",
+    "example": "Exemplo: Ana faz 30 minutos de aula experimental a R$ 0. Depois decide comprar 8 aulas. A visita inicial continua no histórico e o novo pacote começa com 8 créditos.",
+    "steps": [
+      "Selecione o aluno e o horário da aula.",
+      "Marque explicitamente a opção de aula experimental gratuita.",
+      "Registre a conclusão quando a aula acontecer.",
+      "Se houver contratação posterior, crie um novo pacote pago com os créditos combinados."
+    ],
+    "cautions": [
+      "Uma aula experimental não representa receita recebida.",
+      "Não desconte um crédito pago de uma aula marcada como experimental."
+    ],
+    "faq": [
+      [
+        "Preciso criar um pacote fictício?",
+        "Não. Use a opção de aula experimental."
+      ],
+      [
+        "Posso vender um pacote depois?",
+        "Sim. O novo pacote é um registro separado e a visita inicial continua no histórico."
+      ]
+    ],
+    "more": "/features/session-packs/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "log-a-completed-session",
+    "title": "Como registrar uma aula já realizada que ficou faltando",
+    "desc": "Atualize o histórico e o saldo do pacote sem criar uma aula duplicada.",
+    "intro": "O aluno treinou ontem, mas você esqueceu de registrar. Em vez de agendar outra aula para hoje, registre a atividade na data em que aconteceu.",
+    "example": "Exemplo: um pacote de 10 aulas tinha 7 créditos. Ao registrar a aula de ontem como concluída, restam 6, caso ainda não tenha sido registrada.",
+    "steps": [
+      "Abra o fluxo de agendamento ou registro de aula.",
+      "Selecione o aluno, a data e o horário reais e o pacote correspondente.",
+      "Escolha registrar como concluída, não apenas agendar.",
+      "Confira o histórico e o saldo. Caso tenha lançado por engano, use Desfazer enquanto a opção estiver disponível."
+    ],
+    "cautions": [
+      "Confira se a aula não consta do calendário antes de criá-la."
+    ],
+    "faq": [
+      [
+        "Reservar é o mesmo que concluir?",
+        "Não. O registro de conclusão consome o crédito; um horário futuro não equivale a presença."
+      ],
+      [
+        "Posso corrigir um lançamento errado?",
+        "Use Desfazer dentro do breve período apresentado e confira o histórico antes de registrar novamente."
+      ]
+    ],
+    "more": "/blog/how-to-track-personal-training-sessions-left/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "monthly-client-session-summary",
+    "title": "Como conferir e compartilhar o resumo mensal de aulas de um aluno",
+    "desc": "Use o calendário mensal do aluno para revisar as aulas concluídas e esclarecer os créditos usados.",
+    "intro": "No fim do mês, alunos podem querer saber quantas aulas fizeram. O calendário mensal ajuda a revisar o histórico de cada pessoa antes de compartilhar um resumo.",
+    "example": "Exemplo: em março foram marcadas 8 aulas, mas só 6 concluídas. Confira os estados de cada aula, em vez de informar que as 8 aconteceram.",
+    "steps": [
+      "Abra o cadastro do aluno e o histórico de aulas.",
+      "Escolha o mês desejado e confira as aulas concluídas no calendário.",
+      "Compare datas e créditos com o pacote, considerando ausências e cancelamentos.",
+      "Use o resumo compartilhável, revise nome e período, e envie somente ao aluno correto."
+    ],
+    "cautions": [
+      "Proteja as informações do aluno ao compartilhar."
+    ],
+    "faq": [
+      [
+        "Posso usar o número total de reservas como aulas realizadas?",
+        "Não. Confira o estado de conclusão."
+      ],
+      [
+        "O resumo mensal é uma nota fiscal?",
+        "Não. Trata-se de um resumo de atividades, não de um documento fiscal."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "group-session-booking",
+    "title": "Como agendar vários alunos no mesmo horário",
+    "desc": "Organize uma aula em pequeno grupo com o histórico e os créditos de cada aluno separados.",
+    "intro": "Quando três alunos treinam juntos, a mesma hora aparece na agenda, mas cada pessoa possui seu próprio pacote e histórico.",
+    "example": "Exemplo: três alunos têm respectivamente 4, 5 e 2 créditos. Reserve o mesmo horário para os três, verificando os respectivos pacotes.",
+    "steps": [
+      "Abra um novo agendamento e selecione vários alunos.",
+      "Escolha data e horário, e confirme que cada aluno possui um pacote válido com créditos.",
+      "Salve a reserva e confira os registros individuais.",
+      "Ao terminar, confira os estados de cada aula e os saldos correspondentes."
+    ],
+    "cautions": [
+      "O tipo de aula experimental vale para todo o grupo; não misture aula grátis e paga na mesma seleção.",
+      "Use uma entrada separada para uma aula experimental, conforme o app permitir. Não há repetição automática para seleção múltipla."
+    ],
+    "faq": [
+      [
+        "Os créditos ficam juntos?",
+        "Não. Cada aluno tem seu próprio registro de aula."
+      ],
+      [
+        "É possível misturar alunos pagos e experimentais na mesma seleção?",
+        "Não. O fluxo usa o mesmo tipo para o grupo."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "export-session-and-payment-records",
+    "title": "Como exportar registros de aulas e vendas de pacotes",
+    "desc": "Escolha o período certo e diferencie registros de aulas dos registros de vendas.",
+    "intro": "Para revisar o mês, separe o trabalho entregue dos valores registrados como vendas. São dois indicadores diferentes.",
+    "example": "Exemplo: você concluiu 18 aulas no mês, mas vendeu dois pacotes no mesmo período. Não multiplique 18 por um preço e trate o resultado como pagamento recebido.",
+    "steps": [
+      "Abra a área de negócios e selecione o intervalo desejado.",
+      "Escolha a exportação de vendas de pacotes para revisar registros financeiros disponíveis.",
+      "Escolha a exportação de registros de aulas para revisar os registros de sessões consumidas.",
+      "Abra os CSVs, confira período e conteúdo, e guarde cada arquivo em local seguro."
+    ],
+    "cautions": [
+      "Os arquivos podem incluir nomes dos alunos. Compartilhe somente quando necessário.",
+      "Não trate a exportação como comprovante bancário ou documento fiscal."
+    ],
+    "faq": [
+      [
+        "Por que os dois relatórios podem ter totais diferentes?",
+        "Pagamentos e aulas realizadas não acontecem necessariamente no mesmo período."
+      ],
+      [
+        "O app faz a cobrança ou emite nota fiscal?",
+        "Não. Use seu processo financeiro e fiscal habitual."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Experimente o Client Session Tracker"
+  }
+]
