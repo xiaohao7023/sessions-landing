@@ -170,5 +170,485 @@
         "Non. Utilisez votre propre processus de paiement et de comptabilité."
       ]
     ]
+  },
+  {
+    "locale": "fr",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Suivre les séances prépayées d'un client",
+    "desc": "Vérifiez les séances utilisées et le solde du forfait.",
+    "intro": "Le calendrier montre les rendez-vous, pas nécessairement les crédits consommés.",
+    "example": "Sur dix séances, trois sont terminées et une absence est comptabilisée selon l'accord : il en reste six.",
+    "steps": [
+      "Créer une fiche client et son forfait",
+      "Associer chaque rendez-vous au bon forfait",
+      "Indiquer le statut réel après la séance",
+      "Vérifier le solde avant la prochaine réservation"
+    ],
+    "cautions": [
+      "Une annulation ne consomme pas de crédit; n'appliquez le statut d'absence que si l'accord le justifie."
+    ],
+    "faq": [
+      [
+        "Une réservation future est-elle une séance réalisée ?",
+        "Non, vérifiez son statut."
+      ],
+      [
+        "Puis-je mélanger les soldes des clients ?",
+        "Non, conservez les forfaits séparément."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Organiser son calendrier de coaching hebdomadaire",
+    "desc": "Vérifiez les rendez-vous et les intervalles disponibles.",
+    "intro": "Une vue hebdomadaire aide à anticiper déplacements, préparation et pauses.",
+    "example": "Une séance de 9 h à 10 h précède un rendez-vous à 10 h 30 : il ne reste que 30 minutes.",
+    "steps": [
+      "Examiner le planning de la semaine",
+      "Prévoir des temps de déplacement",
+      "Confirmer client, durée et forfait",
+      "Vérifier le calendrier après un changement"
+    ],
+    "cautions": [
+      "Un créneau vide n'est pas nécessairement assez long pour une séance."
+    ],
+    "faq": [
+      [
+        "Le client réserve-t-il lui-même ?",
+        "Non, le coach gère le calendrier."
+      ],
+      [
+        "Existe-t-il une vue quotidienne ?",
+        "Oui, avec la vue hebdomadaire."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Planifier des séances récurrentes en fonction du forfait",
+    "desc": "Évitez de programmer plus de séances que les crédits disponibles.",
+    "intro": "Les rendez-vous réguliers réduisent la gestion répétitive, dans la limite des crédits du forfait.",
+    "example": "Huit crédits à raison de deux séances par semaine couvrent quatre semaines sans changement.",
+    "steps": [
+      "Sélectionner le client et un forfait avec des crédits",
+      "Choisir les jours ou l'intervalle de répétition",
+      "Vérifier les dates générées et leur nombre",
+      "Ajuster chaque rendez-vous selon les événements réels"
+    ],
+    "cautions": [
+      "Une série est limitée à 30 occurrences et n'est pas disponible avec plusieurs clients sélectionnés."
+    ],
+    "faq": [
+      [
+        "Les réservations futures consomment-elles immédiatement les crédits ?",
+        "Non, le statut réel de la séance détermine la consommation."
+      ],
+      [
+        "Puis-je répéter un groupe de clients ?",
+        "Pas avec ce parcours."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Gérer les fiches clients sans feuilles de calcul dispersées",
+    "desc": "Regroupez les informations, forfaits et séances de chaque client.",
+    "intro": "Des informations éparpillées entre messages et agendas rendent les soldes difficiles à vérifier.",
+    "example": "Deux clients achètent cinq séances chacun; l'un en réalise deux et l'autre une. Il leur reste trois et quatre séances.",
+    "steps": [
+      "Créer une fiche avec les seules données nécessaires",
+      "Renseigner le forfait convenu",
+      "Associer chaque séance au bon client",
+      "Consulter l'historique avant de discuter de la suite"
+    ],
+    "cautions": [
+      "Évitez de collecter des données personnelles inutiles; vérifiez les informations partagées."
+    ],
+    "faq": [
+      [
+        "Le client doit-il installer l'application ?",
+        "Non, le coach gère les dossiers."
+      ],
+      [
+        "Puis-je voir les anciennes séances ?",
+        "Oui, dans l'historique du client."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Faire le bilan de son activité de coaching sur une période",
+    "desc": "Distinguez ventes enregistrées, séances et forfaits actifs.",
+    "intro": "Compter des rendez-vous ne suffit pas pour comprendre les services rendus ou les ventes.",
+    "example": "Un forfait vendu en février est utilisé en mars : vente et séances sont à examiner séparément.",
+    "steps": [
+      "Ouvrir l'espace de gestion",
+      "Sélectionner la période",
+      "Examiner les ventes, séances et forfaits comme indicateurs distincts",
+      "Exporter les relevés utiles"
+    ],
+    "cautions": [
+      "Les relevés ne constituent ni rapprochement bancaire ni facture fiscale."
+    ],
+    "faq": [
+      [
+        "Les séances réalisées équivalent-elles aux recettes ?",
+        "Non, consultez les ventes séparément."
+      ],
+      [
+        "Puis-je exporter les données ?",
+        "Oui, selon les options de ventes de forfaits et de séances."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Organiser les cours particuliers sans portail client",
+    "desc": "Gérez votre agenda sans imposer une application à vos clients.",
+    "intro": "On peut confirmer les rendez-vous via son canal habituel et les consigner dans son propre calendrier.",
+    "example": "Une élève demande un cours à 14 h par message; confirmez puis ajoutez le créneau.",
+    "steps": [
+      "Confirmer le rendez-vous directement",
+      "Créer la fiche et le forfait éventuel",
+      "Inscrire le rendez-vous dans Client Session Tracker",
+      "En cas de changement, prévenir le client et modifier la réservation"
+    ],
+    "cautions": [
+      "Ce parcours ne promet pas de rappels envoyés aux clients, de site de réservation ou d'encaissement."
+    ],
+    "faq": [
+      [
+        "Le client doit-il créer un compte ?",
+        "Non, le coach tient l'agenda."
+      ],
+      [
+        "L'application fournit-elle un lien de réservation ?",
+        "Pas dans ce parcours."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Choisir le nombre de séances d'un forfait",
+    "desc": "Adaptez le volume au rythme et aux disponibilités convenus.",
+    "intro": "Un forfait ne doit pas avoir une taille standard pour tous les clients.",
+    "example": "Huit séances à raison de deux par semaine couvrent environ quatre semaines; une par semaine, huit semaines.",
+    "steps": [
+      "Convenir d'une fréquence réaliste",
+      "Calculer le nombre de séances de la période",
+      "Confirmer prix et conditions",
+      "Créer le forfait et suivre son utilisation"
+    ],
+    "cautions": [
+      "Cet exemple concerne la planification, pas une prescription d'entraînement."
+    ],
+    "faq": [
+      [
+        "Dix séances sont-elles toujours préférables ?",
+        "Non, cela dépend de l'accord."
+      ],
+      [
+        "Peut-on gérer différentes tailles de forfait ?",
+        "Oui, saisissez le nombre convenu."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Calculer le prix par séance d'un forfait",
+    "desc": "Comparez les prix à partir des montants réellement convenus.",
+    "intro": "Diviser un prix total par le nombre de séances permet de comprendre le tarif unitaire, pas le bénéfice.",
+    "example": "Huit séances pour 400 € donnent 50 € par séance, avant les dépenses.",
+    "steps": [
+      "Noter le prix total et le nombre de séances",
+      "Diviser le prix par le nombre",
+      "Comparer avec les coûts et le tarif à l'unité",
+      "Consigner le forfait en séparant crédits et paiements"
+    ],
+    "cautions": [
+      "Les montants sont des exemples, pas des tarifs de marché ni des conseils fiscaux."
+    ],
+    "faq": [
+      [
+        "Est-ce le bénéfice ?",
+        "Non, c'est le prix moyen avant les coûts."
+      ],
+      [
+        "L'application encaisse-t-elle le paiement ?",
+        "Non, utilisez votre moyen habituel."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Vérifier les crédits avant de parler de renouvellement",
+    "desc": "Repérez les forfaits presque épuisés sans renouvellement automatique.",
+    "intro": "Un contrôle à l'avance évite une surprise au prochain rendez-vous.",
+    "example": "Il reste deux séances sur dix. Vérifiez les rendez-vous à venir avant de discuter d'un renouvellement.",
+    "steps": [
+      "Consulter les forfaits à solde faible",
+      "Vérifier les séances effectivement réalisées",
+      "Demander au client s'il souhaite continuer",
+      "Créer un nouveau forfait après accord en conservant l'ancien"
+    ],
+    "cautions": [
+      "Un faible solde n'autorise pas un prélèvement ni un renouvellement automatique."
+    ],
+    "faq": [
+      [
+        "Le paiement du renouvellement est-il automatique ?",
+        "Non, l'application aide à suivre les crédits."
+      ],
+      [
+        "L'ancien forfait est-il conservé ?",
+        "Oui, conservez les anciens relevés."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Vérifier la date d'expiration d'un forfait de coaching",
+    "desc": "Distinguez date convenue et séances restantes.",
+    "intro": "Un forfait peut arriver à son terme avec des crédits disponibles. Vérifiez les conditions avant de décider.",
+    "example": "Le forfait se termine le 30 juin avec deux séances restantes. Discutez de la situation avec le client.",
+    "steps": [
+      "Noter début et fin convenus si applicable",
+      "Vérifier date et solde avant une nouvelle réservation",
+      "Discuter des changements éventuels",
+      "Mettre les informations à jour en conservant l'historique"
+    ],
+    "cautions": [
+      "Ne supposez pas qu'une expiration supprime des droits ou déclenche des frais; les accords et règles locales varient."
+    ],
+    "faq": [
+      [
+        "Expiration signifie-t-elle zéro crédit ?",
+        "Non, ce sont deux données distinctes."
+      ],
+      [
+        "L'application tranche-t-elle les litiges ?",
+        "Non, elle organise les informations."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Enregistrer une séance de rattrapage sans double décompte",
+    "desc": "Vérifiez le rendez-vous initial avant la séance de remplacement.",
+    "intro": "Un report doit conserver une trace claire du premier rendez-vous et de ce qui s'est réellement passé.",
+    "example": "Mardi est annulé et le client vient jeudi. Vérifiez mardi avant d'enregistrer jeudi comme réalisé.",
+    "steps": [
+      "Ouvrir le rendez-vous initial",
+      "Indiquer le statut conforme aux faits et à l'accord",
+      "Déplacer ou créer la séance convenue",
+      "Vérifier historique et solde après la séance"
+    ],
+    "cautions": [
+      "Le statut d'absence consomme un crédit; utilisez-le uniquement si cela s'applique."
+    ],
+    "faq": [
+      [
+        "Une annulation consomme-t-elle un crédit ?",
+        "Non, le statut annulé n'en consomme pas."
+      ],
+      [
+        "Comment éviter un doublon ?",
+        "Contrôlez le premier rendez-vous avant le remplacement."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Une liste de vérification hebdomadaire pour coach indépendant",
+    "desc": "Contrôlez planning, crédits et relevés de ventes régulièrement.",
+    "intro": "Une routine courte repère les séances oubliées, les soldes incohérents et les modifications d'horaires.",
+    "example": "Vendredi : quatre séances réalisées, une encore marquée comme prévue, deux forfaits presque épuisés.",
+    "steps": [
+      "Vérifier les statuts de la semaine",
+      "Consigner les séances oubliées seulement si absentes de l'historique",
+      "Contrôler les forfaits actifs et les faibles soldes",
+      "Vérifier séparément les prochains rendez-vous et les ventes"
+    ],
+    "cautions": [
+      "Cette routine ne remplace pas les contrôles bancaires ou fiscaux."
+    ],
+    "faq": [
+      [
+        "À quelle fréquence effectuer cette revue ?",
+        "Choisissez un rythme adapté à votre activité."
+      ],
+      [
+        "Une réservation future est-elle une prestation fournie ?",
+        "Non, vérifiez le statut réel."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Passer d'un tableur à une application de suivi des séances",
+    "desc": "Vérifiez les soldes existants avant de créer les nouveaux dossiers.",
+    "intro": "Commencez avec des données confirmées plutôt que d'inventer des séances anciennes.",
+    "example": "Le tableur indique douze séances achetées, cinq utilisées : le solde confirmé est sept.",
+    "steps": [
+      "Sauvegarder le tableur",
+      "Vérifier client, forfait et solde",
+      "Saisir les données fiables et conserver l'archive ancienne",
+      "Comparer les relevés la première semaine avant d'abandonner le double suivi"
+    ],
+    "cautions": [
+      "Ne supposez pas un import Excel automatique; n'envoyez pas les données clients à un service non vérifié."
+    ],
+    "faq": [
+      [
+        "Puis-je supprimer le tableur immédiatement ?",
+        "Conservez une copie jusqu'à la vérification."
+      ],
+      [
+        "Dois-je recréer toutes les séances passées ?",
+        "Seulement si nécessaire et avec des données fiables."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Confirmer les rendez-vous sans site de réservation",
+    "desc": "Transformez un horaire convenu en rendez-vous dans votre agenda.",
+    "intro": "Les coachs peuvent continuer à utiliser leur messagerie habituelle sans proposer de portail séparé.",
+    "example": "Un client demande mardi à 16 h. Vérifiez disponibilité, durée et forfait avant de confirmer.",
+    "steps": [
+      "Vérifier la disponibilité",
+      "Convenir date, heure, durée et prestation",
+      "Inscrire le rendez-vous dans l'agenda géré par le coach",
+      "En cas de changement, actualiser et confirmer directement"
+    ],
+    "cautions": [
+      "Il ne s'agit pas d'une plateforme de réservation en libre-service."
+    ],
+    "faq": [
+      [
+        "Le client choisit-il ses créneaux en ligne ?",
+        "Pas dans ce parcours."
+      ],
+      [
+        "Puis-je conserver ma messagerie habituelle ?",
+        "Oui, utilisez-la pour confirmer."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Distinguer rendez-vous et crédits consommés",
+    "desc": "Ne comptez pas tous les événements du calendrier comme séances réalisées.",
+    "intro": "Le calendrier montre le projet; le relevé des crédits reflète les statuts réellement consommateurs.",
+    "example": "Cinq événements : trois terminés, un futur et un annulé. Seuls les statuts consommant un crédit modifient le solde.",
+    "steps": [
+      "Conserver un rendez-vous identifiable par client",
+      "Vérifier le statut après le rendez-vous",
+      "Associer au forfait ou à la séance d'essai",
+      "Comparer le solde à l'historique"
+    ],
+    "cautions": [
+      "Ne comptez pas deux fois un déplacement de rendez-vous ni les événements comme preuve de paiement."
+    ],
+    "faq": [
+      [
+        "Tous les événements consomment-ils un crédit ?",
+        "Non, le statut est déterminant."
+      ],
+      [
+        "Forfait et calendrier sont-ils identiques ?",
+        "Non, le forfait contient les crédits convenus et restants."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Essayez Client Session Tracker"
+  },
+  {
+    "locale": "fr",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Comparer séances à l'unité et forfaits prépayés",
+    "desc": "Choisissez un nombre de crédits adapté à la fréquence convenue.",
+    "intro": "Une séance à l'unité répond à un besoin ponctuel; un forfait peut simplifier plusieurs rendez-vous.",
+    "example": "Un client commande une séance, un autre huit. Consignez les services réellement convenus.",
+    "steps": [
+      "Clarifier s'il s'agit d'une séance ou d'un nombre fixe de crédits",
+      "Convenir de la durée, du contenu et du prix",
+      "Consigner la séance payante ou le forfait",
+      "Vérifier statuts et solde"
+    ],
+    "cautions": [
+      "Ne promettez pas une adhésion, facturation récurrente ou collecte automatique dans l'application."
+    ],
+    "faq": [
+      [
+        "Un forfait est-il toujours un abonnement ?",
+        "Non, il peut s'agir d'un nombre fixe de crédits."
+      ],
+      [
+        "Puis-je enregistrer une seule séance payante ?",
+        "Oui, utilisez le parcours approprié."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Essayez Client Session Tracker"
   }
 ]

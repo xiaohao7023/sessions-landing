@@ -170,5 +170,485 @@
         "Nein. Nutze deine eigenen Zahlungs- und Buchhaltungsabläufe."
       ]
     ]
+  },
+  {
+    "locale": "de",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Vorausbezahlte Trainingsstunden im Blick behalten",
+    "desc": "Prüfe genutzte und verbleibende Einheiten für jeden Kunden.",
+    "intro": "Ein Kalender zeigt Termine, aber nicht automatisch, wie viele Einheiten eines Pakets verbraucht wurden. Führe die Pakete getrennt.",
+    "example": "Ein Zehnerpaket enthält drei abgeschlossene Einheiten und einen gemäß Vereinbarung als verbraucht erfassten Ausfall. Sechs Einheiten bleiben.",
+    "steps": [
+      "Lege den Kunden und das vereinbarte Paket an.",
+      "Ordne Termine dem richtigen Paket zu.",
+      "Erfasse nach dem Termin den tatsächlichen Status.",
+      "Prüfe vor dem nächsten Termin die Reststunden."
+    ],
+    "cautions": [
+      "Erfasse einen Nichterscheinens-Status nur, wenn dies zur Vereinbarung passt; stornierte Termine verbrauchen keine Einheit."
+    ],
+    "faq": [
+      [
+        "Zählt eine künftige Buchung als abgeschlossen?",
+        "Nein, prüfe den tatsächlichen Status."
+      ],
+      [
+        "Kann ich Reststunden mehrerer Kunden zusammenführen?",
+        "Halte jedes Paket getrennt."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Einen Wochenplan für Personal Training organisieren",
+    "desc": "Prüfe Termine und Lücken, bevor du weitere Zeiten zusagst.",
+    "intro": "Die Wochenansicht hilft dir, Trainingsstunden, Fahrtzeit, Vorbereitung und Pausen zu berücksichtigen.",
+    "example": "Das Training um 9 Uhr dauert eine Stunde, das nächste beginnt um 10:30 Uhr. Dazwischen liegen nur 30 Minuten.",
+    "steps": [
+      "Prüfe den Wochenkalender vor der Zeitabsprache.",
+      "Plane Puffer für Anfahrt und Vorbereitung.",
+      "Bestätige Kunde, Paket, Beginn und Dauer.",
+      "Kontrolliere den Kalender nach Änderungen erneut."
+    ],
+    "cautions": [
+      "Eine freie Lücke bedeutet nicht automatisch, dass sie für eine vollständige Einheit ausreicht."
+    ],
+    "faq": [
+      [
+        "Buchen Kunden selbst über die App?",
+        "Nein, du verwaltest deinen eigenen Kalender."
+      ],
+      [
+        "Gibt es Tages- und Wochenansichten?",
+        "Ja, nutze die verfügbaren Kalenderansichten."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Wiederkehrende Termine passend zum Stundenpaket planen",
+    "desc": "Plane regelmäßige Termine, ohne die verbleibenden Einheiten zu überschreiten.",
+    "intro": "Eine Terminserie spart Verwaltungsarbeit, wird aber durch die Reststunden des ausgewählten Pakets begrenzt.",
+    "example": "Acht verbleibende Einheiten mit Terminen am Montag und Donnerstag reichen bei unverändertem Plan vier Wochen.",
+    "steps": [
+      "Wähle Kunde und geeignetes Paket mit Reststunden.",
+      "Lege Wiederholungstage oder Intervalle fest.",
+      "Prüfe erzeugte Termine und Anzahl.",
+      "Passe die einzelnen Termine an den tatsächlichen Verlauf an."
+    ],
+    "cautions": [
+      "Eine Serie umfasst höchstens 30 Termine; für Mehrfachauswahl von Kunden ist die Wiederholung nicht verfügbar."
+    ],
+    "faq": [
+      [
+        "Verbrauchen alle zukünftigen Termine sofort Einheiten?",
+        "Nein, der tatsächliche Terminstatus ist ausschlaggebend."
+      ],
+      [
+        "Kann ich eine ganze Gruppe wiederholt buchen?",
+        "Nicht über diese Funktion."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Kundenakten statt verstreuter Tabellen verwalten",
+    "desc": "Halte Kundendaten, Pakete und Trainingshistorie zusammen.",
+    "intro": "Wenn Infos über Nachrichten, Kalender und Tabellen verteilt sind, geht der Überblick über Einheiten und Kunden verloren.",
+    "example": "Zwei Kunden kaufen je fünf Einheiten. Einer absolviert zwei, der andere eine. Es bleiben drei beziehungsweise vier.",
+    "steps": [
+      "Lege je Kunde ein Profil mit nur notwendigen Daten an.",
+      "Erfasse das vereinbarte Paket für die richtige Person.",
+      "Buche und dokumentiere Einheiten beim jeweiligen Kunden.",
+      "Prüfe die Historie, bevor du eine Fortsetzung besprichst."
+    ],
+    "cautions": [
+      "Vermeide unnötige personenbezogene Angaben und prüfe Inhalte vor dem Teilen."
+    ],
+    "faq": [
+      [
+        "Muss der Kunde die App installieren?",
+        "Nein, die Verwaltung übernimmt der Coach."
+      ],
+      [
+        "Kann ich frühere Einheiten ansehen?",
+        "Ja, in der Kundenhistorie."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Das eigene Coaching-Geschäft für einen Zeitraum auswerten",
+    "desc": "Betrachte Paketverkäufe, dokumentierte Einheiten und aktive Pakete getrennt.",
+    "intro": "Eine bloße Liste von Kalenderterminen sagt nicht, welche Leistungen erfolgt sind oder welche Verkäufe erfasst wurden.",
+    "example": "Ein im Februar verkauftes Paket wird im März genutzt. Verkauf und Training gehören in verschiedene Monatsübersichten.",
+    "steps": [
+      "Öffne die Geschäftsübersicht.",
+      "Wähle den gewünschten Zeitraum.",
+      "Prüfe Paketverkäufe, Einheiten und aktive Pakete als getrennte Kennzahlen.",
+      "Exportiere bei Bedarf die entsprechenden Daten."
+    ],
+    "cautions": [
+      "Die Übersicht ist kein Bankabgleich, keine Rechnung und kein Steuerbeleg."
+    ],
+    "faq": [
+      [
+        "Sind absolvierte Einheiten gleichbedeutend mit Einnahmen?",
+        "Nein, prüfe die erfassten Verkäufe separat."
+      ],
+      [
+        "Kann ich Daten exportieren?",
+        "Ja, über den Export der Paketverkäufe oder Trainingsaufzeichnungen."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Einzeltraining ohne Kundenportal organisieren",
+    "desc": "Verwalte eigene Termine, ohne dass deine Kunden eine weitere App installieren müssen.",
+    "intro": "Selbstständige Coaches können Termine weiterhin über ihre bevorzugten Kommunikationswege vereinbaren und im eigenen Kalender verwalten.",
+    "example": "Eine Kundin fragt per Nachricht nach 14 Uhr. Du bestätigst den Termin und erfasst ihn im Kalender.",
+    "steps": [
+      "Bestätige die Zeit direkt mit dem Kunden.",
+      "Lege bei Bedarf Kundenprofil und Paket an.",
+      "Erfasse den Termin in Client Session Tracker.",
+      "Bei Änderungen kommuniziere wie gewohnt und aktualisiere die Buchung."
+    ],
+    "cautions": [
+      "Versprich keine automatischen Kundennachrichten, Buchungswebsite oder Zahlungsabwicklung."
+    ],
+    "faq": [
+      [
+        "Benötigt der Kunde ein Konto?",
+        "Nein, der Coach führt die Terminverwaltung."
+      ],
+      [
+        "Sendet die App einen Buchungslink?",
+        "Nicht in diesem Ablauf."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Die Anzahl der Einheiten eines Trainingspakets festlegen",
+    "desc": "Wähle eine Paketgröße nach Terminrhythmus und verfügbarer Zeit.",
+    "intro": "Nicht jedes Angebot benötigt die gleiche Zahl an Einheiten. Entscheidend sind realistische Termine, nicht eine pauschale Zahl.",
+    "example": "Bei zwei Einheiten pro Woche können acht Termine vier Wochen abdecken; bei einer Einheit pro Woche acht Wochen.",
+    "steps": [
+      "Vereinbare einen realistischen Terminrhythmus.",
+      "Berechne die Zahl der Einheiten im geplanten Zeitraum.",
+      "Besprich Preis und Bedingungen.",
+      "Lege das vereinbarte Paket an und prüfe seine Nutzung."
+    ],
+    "cautions": [
+      "Die Beispiele dienen der Terminplanung, nicht einer Trainingsempfehlung."
+    ],
+    "faq": [
+      [
+        "Sind zehn Einheiten immer besser als acht?",
+        "Nein, das hängt von der Vereinbarung ab."
+      ],
+      [
+        "Kann ich verschiedene Paketgrößen erfassen?",
+        "Ja, entsprechend der vereinbarten Einheiten."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Den Preis je Einheit eines Trainingspakets berechnen",
+    "desc": "Vergleiche Einheitskosten anhand des vereinbarten Gesamtpreises.",
+    "intro": "Der Paketpreis lässt sich besser einschätzen, wenn du ihn durch die enthaltenen Trainingsstunden teilst. Das Ergebnis ist nicht der Gewinn.",
+    "example": "Acht Einheiten kosten 400 €. Das entspricht 50 € pro Einheit vor Kosten.",
+    "steps": [
+      "Notiere Gesamtpreis und Einheitenzahl.",
+      "Teile den Preis durch die Anzahl der Einheiten.",
+      "Vergleiche den Betrag mit Kosten und Einzelstundenpreis.",
+      "Dokumentiere das vereinbarte Paket und halte Reststunden von Zahlungsdaten getrennt."
+    ],
+    "cautions": [
+      "Beispielbeträge sind keine Marktpreise oder Steuerberatung."
+    ],
+    "faq": [
+      [
+        "Zeigt der Betrag den Gewinn?",
+        "Nein, dafür müssen Kosten berücksichtigt werden."
+      ],
+      [
+        "Kann die App den Kunden belasten?",
+        "Nein, nutze deinen gewöhnlichen Zahlungsweg."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Reststunden vor einem Verlängerungsgespräch prüfen",
+    "desc": "Erkenne niedrige Restguthaben, ohne automatisch zu verlängern.",
+    "intro": "Eine rechtzeitige Prüfung unterstützt die nächste Terminabsprache, ersetzt aber nicht die Zustimmung des Kunden.",
+    "example": "In einem Zehnerpaket bleiben zwei Einheiten. Kontrolliere kommende Termine, bevor du die Fortsetzung besprichst.",
+    "steps": [
+      "Prüfe Pakete mit niedriger Reststundenzahl.",
+      "Bestätige, welche Einheiten tatsächlich abgeschlossen wurden.",
+      "Besprich mit dem Kunden, ob er fortsetzen möchte.",
+      "Erfasse erst nach Einigung ein neues Paket und bewahre die Historie auf."
+    ],
+    "cautions": [
+      "Ein niedriger Stand berechtigt nicht zu einer automatischen Abbuchung oder Verlängerung."
+    ],
+    "faq": [
+      [
+        "Zieht die App Verlängerungsgebühren automatisch ein?",
+        "Nein, sie unterstützt die Guthabenübersicht."
+      ],
+      [
+        "Bleibt das vorherige Paket erhalten?",
+        "Ja, bewahre die bisherigen Aufzeichnungen."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Das vereinbarte Ablaufdatum eines Trainingspakets prüfen",
+    "desc": "Unterscheide Enddatum und verbleibende Trainingsstunden.",
+    "intro": "Auch zum Ende des vereinbarten Zeitraums können noch Einheiten offen sein. Prüfe die Bedingungen, statt pauschal Konsequenzen anzunehmen.",
+    "example": "Ein Paket endet am 30. Juni, zwei Einheiten sind offen. Prüfe die Abmachung und sprich mit dem Kunden.",
+    "steps": [
+      "Notiere den vereinbarten Beginn und optional das Enddatum.",
+      "Prüfe Datum und Reststunden vor weiteren Buchungen.",
+      "Besprich Änderungen individuell.",
+      "Dokumentiere die vereinbarten Daten und bewahre bisherige Einträge."
+    ],
+    "cautions": [
+      "Leite aus dem Ablaufdatum nicht automatisch Gebühren oder Anspruchsverluste ab; lokale Vorschriften und Vereinbarungen variieren."
+    ],
+    "faq": [
+      [
+        "Bedeutet Ablaufdatum null Reststunden?",
+        "Nein, es handelt sich um getrennte Angaben."
+      ],
+      [
+        "Kann die App Rechtsstreitigkeiten entscheiden?",
+        "Nein, sie dient der Dokumentation."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Ersatztermine erfassen, ohne Stunden doppelt abzuziehen",
+    "desc": "Prüfe zuerst den Status des ursprünglichen Termins.",
+    "intro": "Wird eine Trainingseinheit verlegt, muss der bisherige Termin richtig erfasst sein, damit dieselbe Einheit nicht zweimal verbraucht wird.",
+    "example": "Dienstag wurde abgesagt, Donnerstag fand das Training statt. Prüfe den Dienstag vor dem Abschluss des Ersatztermins.",
+    "steps": [
+      "Öffne den ursprünglichen Termin.",
+      "Erfasse den tatsächlichen Status entsprechend der Vereinbarung.",
+      "Verschiebe oder erfasse den Ersatztermin.",
+      "Kontrolliere anschließend Verlauf und Reststunden."
+    ],
+    "cautions": [
+      "Nichterscheinen verbraucht eine Einheit; verwende diesen Status nur, wenn es angemessen ist."
+    ],
+    "faq": [
+      [
+        "Verbraucht ein stornierter Termin eine Einheit?",
+        "Nein, der Status storniert verbraucht keine."
+      ],
+      [
+        "Wie vermeide ich doppelte Einträge?",
+        "Kontrolliere zuerst den ursprünglichen Termin."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Wöchentliche Checkliste für selbstständige Trainer",
+    "desc": "Prüfe Termine, Reststunden und Verkaufsaufzeichnungen regelmäßig.",
+    "intro": "Eine kurze Routine hilft, vergessene Einheiten, ungewöhnliche Guthaben und Änderungen im nächsten Wochenplan zu bemerken.",
+    "example": "Am Freitag findest du vier abgeschlossene Einheiten, einen fälschlich noch geplanten Termin und zwei Pakete mit wenig Guthaben.",
+    "steps": [
+      "Prüfe die tatsächlichen Status der vergangenen Woche.",
+      "Erfasse vergessene Einheiten nur, wenn sie nicht schon dokumentiert sind.",
+      "Kontrolliere aktive Pakete und niedrige Reststände.",
+      "Prüfe kommende Termine und erfasste Verkäufe getrennt."
+    ],
+    "cautions": [
+      "Die Checkliste ersetzt keine Bank- oder Steuerprüfung."
+    ],
+    "faq": [
+      [
+        "Wie oft sollte ich das tun?",
+        "Wähle einen Rhythmus, der zu deinem Betrieb passt."
+      ],
+      [
+        "Ist eine zukünftige Buchung schon eine erbrachte Leistung?",
+        "Nein, prüfe den tatsächlichen Status."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Von einer Tabelle zur digitalen Trainingsverwaltung wechseln",
+    "desc": "Prüfe vorhandene Guthaben, bevor du neu beginnst.",
+    "intro": "Starte mit bestätigten Kundenguthaben, statt bei lückenhafter Historie alte Termine zu erfinden.",
+    "example": "Laut Tabelle wurden zwölf Einheiten gekauft und fünf genutzt. Sieben verbleiben nach Abgleich.",
+    "steps": [
+      "Sichere die bisherige Tabelle.",
+      "Prüfe Kunde, gültiges Paket und Reststunden.",
+      "Erfasse zuverlässige Daten in der App und bewahre alte Unterlagen bei Bedarf als Archiv auf.",
+      "Vergleiche beide Aufzeichnungen in der ersten Woche, bevor du doppelte Verwaltung beendest."
+    ],
+    "cautions": [
+      "Setze keinen automatischen Excel-Import voraus und lade echte Kundendaten nicht zu ungeprüften Diensten hoch."
+    ],
+    "faq": [
+      [
+        "Kann ich die Tabelle sofort löschen?",
+        "Behalte eine Sicherung, bis die neuen Daten geprüft sind."
+      ],
+      [
+        "Muss ich alle alten Stunden neu erfassen?",
+        "Nur wenn nötig und die Daten zuverlässig sind."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Kundentermine ohne eigene Buchungswebsite bestätigen",
+    "desc": "Überführe eine vereinbarte Uhrzeit in einen verlässlichen Termin.",
+    "intro": "Bei selbstständigen Coaches genügt oft die gewohnte Kommunikation, ergänzt durch einen eigenen Kalender.",
+    "example": "Ein Kunde fragt nach Dienstag 16 Uhr. Prüfe Verfügbarkeit, Dauer und Paket, bevor du den Termin bestätigst.",
+    "steps": [
+      "Prüfe deine Verfügbarkeit.",
+      "Vereinbare Datum, Zeit, Dauer und Leistung.",
+      "Trage den Termin in deinen eigenen Kalender ein.",
+      "Bei Änderungen aktualisiere die vorhandene Buchung und bestätige sie direkt."
+    ],
+    "cautions": [
+      "Dieser Ablauf ist kein Online-Selbstbuchungsportal für Kunden."
+    ],
+    "faq": [
+      [
+        "Wählen Kunden online selbst freie Zeiten aus?",
+        "Nicht in diesem Ablauf."
+      ],
+      [
+        "Kann ich meinen Messenger weiterhin nutzen?",
+        "Ja, bestätige Termine über deinen gewohnten Kanal."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Kalendertermine und verbrauchte Stunden unterscheiden",
+    "desc": "Zähle nicht alle geplanten Termine als erbrachte Leistung.",
+    "intro": "Der Kalender zeigt, was geplant ist. Das Stundenguthaben zeigt, welche Einheiten verbraucht wurden.",
+    "example": "Fünf Termine: drei abgeschlossen, einer zukünftig, einer abgesagt. Nur verbrauchende Status beeinflussen Reststunden.",
+    "steps": [
+      "Führe einen identifizierbaren Termin je Kunde.",
+      "Prüfe danach den tatsächlichen Status.",
+      "Verknüpfe die Einheit mit dem richtigen Paket oder einer Probestunde.",
+      "Vergleiche das Guthaben mit der Historie, nicht der Zahl aller Kalendereinträge."
+    ],
+    "cautions": [
+      "Zähle verlegte Termine nicht doppelt und behandle Termine nicht als Zahlungsnachweis."
+    ],
+    "faq": [
+      [
+        "Verbraucht jeder Termin eine Einheit?",
+        "Nein, der tatsächliche Status zählt."
+      ],
+      [
+        "Ist das Paket gleich dem Kalender?",
+        "Nein, es zeigt vereinbarte und verbleibende Einheiten."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Client Session Tracker ausprobieren"
+  },
+  {
+    "locale": "de",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Einzelstunden und vorausbezahlte Stundenpakete vergleichen",
+    "desc": "Wähle eine Paketstruktur, die zu den vereinbarten Terminen passt.",
+    "intro": "Einzelstunden können zu gelegentlichen Anfragen passen; ein festes Paket hilft bei der Planung mehrerer Termine.",
+    "example": "Eine Kundin bucht eine Stunde, eine andere vereinbart acht regelmäßige Einheiten. Dokumentiere das jeweilige Angebot.",
+    "steps": [
+      "Kläre, ob eine Einzelstunde oder eine feste Einheitenzahl vereinbart wird.",
+      "Besprich Leistung, Dauer und Preis.",
+      "Erfasse die bezahlte Einzelstunde oder das Paket im passenden Ablauf.",
+      "Überprüfe den Status und das verbleibende Stundenguthaben."
+    ],
+    "cautions": [
+      "Versprich keine automatischen Mitgliedschaften, wiederkehrenden Abrechnungen oder Zahlungsabwicklung."
+    ],
+    "faq": [
+      [
+        "Ist ein Stundenpaket immer ein Abo?",
+        "Nein, es kann eine feste Zahl vereinbarter Einheiten sein."
+      ],
+      [
+        "Kann ich eine einzelne bezahlte Stunde erfassen?",
+        "Ja, nutze den passenden Ablauf für Einzelstunden oder Pakete."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Client Session Tracker ausprobieren"
   }
 ]

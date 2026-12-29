@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>為什麼一般日曆不能直接算出剩餘課程堂數？ | Client Session Tracker</title>
+<meta name="description" content="將預約時間與實際堂數消耗分開核對，避免把未來或取消排課都扣次。">
+<link rel="canonical" href="https://sessions.haoapps.tech/zh-hant/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="ar" href="https://sessions.haoapps.tech/ar/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="da" href="https://sessions.haoapps.tech/da/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="de" href="https://sessions.haoapps.tech/de/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="en" href="https://sessions.haoapps.tech/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/">
+<link rel="alternate" hreflang="es" href="https://sessions.haoapps.tech/es/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="fi" href="https://sessions.haoapps.tech/fi/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="fr" href="https://sessions.haoapps.tech/fr/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="he" href="https://sessions.haoapps.tech/he/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="hu" href="https://sessions.haoapps.tech/hu/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="it" href="https://sessions.haoapps.tech/it/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="ja" href="https://sessions.haoapps.tech/ja/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="ko" href="https://sessions.haoapps.tech/ko/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="nl" href="https://sessions.haoapps.tech/nl/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="no" href="https://sessions.haoapps.tech/no/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="pt-BR" href="https://sessions.haoapps.tech/pt/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="ru" href="https://sessions.haoapps.tech/ru/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="sv" href="https://sessions.haoapps.tech/sv/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="tr" href="https://sessions.haoapps.tech/tr/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="zh-Hans" href="https://sessions.haoapps.tech/zh-hans/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="zh-Hant" href="https://sessions.haoapps.tech/zh-hant/guides/calendar-vs-credit-ledger/">
+<link rel="alternate" hreflang="x-default" href="https://sessions.haoapps.tech/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="為什麼一般日曆不能直接算出剩餘課程堂數？ | Client Session Tracker">
+<meta property="og:description" content="將預約時間與實際堂數消耗分開核對，避免把未來或取消排課都扣次。">
+<meta property="og:url" content="https://sessions.haoapps.tech/zh-hant/guides/calendar-vs-credit-ledger/">
+<meta property="og:image" content="https://sessions.haoapps.tech/assets/app-icon.png">
+<link rel="icon" href="/assets/app-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<!-- human-visitor-beacon -->
+<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/growth.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "為什麼一般日曆不能直接算出剩餘課程堂數？ | Client Session Tracker", "description": "將預約時間與實際堂數消耗分開核對，避免把未來或取消排課都扣次。", "url": "https://sessions.haoapps.tech/zh-hant/guides/calendar-vs-credit-ledger/", "inLanguage": "zh-Hant", "headline": "為什麼一般日曆不能直接算出剩餘課程堂數？ | Client Session Tracker", "publisher": {"@type": "Organization", "name": "Client Session Tracker"}}</script>
+</head><body id="main"><header class="nav"><div class="wrap nav-in growth-nav"><a href="/zh-hant/" class="brand"><img src="/assets/app-icon.png" alt=""><span>Client Session Tracker</span></a><a class="growth-home" href="/zh-hant/guides/">指南</a><a class="btn small" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">App Store</a></div></header><main><section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/zh-hant/">首頁</a> &rsaquo; <a href="/zh-hant/guides/">指南</a></div><h1>為什麼一般日曆不能直接算出剩餘課程堂數？</h1><p class="sub">日曆告訴你原本的安排，課程餘量則要看真正使用次數及約定。</p></div></section><section><div class="wrap narrow prose growth-prose"><h2>實際案例</h2><div class="growth-example">五筆日曆行程：三堂完成、一堂未來預約、一堂取消。餘量應依真實消耗狀態核對。</div><h2>操作步驟</h2><ol class="steps"><li>檢查各筆預約的真實狀態。</li><li>核對每筆對應學員及課程方案。</li><li>僅按符合條件的實際消耗計算。</li><li>改期後再次查看原紀錄，避免重複扣次。</li></ol><h2>避免這些錯誤</h2><ul><li>日曆項目不能視為收款紀錄，也不要重複扣改期課。</li></ul><h2>常見問題</h2><div class="growth-faq"><details><summary>日曆五筆就等於扣五堂？</summary><p>不等於，應依真實消耗狀態核對。</p></details><details><summary>取消會扣堂數嗎？</summary><p>正常取消不扣堂數，其他狀況依真實約定。</p></details></div></div></section><section class="alt"><div class="wrap narrow"><h2>相關指南和工具</h2><div class="grid c2"><a class="card growth-card" href="/zh-hant/guides/record-partial-package-payments/"><h3>教練課程分期付款怎麼記？</h3><p>將課程方案總價、實際收款、待收款與剩餘堂數分開管理，避免把金額餘額當成可上課次數。</p></a><a class="card growth-card" href="/zh-hant/guides/track-trial-sessions/"><h3>如何記錄免費體驗課，不算成營收？</h3><p>將免費體驗課留在學員歷史中，不虛增實際收款或消耗付費堂數。</p></a><a class="card growth-card" href="/zh-hant/guides/log-a-completed-session/"><h3>忘記記錄已上完的課，如何補登？</h3><p>依照實際日期、學員與課程方案補登完成紀錄，避免同堂課重複扣次。</p></a><a class="card growth-card" href="/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/"><h3>Separate appointment times from package credit usage</h3><p>English</p></a></div></div></section><section class="growth-cta"><div class="wrap narrow"><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138" class="btn">體驗 Client Session Tracker</a></div></section></main><section class="growth-languages"><div class="wrap narrow"><h2>選擇語言</h2><nav aria-label="選擇語言"><a lang="ar" hreflang="ar" href="/ar/guides/calendar-vs-credit-ledger/">العربية</a><a lang="da" hreflang="da" href="/da/guides/calendar-vs-credit-ledger/">Dansk</a><a lang="de" hreflang="de" href="/de/guides/calendar-vs-credit-ledger/">Deutsch</a><a lang="en" hreflang="en" href="/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/">English</a><a lang="es" hreflang="es" href="/es/guides/calendar-vs-credit-ledger/">Español</a><a lang="fi" hreflang="fi" href="/fi/guides/calendar-vs-credit-ledger/">Suomi</a><a lang="fr" hreflang="fr" href="/fr/guides/calendar-vs-credit-ledger/">Français</a><a lang="he" hreflang="he" href="/he/guides/calendar-vs-credit-ledger/">עברית</a><a lang="hu" hreflang="hu" href="/hu/guides/calendar-vs-credit-ledger/">Magyar</a><a lang="it" hreflang="it" href="/it/guides/calendar-vs-credit-ledger/">Italiano</a><a lang="ja" hreflang="ja" href="/ja/guides/calendar-vs-credit-ledger/">日本語</a><a lang="ko" hreflang="ko" href="/ko/guides/calendar-vs-credit-ledger/">한국어</a><a lang="nl" hreflang="nl" href="/nl/guides/calendar-vs-credit-ledger/">Nederlands</a><a lang="no" hreflang="no" href="/no/guides/calendar-vs-credit-ledger/">Norsk</a><a lang="pt-BR" hreflang="pt-BR" href="/pt/guides/calendar-vs-credit-ledger/">Português (Brasil)</a><a lang="ru" hreflang="ru" href="/ru/guides/calendar-vs-credit-ledger/">Русский</a><a lang="sv" hreflang="sv" href="/sv/guides/calendar-vs-credit-ledger/">Svenska</a><a lang="tr" hreflang="tr" href="/tr/guides/calendar-vs-credit-ledger/">Türkçe</a><a lang="zh-Hans" hreflang="zh-Hans" href="/zh-hans/guides/calendar-vs-credit-ledger/">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="/zh-hant/guides/calendar-vs-credit-ledger/">繁體中文</a></nav></div></section><footer lang="en" dir="ltr"><div class="wrap">
+<div class="f-grid">
+<div><div class="f-brand">Client Session Tracker</div>
+<p>教練實用工作指南</p></div>
+<div><h2>Product</h2><ul>
+<li><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download on the App Store</a></li>
+<li><a href="/docs/faq/">FAQ</a></li>
+<li><a href="/docs/">指南</a></li></ul></div>
+<div><h2>Features</h2><ul>
+<li><a href="/features/">All features</a></li>
+<li><a href="/features/session-packs/">Session packs</a></li>
+<li><a href="/features/week-calendar/">Week calendar</a></li>
+<li><a href="/features/recurring-sessions/">Recurring sessions</a></li>
+<li><a href="/features/business-view/">Business view</a></li>
+<li><a href="/features/no-client-app/">No client app</a></li></ul></div>
+<div><h2>Solutions</h2><ul>
+<li><a href="/session-pack-tracker/">Session pack tracker</a></li>
+<li><a href="/personal-trainer-scheduling-app/">Trainer scheduling app</a></li>
+<li><a href="/trainer-client-management-app/">Client management app</a></li>
+<li><a href="/excel-alternative-for-trainers/">Excel alternative</a></li></ul></div>
+<div><h2>Resources</h2><ul>
+<li><a href="/blog/">Blog</a></li>
+<li><a href="/tools/trainer-rate-calculator/">Trainer rate calculator</a></li>
+<li><a href="/tools/pt-package-calculator/">PT package calculator</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy Policy</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/terms.html">Terms of Service</a></li>
+<li><a href="mailto:cst.coachtools@gmail.com">Contact Support</a></li></ul></div>
+</div>
+<div class="f-bottom"><span>&copy; 2026 Xiaohao Huang</span><span>真實客戶資料只保存在你自己的私密記錄中。</span></div>
+</div></footer>
+</body></html>

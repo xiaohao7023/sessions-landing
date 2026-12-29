@@ -172,5 +172,453 @@
         "Poista tarpeettomat nimet, päivät ja maksutiedot."
       ]
     ]
+  },
+  {
+    "locale": "fi",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Näin seuraat ennakkoon maksetun valmennuspaketin jäljellä olevia kertoja",
+    "desc": "Pidä ostetut, käytetyt ja jäljellä olevat harjoituskerrat erillään tulevista varauksista.",
+    "intro": "Kalenterin varauksista ei voi päätellä suoraan, montako kertaa paketista on käytetty.",
+    "example": "Asiakas ostaa kymmenen kertaa, suorittaa kolme ja jättää yhden sovitun mukaisesti veloitettavan ajan väliin. Kuusi kertaa jää jäljelle.",
+    "steps": [
+      "Luo asiakkaalle sovitun kokonaismäärän mukainen paketti.",
+      "Yhdistä uusi varaus oikeaan pakettiin.",
+      "Kirjaa toteutuneet, peruutetut ja poissaolot todellisten tapahtumien mukaan.",
+      "Tarkista käytettyjen ja jäljellä olevien kertojen määrät."
+    ],
+    "cautions": [
+      "Merkitse poissaolo vain todellisen tilanteen ja sovitun käytännön perusteella. Peruutettu varaus ei kuluta kertaa."
+    ],
+    "faq": [
+      [
+        "Kuluuko kerta heti varattaessa?",
+        "Varaus ja todellinen kulutus ovat eri asioita."
+      ],
+      [
+        "Voiko usean asiakkaan saldot yhdistää?",
+        "Ei, pidä jokaisella asiakkaalla oma paketti."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Näin suunnittelet valmennusviikon kalenterissa",
+    "desc": "Tarkista nykyiset varaukset, harjoituksen kesto ja paketin jäljellä olevat kerrat ennen uutta varausta.",
+    "intro": "Tyhjä aika viikkokalenterissa ei automaattisesti riitä kokonaiselle harjoituskerralle.",
+    "example": "Maanantaina on 60 minuutin harjoitukset klo 9 ja 10.30. Väliin jää 30 minuuttia.",
+    "steps": [
+      "Avaa viikkokalenteri ja tarkista varatut ajat.",
+      "Varmista uuden harjoituksen aloitusaika ja kesto.",
+      "Tarkista asiakkaan paketti tai tutustumiskerran tyyppi.",
+      "Tallenna varaus ja varmista, ettei se ole päällekkäinen."
+    ],
+    "cautions": [
+      "Kalenterissa näkyvä vapaa aika ei takaa, että olet käytettävissä; huomioi myös muut menosi."
+    ],
+    "faq": [
+      [
+        "Mahtuuko tunnin harjoitus puolen tunnin väliin?",
+        "Ei, ota huomioon kesto ja siirtymäaika."
+      ],
+      [
+        "Onko varaus jo käytetty harjoituskerta?",
+        "Ei, kirjaa todellinen lopputulos myöhemmin."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Suunnittele toistuvia varauksia paketin jäljellä olevien kertojen mukaan",
+    "desc": "Rajoita toistuvien varausten määrää käytettävissä oleviin kertoihin ja todellisiin päivämääriin.",
+    "intro": "Säännölliset harjoitukset voi suunnitella etukäteen, mutta varaukset eivät ole vielä toteutuneita tunteja.",
+    "example": "Kahdeksasta jäljellä olevasta kerrasta riittää maanantain ja torstain harjoituksiin neljäksi viikoksi, jos aikataulu ei muutu.",
+    "steps": [
+      "Tarkista paketin jäljellä olevat kerrat.",
+      "Valitse ensimmäinen päivämäärä ja sopiva toisto.",
+      "Tarkista varaukset, päivät ja kokonaismäärä.",
+      "Jos aika muuttuu, päivitä oikea varaus ja kirjaa toteutunut tilanne."
+    ],
+    "cautions": [
+      "Toistuvassa sarjassa on enintään 30 varausta; usean asiakkaan valinnassa toistoa ei tarjota."
+    ],
+    "faq": [
+      [
+        "Voinko tehdä toistuvan varauksen rajatta?",
+        "Et; huomioi paketin saldo ja sarjan enimmäismäärä."
+      ],
+      [
+        "Onko sarja jo toteutunut?",
+        "Ei, todellinen tila ratkaisee käytön."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Hallitse asiakastietoja ilman taulukkolaskentaa",
+    "desc": "Pidä jokaisen asiakkaan paketti, läsnäolo ja jäljellä olevat harjoitukset omissa tiedoissaan.",
+    "intro": "Asiakkaan nimen lisäksi tarvitaan tieto harjoitushistoriasta ja käytettävissä olevista kerroista.",
+    "example": "Kaksi asiakasta ostaa viisi harjoitusta. Toinen suorittaa kaksi, toinen yhden. Jäljellä on kolme ja neljä kertaa.",
+    "steps": [
+      "Luo jokaiselle asiakkaalle oma merkintä.",
+      "Kirjaa todella ostettu paketti.",
+      "Päivitä harjoitushistoria oikealle asiakkaalle.",
+      "Tarkista jäljellä olevat kerrat ja viimeisin harjoittelu säännöllisesti."
+    ],
+    "cautions": [
+      "Älä kirjaa tarpeettomia arkaluonteisia tai terveystietoja. Tarkista tiedot ennen jakamista."
+    ],
+    "faq": [
+      [
+        "Voiko asiakkaiden saldot yhdistää?",
+        "Ei, säilytä erilliset paketit."
+      ],
+      [
+        "Pitääkö asiakkaan rekisteröityä sovellukseen?",
+        "Tämän työskentelytavan merkinnät tekee valmentaja itse."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Tarkastele valmennusyrityksen tietoja valitulta ajanjaksolta",
+    "desc": "Valitse päiväjakso ja tarkista pakettimyynnit ja käytetyt harjoitukset eri raportteina.",
+    "intro": "Maksu, myynti ja harjoituksen toteutuminen voivat ajoittua eri kuukausiin.",
+    "example": "Helmikuussa myytyä pakettia käytetään maaliskuussa. Myynti ja harjoitukset kuuluvat eri tarkastelujaksoihin.",
+    "steps": [
+      "Avaa Business-näkymä ja valitse ajanjakso.",
+      "Tarkista pakettimyynti ja saatavilla olevat maksumerkinnät.",
+      "Tarkista erikseen käytetyt kerrat ja niiden tilat.",
+      "Vertaa maksut omiin tositteisiisi tarvittaessa."
+    ],
+    "cautions": [
+      "Merkinnät eivät ole pankkitäsmäytys, lasku tai veroilmoitus."
+    ],
+    "faq": [
+      [
+        "Miksi myynnit ja tunnit eivät ajoitu samalla tavalla?",
+        "Maksu ja palvelun toteutuminen voivat tapahtua eri päivinä."
+      ],
+      [
+        "Onko tämä virallinen kirjanpitoraportti?",
+        "Ei, vertaile omiin tositteisiin."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Hoida yksityisvalmennusta ilman asiakasportaalia",
+    "desc": "Vahvista aika nykyisen viestintätavan kautta ja pidä varaus ja paketit valmentajan omassa työkalussa.",
+    "intro": "Voit pitää nykyisen yhteydenpitotavan ja järjestää harjoitustiedot itse.",
+    "example": "Yksityisopettaja saa aikapyynnön viestillä, vahvistaa sen ja lisää sen omaan kalenteriinsa.",
+    "steps": [
+      "Ota aikapyyntö vastaan nykyisessä viestikanavassa.",
+      "Vahvista päivämäärä, kellonaika, kesto ja sopiva paketti.",
+      "Luo itse varaus.",
+      "Kirjaa harjoituksen jälkeen todellinen lopputulos."
+    ],
+    "cautions": [
+      "Älä lupaa automaattisia asiakasviestejä, asiakkaan itsepalveluvarausta tai tukemattomia varauslinkkejä."
+    ],
+    "faq": [
+      [
+        "Tarvitseeko asiakas oman tilin?",
+        "Tässä työskentelytavassa valmentaja ylläpitää tietoja."
+      ],
+      [
+        "Voiko asiakas varata itse verkkosivulla?",
+        "Tässä oppaassa ei oleteta tällaista toimintoa."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Kuinka monta harjoituskertaa valmennuspakettiin kannattaa sopia?",
+    "desc": "Arvioi paketin koko sovitun harjoitustiheyden ja suunnittelujakson perusteella.",
+    "intro": "Kaikille asiakkaille ei tarvitse tarjota samaa määrää kertoja.",
+    "example": "Kahdesti viikossa harjoitteleva asiakas käyttää noin kahdeksan kertaa neljässä viikossa; kerran viikossa sama määrä kestää noin kahdeksan viikkoa.",
+    "steps": [
+      "Keskustele asiakkaan toivomasta harjoitustiheydestä.",
+      "Sopikaa suunnittelujaksosta.",
+      "Kerro tiheys ajanjaksolla saadaksesi arvion kertojen määrästä.",
+      "Varmista ehdot ja muistuta, että toteutunut aikataulu riippuu osallistumisesta."
+    ],
+    "cautions": [
+      "Esimerkkitiheydet eivät ole terveys- tai harjoitusohjeita; todellinen tarve vaihtelee."
+    ],
+    "faq": [
+      [
+        "Sopiiko kymmenen kertaa kaikille?",
+        "Ei, käytä asiakkaan todellista suunnitelmaa ja tarvetta."
+      ],
+      [
+        "Takaako kertamäärä tietyn päättymispäivän?",
+        "Ei, huomioi sopimus ja toteutunut osallistuminen."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Laske yhden harjoituskerran hinta paketissa",
+    "desc": "Jaa sovittu pakettihinta käytettävissä olevilla harjoituskerroilla.",
+    "intro": "Kertahinta auttaa vertaamaan tarjouksia, mutta se ei ole markkinahintasuositus.",
+    "example": "Kahdeksan harjoituksen paketti maksaa 400 €. Hinta on 50 € harjoitukselta, ennen muita kustannuksia.",
+    "steps": [
+      "Varmista kokonaispakettihinta ja kertojen määrä.",
+      "Jaa kokonaishinta kertojen määrällä.",
+      "Vertaile tarjouksia samassa valuutassa ja vastaavin ehdoin.",
+      "Pidä sovittu hinta erillään todella vastaanotetuista maksuista."
+    ],
+    "cautions": [
+      "Summat ovat vain esimerkkejä, eivät markkinahinta- tai veroneuvontaa."
+    ],
+    "faq": [
+      [
+        "Paljonko yksittäinen kerta maksaa 400 euron kahdeksan kerran paketissa?",
+        "400 jaettuna kahdeksalla on 50 €."
+      ],
+      [
+        "Tarkoittaako laskelma, että rahat on vastaanotettu?",
+        "Ei, kirjaa todelliset maksut erikseen."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Tarkista jäljellä olevat kerrat ennen uuden paketin tarjoamista",
+    "desc": "Kerro asiakkaalle todellinen saldo ja tarkista tulevat varaukset ennen uusimiskeskustelua.",
+    "intro": "Pieni saldo on tarkistusmuistutus, ei lupa veloittaa asiakkaalta.",
+    "example": "Kymmenen kerran paketista on kaksi jäljellä. Tarkista, mahtuvatko tulevat varaukset näihin kertoihin.",
+    "steps": [
+      "Tarkista paketin saldo ja toteutuneet harjoitukset.",
+      "Tutki tulevat varaukset.",
+      "Kerro asiakkaalle tarkka saldo ja vaihtoehdot.",
+      "Luo uusi paketti vasta asiakkaan hyväksynnän jälkeen."
+    ],
+    "cautions": [
+      "Pieni saldo ei anna lupaa automaattiseen veloitukseen tai uusimiseen."
+    ],
+    "faq": [
+      [
+        "Voinko veloittaa automaattisesti kahden jäljellä olevan kerran kohdalla?",
+        "Et ilman todellista sopimusta ja maksua."
+      ],
+      [
+        "Pitääkö vanha paketti poistaa?",
+        "Ei, säilytä todellinen historia erillään."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Tarkista paketin sovittu voimassaolon päättymispäivä",
+    "desc": "Tarkista päättymispäivä, jäljellä olevat kerrat ja asiakkaan kanssa sovittu järjestely.",
+    "intro": "Päättymismuistutus auttaa keskustelemaan asiasta eikä tarkoita kertojen automaattista menettämistä.",
+    "example": "Paketti päättyy 30. kesäkuuta, ja kaksi harjoituskertaa on jäljellä. Tarkista ehdot ja keskustele asiakkaan kanssa.",
+    "steps": [
+      "Tarkista päättymispäivä ja saldo.",
+      "Katso alkuperäinen sopimus.",
+      "Keskustele asiakkaan kanssa mahdollisista ajoista.",
+      "Kirjaa vahvistettu järjestely ja säilytä historia."
+    ],
+    "cautions": [
+      "Älä oleta, että päättyminen mitätöi oikeudet tai aiheuttaa maksun; sopimukset ja paikalliset säännöt vaihtelevat."
+    ],
+    "faq": [
+      [
+        "Voinko automaattisesti nollata jäljellä olevat kerrat?",
+        "Älä oleta näin, vaan tarkista ehdot ja sovellettavat säännöt."
+      ],
+      [
+        "Merkitseekö muistutus uusimista?",
+        "Ei, se tarjoaa tilaisuuden tarkistaa asian."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Kirjaa korvaava harjoitus kuluttamatta kertaa kahdesti",
+    "desc": "Tarkista alkuperäisen varauksen tila ja korvaavan harjoituksen todellinen toteutuminen erikseen.",
+    "intro": "Siirretty harjoitus ei tarkoita kahta toteutunutta harjoitusta.",
+    "example": "Tiistain varaus perutaan ja asiakas tulee torstaina. Tarkista ensin tiistain tila ja kirjaa torstain harjoitus.",
+    "steps": [
+      "Etsi alkuperäinen varaus ja sen tila.",
+      "Kirjaa todellinen peruutus tai ajan muutos.",
+      "Varaa uusi aika.",
+      "Harjoituksen jälkeen tarkista, ettei samaa kertaa ole kulutettu kahdesti."
+    ],
+    "cautions": [
+      "Älä lupaa palautusta tai poissaolopoikkeusta automaattisesti; kirjaa se, mitä on sovittu."
+    ],
+    "faq": [
+      [
+        "Kuluttavatko tiistain peruutus ja torstain korvaava harjoitus kaksi kertaa?",
+        "Peruutettu varaus ei kuluta kertaa; tarkista todelliset tilat ja sopimus."
+      ],
+      [
+        "Onko aiempi historia poistettava?",
+        "Ei, säilytä todelliset varaukset ja toteutuneet harjoitukset."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Itsenäisen valmentajan viikoittainen tarkistuslista",
+    "desc": "Käy läpi harjoitusten tilat, jäljellä olevat kerrat, seuraavan viikon varaukset ja omat maksumerkinnät.",
+    "intro": "Lyhyt viikoittainen katsaus auttaa vähentämään puuttuvia tai virheellisiä merkintöjä.",
+    "example": "Perjantaina neljä varausta on toteutunut, yksi näyttää vielä virheellisesti varatulta, yksi peruttu ja kahdessa paketissa on vähän kertoja.",
+    "steps": [
+      "Tarkista viikon varausten todelliset tilat.",
+      "Etsi puuttuvat, päällekkäiset tai virheelliset merkinnät.",
+      "Katso kertasaldot ja seuraavan viikon varaukset.",
+      "Vertaa omiin maksumerkintöihin ja keskustele pienistä saldoista asiakkaiden kanssa."
+    ],
+    "cautions": [
+      "Tarkistuslista auttaa siivoamaan merkintöjä, mutta ei ole kirjanpito- tai terveystodistuksen varmistus."
+    ],
+    "faq": [
+      [
+        "Täytyykö tarkistus tehdä perjantaisin?",
+        "Valitse itsellesi sopiva säännöllinen aika."
+      ],
+      [
+        "Veloittaako tarkistus automaattisesti?",
+        "Ei, maksut käsitellään omassa prosessissasi."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Siirry taulukkolaskennasta selkeämpään harjoituskertojen seurantaan",
+    "desc": "Tarkista ensin vanhan taulukon todellinen saldo ja kirjaa varmennetut paketit ja asiakkaat.",
+    "intro": "Siirtyminen ei tarkoita tarkistamattomien lukujen sokeaa kopioimista.",
+    "example": "Taulukossa asiakkaalle on ostettu 12 kertaa ja käytetty viisi. Tarkistettu saldo on seitsemän.",
+    "steps": [
+      "Tee vanhasta taulukosta turvallinen varmuuskopio.",
+      "Tarkista jokaisen asiakkaan ostetut ja käytetyt kerrat.",
+      "Syötä varmennetut tiedot tuetun toimintatavan kautta.",
+      "Vertaa hetken ajan uutta kirjausta vanhaan ja tarkista oikeellisuus."
+    ],
+    "cautions": [
+      "Älä lupaa automaattista Excel-tuontia; älä lähetä oikeita asiakastiedostoja varmentamattomaan palveluun."
+    ],
+    "faq": [
+      [
+        "Voiko koko taulukon tuoda automaattisesti?",
+        "Tässä oppaassa ei oleteta automaattista tuontia."
+      ],
+      [
+        "Milloin vanhan taulukon voi jättää?",
+        "Kun todelliset saldot on tarkistettu ja varmuuskopio säilytetty."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Vahvista valmennusajat ilman ajanvarausverkkosivua",
+    "desc": "Sovi ajankohta nykyisessä viestikanavassa ja lisää vahvistettu varaus omaan kalenteriin.",
+    "intro": "Selkeät harjoitusvaraukset eivät vaadi asiakkaan omaa ajanvarausportaalia.",
+    "example": "Asiakas pyytää tiistaita klo 16. Tarkista kalenteri, harjoituksen kesto ja sopiva paketti.",
+    "steps": [
+      "Vastaanota asiakkaan aikapyyntö tavalliseen tapaan.",
+      "Tarkista oma kalenterisi ja mahdolliset päällekkäisyydet.",
+      "Vahvista harjoituksen kesto, aika ja pakettityyppi.",
+      "Luo varaus ja kirjaa todellinen tila harjoituksen jälkeen."
+    ],
+    "cautions": [
+      "Tämä työskentelytapa ei tarjoa asiakkaalle itsepalveluvaraussivustoa."
+    ],
+    "faq": [
+      [
+        "Voinko lähettää asiakkaalle itsevarauslinkin?",
+        "Tässä oppaassa ei oleteta sellaista toimintoa."
+      ],
+      [
+        "Lasketaanko varaus tuloksi?",
+        "Ei, todellinen vastaanotettu maksu kirjataan erikseen."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Erota kalenterin varausajat paketin kertojen käytöstä",
+    "desc": "Älä päättele käytettyjä harjoituskertoja pelkän kalenterimerkintöjen määrän perusteella.",
+    "intro": "Kalenteri kertoo suunnitellut ajat, mutta saldo riippuu harjoitusten todellisista tiloista.",
+    "example": "Viidestä kalenterimerkinnästä kolme on toteutunut, yksi tuleva ja yksi peruttu. Käytä vain todellista kulutusta.",
+    "steps": [
+      "Tarkista varausten oikeat tilat.",
+      "Varmista jokaisen varauksen asiakas ja paketti.",
+      "Laske vain kulutukseen kuuluvat toteutuneet tilat.",
+      "Tarkista siirretyissä ajoissa myös alkuperäinen varaus."
+    ],
+    "cautions": [
+      "Älä laske siirrettyjä varauksia kahdesti tai käytä kalenteria maksukirjanpitona."
+    ],
+    "faq": [
+      [
+        "Tarkoittavatko viisi kalenterimerkintää viittä käytettyä kertaa?",
+        "Eivät; todelliset kulutustilat ratkaisevat."
+      ],
+      [
+        "Kuluttaako peruttu varaus kerran?",
+        "Ei, peruttu varaus ei kuluta harjoituskertaa."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Vertaa yksittäisiä harjoituksia ja ennakkoon maksettuja paketteja",
+    "desc": "Valitse kertamaksu tai paketti asiakkaan todellisen tarpeen ja sopimuksen perusteella.",
+    "intro": "Kaikille ei tarvitse tarjota pitkää pakettia; harjoittelutiheys ja sovitut hinnat ovat olennaisia.",
+    "example": "Satunnaisesti harjoitteleva asiakas maksaa yksittäisestä kerrasta; säännöllisesti harjoitteleva sopii kahdeksan kerran paketista.",
+    "steps": [
+      "Kysy asiakkaan suunniteltua harjoitustiheyttä.",
+      "Vertaa yksittäisen kerran ja paketin ehtoja sekä hintoja.",
+      "Kirjaa todella ostettu vaihtoehto.",
+      "Seuraa harjoituskertoja ja vahvista mahdollinen uusi osto erikseen."
+    ],
+    "cautions": [
+      "Älä lupaa automaattisia jäsenyyksiä, toistuvia veloituksia tai maksujen käsittelyä."
+    ],
+    "faq": [
+      [
+        "Onko paketti aina paras valinta?",
+        "Ei, valitse asiakkaan todellisen tarpeen perusteella."
+      ],
+      [
+        "Uusiutuuko paketti automaattisesti?",
+        "Tässä ei luvata automaattista veloitusta; uusi sopimus tarvitaan."
+      ]
+    ]
   }
 ]

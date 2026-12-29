@@ -170,5 +170,501 @@
         "不要な顧客名、日付、入金情報を除きます。"
       ]
     ]
+  },
+  {
+    "locale": "ja",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "前払いレッスン回数を管理する",
+    "desc": "消化した回数と残りの回数を確認します。",
+    "intro": "カレンダーだけでは購入した回数は分かりません。顧客ごとの回数券と出席状況を照合します。",
+    "example": "10回購入し、3回受講、規約に沿って無断欠席1回を消化した場合、残りは6回です。",
+    "steps": [
+      "顧客と合意した回数券を登録する",
+      "正しい回数券で予約する",
+      "実際の出席または該当する無断欠席の状態を記録する",
+      "合意した内容と残数を照合する"
+    ],
+    "cautions": [
+      "無断欠席は合意した規約に従って記録し、キャンセルは回数を消化しません。"
+    ],
+    "faq": [
+      [
+        "未来の予約は実施済みですか？",
+        "いいえ、実際の状態を確認します。"
+      ],
+      [
+        "複数の顧客で残数を共有できますか？",
+        "回数券は顧客ごとに管理します。"
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "週間レッスンカレンダーの立て方",
+    "desc": "次の予約を確定する前に予定と空き時間を確認します。",
+    "intro": "個人コーチは移動や準備、他の予定も考慮する必要があります。週全体を見ながら調整しましょう。",
+    "example": "月曜9時と10時半に各60分のレッスンがあれば、その間は30分だけです。",
+    "steps": [
+      "時間を提案する前に週間カレンダーを見る",
+      "移動、準備、休憩の余裕をとる",
+      "顧客と正しい回数券を確認して予約を追加する",
+      "変更後に週全体を再確認する"
+    ],
+    "cautions": [
+      "画面上の空きは必ず対応可能とは限りません。アプリ外の予定も考慮します。"
+    ],
+    "faq": [
+      [
+        "顧客が自分で予約できますか？",
+        "コーチ管理のカレンダーです。セルフ予約サイトではありません。"
+      ],
+      [
+        "日別と週別の予定を見られますか？",
+        "はい、カレンダーの表示を切り替えます。"
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "回数券の残数に合わせて繰り返し予約する",
+    "desc": "パッケージの残数を超えないように定期予約を設定します。",
+    "intro": "固定の時間帯は予約の手間を省きますが、選んだ回数券の残数が上限です。",
+    "example": "残り8回を毎週月曜と木曜に設定すると、変更がなければ4週間です。",
+    "steps": [
+      "顧客と対象の回数券を選ぶ",
+      "繰り返し予約で曜日または間隔を指定する",
+      "生成された予約と残数を確かめる",
+      "実際の出席や変更に合わせて個別に調整する"
+    ],
+    "cautions": [
+      "繰り返し予約は最大30件。複数顧客を選択した場合は利用できません。"
+    ],
+    "faq": [
+      [
+        "将来の予約は即時消化されますか？",
+        "いいえ、実際の状態によります。"
+      ],
+      [
+        "複数顧客のグループを繰り返せますか？",
+        "対応する個別の繰り返し予約を使います。"
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "表計算ソフトに頼らず顧客情報を管理する",
+    "desc": "顧客情報、回数券、受講履歴をまとめて管理します。",
+    "intro": "別々の表やメッセージ、カレンダーでは顧客ごとの経緯を追いにくくなります。",
+    "example": "2人が5回ずつ購入し、1人は2回、もう1人は1回受講。残りはそれぞれ3回と4回です。",
+    "steps": [
+      "必要な情報だけで顧客を個別登録する",
+      "合意した回数券をそれぞれ作る",
+      "顧客に紐づけて予約と実施を登録する",
+      "継続について話し合う前に履歴を確認する"
+    ],
+    "cautions": [
+      "不要な健康・機密情報は登録せず、共有内容を確認してください。"
+    ],
+    "faq": [
+      [
+        "顧客にもアプリが必要ですか？",
+        "いいえ、コーチが管理します。"
+      ],
+      [
+        "過去のレッスンを見られますか？",
+        "はい、顧客の履歴を確認します。"
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "期間を指定してコーチ業務を振り返る",
+    "desc": "回数券売上、実施したレッスン、対応が必要な顧客を分けて確認します。",
+    "intro": "月末に知りたいのは実際の実施状況です。売上とレッスンは異なる月になることがあります。",
+    "example": "2月に販売した回数券を3月に利用した場合、2月の売上と3月の実施記録は別の期間です。",
+    "steps": [
+      "ビジネス画面を開く",
+      "確認する期間を選択する",
+      "記録された回数券売上、消化・実施回数、有効な回数券を別々に確認する",
+      "必要なレポートをエクスポートする"
+    ],
+    "cautions": [
+      "記録は銀行口座との照合、請求書、税務書類ではありません。"
+    ],
+    "faq": [
+      [
+        "実施回数を売上とみなせますか？",
+        "いいえ、指定期間の売上を別に確認します。"
+      ],
+      [
+        "データを出力できますか？",
+        "回数券売上またはレッスン記録のエクスポートを使います。"
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "顧客用ポータルなしで個人レッスンを運営する",
+    "desc": "いつもの連絡手段を使いながら自分の予定を整理します。",
+    "intro": "個人コーチには顧客に別のアプリを覚えてもらわず、簡単に管理したい場合があります。",
+    "example": "家庭教師がメッセージで希望日時を受け取り、確認後に自分のカレンダーへ追加します。",
+    "steps": [
+      "通常の連絡手段で日時を直接確定する",
+      "顧客を一度登録し、必要に応じて回数券を記録する",
+      "合意した予約をClient Session Trackerに追加する",
+      "必要な変更を個別に連絡し、実施後に出席を確認する"
+    ],
+    "cautions": [
+      "自動メッセージ送信や予約リンクを約束しないでください。"
+    ],
+    "faq": [
+      [
+        "顧客の登録は必要ですか？",
+        "いいえ、コーチが予定を管理します。"
+      ],
+      [
+        "予約サイトのリンクを送信しますか？",
+        "この流れはコーチ管理であり、オンライン予約ポータルではありません。"
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "レッスン回数券の回数を決める方法",
+    "desc": "提供できる回数と顧客の頻度から比較します。",
+    "intro": "回数券の大きさに万能な正解はありません。顧客の予定と自分の提供可能時間を考慮します。",
+    "example": "週2回なら順調に通って4週間で8回、週1回なら約8週間です。",
+    "steps": [
+      "無理のない頻度を合意する",
+      "対象期間の想定回数を計算する",
+      "価格や条件を顧客と別途確認する",
+      "合意回数で回数券を作り消化状況を確認する"
+    ],
+    "cautions": [
+      "例示の頻度は医療・運動指導ではなく、実際の出席は変わります。"
+    ],
+    "faq": [
+      [
+        "10回は8回より常に良いですか？",
+        "いいえ、合意内容に合わせます。"
+      ],
+      [
+        "異なる回数券を管理できますか？",
+        "はい、各顧客の実際の回数券を登録します。"
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "回数券の1回あたりの料金を計算する",
+    "desc": "相場を推測せず、合意金額から単価を求めます。",
+    "intro": "合計金額だけでは1回の実質料金が見えにくくなります。",
+    "example": "8回で40,000円なら1回5,000円です。その他の経費は含まれません。",
+    "steps": [
+      "合意した合計金額と回数を入力する",
+      "合計金額を回数で割る",
+      "単発料金と実際の経費と比較する",
+      "合意金額と残数を別々に記録する"
+    ],
+    "cautions": [
+      "例示金額は市場価格の助言や税務助言ではありません。"
+    ],
+    "faq": [
+      [
+        "利益を計算できますか？",
+        "いいえ、利益は経費などにも左右されます。"
+      ],
+      [
+        "アプリが料金を徴収しますか？",
+        "いいえ、従来の支払い方法を利用します。"
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "回数券の更新を相談する前に残数を確認する",
+    "desc": "残数が少ない時点で次の予約を確認します。",
+    "intro": "早めに状況を見ることは有用ですが、顧客に更新を迫ったり、合意済みとみなしたりしないでください。",
+    "example": "10回の回数券で残り2回なら、今後の予約が残数内に収まるか確認します。",
+    "steps": [
+      "残数が少ない回数券を見る",
+      "実際に完了したレッスンを確認する",
+      "継続の希望を聞き、合意後に新しい回数券を登録する",
+      "以前の履歴は更新分と分けて残す"
+    ],
+    "cautions": [
+      "残数が少ないことは自動更新や請求の許可ではありません。"
+    ],
+    "faq": [
+      [
+        "更新料は自動徴収されますか？",
+        "いいえ、残数と更新の検討を管理します。"
+      ],
+      [
+        "以前の回数券は残せますか？",
+        "はい、履歴をリセットせず保存します。"
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "回数券の合意した有効期限を確認する",
+    "desc": "有効期限と残り回数を別々に管理します。",
+    "intro": "期間が終了しても回数が残る場合があります。契約上の権利を推測せず、合意内容を確認します。",
+    "example": "6月30日で期間が終了し2回残る場合、条件を確認し顧客と相談してから変更します。",
+    "steps": [
+      "合意した開始日と任意の終了日を記録する",
+      "将来の予約の前に期限と残数を確認する",
+      "必要に応じて個別に変更を相談する",
+      "合意した内容を記録し実施履歴を残す"
+    ],
+    "cautions": [
+      "期限切れが権利の消滅や料金発生を意味するとは限りません。地域のルールと合意によります。"
+    ],
+    "faq": [
+      [
+        "期限切れは残数ゼロと同じですか？",
+        "いいえ、終了日に回数が残る場合があります。"
+      ],
+      [
+        "法的な紛争を解決できますか？",
+        "いいえ、情報管理のためのアプリです。"
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "振替レッスンを二重消化せず記録する",
+    "desc": "振替を追加する前に元の予約と実際の状態を確かめます。",
+    "intro": "休んだ予約を振り替える際、同じ回数を二度消化しないよう注意します。",
+    "example": "火曜の予約がキャンセルされ木曜に受講。火曜の状態を確認して木曜を記録します。",
+    "steps": [
+      "元の予約と実際の状態を確認する",
+      "合意した規約に適した状態を選ぶ",
+      "合意日時で振替予約を作成または変更する",
+      "実施後に回数券の消化と履歴を確認する"
+    ],
+    "cautions": [
+      "返金や無断欠席の例外を約束せず、実際の合意を記録します。"
+    ],
+    "faq": [
+      [
+        "キャンセルは消化されますか？",
+        "アプリのキャンセル状態は消化されません。"
+      ],
+      [
+        "無断欠席は消化されますか？",
+        "1回消化されます。適切な場合に限って設定します。"
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "個人コーチの週間チェックリスト",
+    "desc": "予約の正確さ、残数、業務記録を短時間で振り返ります。",
+    "intro": "週に一度確認すれば、未記録のレッスン、残数のずれ、予定の空きを見つけやすくなります。",
+    "example": "金曜の確認で4件完了、1件が予約のまま、1件キャンセル、残数の少ない回数券が2件見つかりました。",
+    "steps": [
+      "過去1週間の予約状態を見る",
+      "記録されていない完了レッスンだけ修正する",
+      "有効な回数券と少ない残数を確認する",
+      "今後の予約と売上記録を別々に確認する"
+    ],
+    "cautions": [
+      "チェックリストは帳簿や健康記録の認証ではありません。"
+    ],
+    "faq": [
+      [
+        "頻度はどのくらい？",
+        "自分の業務に合う周期を選びます。"
+      ],
+      [
+        "未来の予約は実施に含めますか？",
+        "いいえ、実際の状態を確認します。"
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "表計算からレッスン管理アプリへ移行する手順",
+    "desc": "新しい記録を始める前に現在の残数を照合します。",
+    "intro": "すべての古い予約を再現するより、顧客と確認済みの残数から始めましょう。",
+    "example": "表には12回購入、5回消化とあります。確認済みの残数は7回です。",
+    "steps": [
+      "既存の表をバックアップする",
+      "顧客、現在の回数券、残数を確認する",
+      "正確な記録だけを入力し、取り込めない旧履歴は別に保管する",
+      "最初の1週間を旧表と照合し二重管理の終了時期を決める"
+    ],
+    "cautions": [
+      "未対応のExcel自動取込を約束しないでください。未確認のサービスに実際の顧客ファイルを送らないでください。"
+    ],
+    "faq": [
+      [
+        "表をすぐ削除できますか？",
+        "新しい記録を検証するまでバックアップを保管します。"
+      ],
+      [
+        "以前の予約を全部入力しますか？",
+        "必要で正確なものだけ入力し、元の記録は保存します。"
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "予約サイトを作らずにレッスン日時を確定する",
+    "desc": "合意した日時を確実な内部予約にします。",
+    "intro": "別の予約サイトを契約しなくても会話やメッセージで調整できます。確定前に詳細を確認します。",
+    "example": "顧客が火曜16時を希望。空き時間、所要時間、該当回数券を確認して予約を追加します。",
+    "steps": [
+      "対応可能な時間を確認する",
+      "日付、時刻、所要時間、内容を合意する",
+      "コーチ管理カレンダーに予約を入力する",
+      "変更時は既存の記録を更新し直接連絡する"
+    ],
+    "cautions": [
+      "この流れでは顧客向けセルフ予約サイトは提供しません。"
+    ],
+    "faq": [
+      [
+        "顧客がオンラインで空き枠を選べますか？",
+        "このコーチ管理方式ではできません。"
+      ],
+      [
+        "従来のメッセージアプリを使えますか？",
+        "はい、通常の連絡手段で日時を確認します。"
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "予約日時と回数券の消化を分けて管理する",
+    "desc": "カレンダーの予定数を実施した回数にしないようにします。",
+    "intro": "カレンダーは予定を示し、回数券の記録は消化回数を示します。どちらも重要です。",
+    "example": "予定が5件あり、3件完了、1件未来、1件キャンセル。消化した状態だけを記録します。",
+    "steps": [
+      "顧客ごとに識別できる予約を一件ずつ作る",
+      "実施後に状態を確認する",
+      "適切な回数券または試用に紐づける",
+      "イベント総数ではなく実際の履歴と消化回数を照合する"
+    ],
+    "cautions": [
+      "振替を二重計上したり、予約を支払記録として扱ったりしないでください。"
+    ],
+    "faq": [
+      [
+        "すべての予定で1回消化しますか？",
+        "いいえ、実際の状態によります。"
+      ],
+      [
+        "回数券とカレンダーの違いは？",
+        "回数券は合意回数と残数を記録します。"
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
+  },
+  {
+    "locale": "ja",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "単発レッスンと前払い回数券を比較する",
+    "desc": "実際の提供方法に合う回数の仕組みを選びます。",
+    "intro": "単発は時々利用する顧客に適し、前払い回数券は繰り返しのレッスンを整理しやすくします。前払い価格だけで決めず、実際の利用を比較します。",
+    "example": "一度だけ予約する顧客は単発、定期的な指導を希望する顧客は8回券を合意します。",
+    "steps": [
+      "単発か一定回数のパックかを確認する",
+      "内容、期間、料金を顧客と合意する",
+      "実際の回数券または単発有料レッスンを登録する",
+      "サブスクリプションの自動継続を想定せず実際の予約状態と残数を確認する"
+    ],
+    "cautions": [
+      "自動会員管理、継続課金、決済処理を約束しないでください。"
+    ],
+    "faq": [
+      [
+        "回数券はサブスクリプションですか？",
+        "必ずしもそうではなく、一定回数のパックです。"
+      ],
+      [
+        "単発有料レッスンを記録できますか？",
+        "対応する有料レッスンまたは回数券の記録方法を使います。"
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Client Session Trackerを試す",
+    "localization_only": true
   }
 ]

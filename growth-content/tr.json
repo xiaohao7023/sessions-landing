@@ -166,5 +166,453 @@
         "Hayır, kendi ödeme ve muhasebe sürecinizi kullanın."
       ]
     ]
+  },
+  {
+    "locale": "tr",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Ön ödemeli seans paketinin kalan haklarını takip edin",
+    "desc": "Satın alınan, kullanılan ve kalan seansları ayrı kaydederek gerçek paket bakiyesini doğrulayın.",
+    "intro": "Takvimde planlanmış seans sayısı, tüketilen hak sayısıyla aynı değildir.",
+    "example": "Müşteri 10 seans alır, üçünü tamamlar ve anlaşmaya göre bir gelmeme hakkı düşer. Altı seans kalır.",
+    "steps": [
+      "Müşteri ve anlaşılan toplam hakla paketi oluşturun.",
+      "Yeni randevuyu doğru paketle eşleştirin.",
+      "Gerçekleşen, iptal edilen veya gelinmeyen seans durumlarını kaydedin.",
+      "Tüketilen ve kalan hakları kontrol ederek müşteriye bilgi verin."
+    ],
+    "cautions": [
+      "Gelmeme durumunu yalnızca gerçek duruma ve anlaşmaya göre kaydedin; iptal edilmiş rezervasyonlar hak tüketmez."
+    ],
+    "faq": [
+      [
+        "Rezervasyon yapılınca hak düşer mi?",
+        "Planlanan rezervasyon ve gerçek tüketim ayrıdır."
+      ],
+      [
+        "Müşterilerin haklarını birleştirebilir miyim?",
+        "Hayır, her müşterinin paketini ayrı tutun."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Haftalık antrenör takvimi nasıl planlanır?",
+    "desc": "Yeni randevu oluşturmadan önce mevcut rezervasyonları, seans süresini ve paket haklarını kontrol edin.",
+    "intro": "Takvim bir haftanın programını gösterir; boş görünen her zaman dilimi tam bir seansa uygun olmayabilir.",
+    "example": "Pazartesi saat 09.00 ve 10.30'da 60 dakikalık seanslar var. Arada yalnızca 30 dakika kalıyor.",
+    "steps": [
+      "Haftalık takvimi açın.",
+      "Mevcut seansların saat ve süresini kontrol edin.",
+      "Yeni müşterinin paketini veya gerçek deneme türünü doğrulayın.",
+      "Kaydettikten sonra çakışma olup olmadığını yeniden kontrol edin."
+    ],
+    "cautions": [
+      "Görünen boşluk kesin uygunluk değildir; uygulama dışındaki planları da hesaba katın."
+    ],
+    "faq": [
+      [
+        "30 dakikalık boşluğa 60 dakikalık seans sığar mı?",
+        "Hayır, seans süresine ve hazırlığa göre karar verin."
+      ],
+      [
+        "Rezervasyon yapılınca seans tamamlanmış sayılır mı?",
+        "Hayır, gerçek sonucu daha sonra kaydedin."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Kalan paket haklarına göre tekrar eden randevu planlayın",
+    "desc": "Haftalık tekrarları kalan seans hakkı ve gerçek tarihlerle sınırlayın.",
+    "intro": "Düzenli antrenmanlar toplu planlanabilir, ancak planlanan tarihler tamamlanmış seans değildir.",
+    "example": "Sekiz hak kalmışsa pazartesi ve perşembe iki seansla dört hafta planlanabilir; değişiklik olursa süre değişir.",
+    "steps": [
+      "Kalan paket hakkını doğrulayın.",
+      "İlk gün ve uygun tekrar planını seçin.",
+      "Tarihleri ve toplam rezervasyon sayısını inceleyin.",
+      "Değişiklik olduğunda ilgili randevuyu düzeltip gerçekleşen durumu kaydedin."
+    ],
+    "cautions": [
+      "Tekrar serisinde üst sınır 30 randevudur; çoklu müşteri seçiminde tekrar sunulmaz."
+    ],
+    "faq": [
+      [
+        "Süresiz haftalık rezervasyon yapabilir miyim?",
+        "Hayır, kalan hak ve seri sınırına uyun."
+      ],
+      [
+        "Seri oluşturmak tüm seansların tamamlanması mı?",
+        "Hayır, tamamlanma gerçek durumla belirlenir."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Elektronik tablo olmadan müşteri kayıtlarını düzenleyin",
+    "desc": "Her müşterinin kendi paketini, katılımını ve kalan haklarını doğru şekilde takip edin.",
+    "intro": "Müşteri adı tek başına yeterli değildir; antrenman geçmişi ve paket dengesi de önemlidir.",
+    "example": "İki müşteri beşer seans alır. Birincisi iki, ikincisi bir seansı tamamlar; sırasıyla üç ve dört hak kalır.",
+    "steps": [
+      "Her müşteri için ayrı kayıt oluşturun.",
+      "Gerçekte satın alınan paketi ekleyin.",
+      "Her seans sonrası doğru müşterinin geçmişini güncelleyin.",
+      "Kalan hakları ve yaklaşan randevuları düzenli kontrol edin."
+    ],
+    "cautions": [
+      "Gerekli olmayan hassas veya sağlık bilgilerini girmeyin; paylaşmadan önce kontrol edin."
+    ],
+    "faq": [
+      [
+        "Müşterileri tek bir paket altında toplamalı mıyım?",
+        "Hayır, ayrı denge ve kayıt tutun."
+      ],
+      [
+        "Müşteri ayrı hesap açmak zorunda mı?",
+        "Bu çalışma düzeni antrenörün kendi kaydıyla yönetilir."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Antrenör işinizi belirli bir dönem için inceleyin",
+    "desc": "Business görünümündeki satış ve kullanılan seans kayıtlarını seçilen tarih aralığında ayrı inceleyin.",
+    "intro": "Paket satışı, ödeme ve antrenmanın gerçekleşmesi farklı zamanlarda olabilir.",
+    "example": "Şubatta satılan paket martta kullanılır. Şubat satışı ve mart antrenmanları ayrı dönemlere aittir.",
+    "steps": [
+      "Business görünümünü açıp aralığı seçin.",
+      "Paket satışlarını ve mevcut ödeme satırlarını inceleyin.",
+      "Kullanılan seansları ve gerçek durumlarını ayrı kontrol edin.",
+      "Nakit kayıtlarınızı kendi belgelerinizle karşılaştırın."
+    ],
+    "cautions": [
+      "Bu kayıtlar banka mutabakatı, fatura veya vergi beyanı değildir."
+    ],
+    "faq": [
+      [
+        "Satışlar neden seans sayısıyla uyuşmuyor?",
+        "Satış, ödeme ve eğitim farklı tarihlerde gerçekleşebilir."
+      ],
+      [
+        "Bu resmi muhasebe raporu mu?",
+        "Hayır, kendi finans kayıtlarınızla karşılaştırın."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Müşteri portalı olmadan özel antrenman yürütün",
+    "desc": "Mevcut iletişim kanalında zamanı onaylayıp randevu ve paketi antrenör olarak kendiniz takip edin.",
+    "intro": "Basit iletişim yöntemini koruyarak eğitim bilgilerini kendi iş aracınızda düzenleyebilirsiniz.",
+    "example": "Bir eğitmen mesajla özel ders talebi alır, saati onaylar ve kendi takvimine ekler.",
+    "steps": [
+      "Talebi mevcut mesajlaşma kanalınızdan alın.",
+      "Tarih, saat, süre ve geçerli paketi doğrulayın.",
+      "Randevuyu kendiniz oluşturun.",
+      "Seans sonrasında gerçek durumu kaydedin."
+    ],
+    "cautions": [
+      "Otomatik müşteri mesajları, müşteri rezervasyon sitesi veya desteklenmeyen bağlantılar vaat etmeyin."
+    ],
+    "faq": [
+      [
+        "Müşterinin uygulamayı indirmesi gerekiyor mu?",
+        "Bu iş akışında kayıt antrenör tarafından yönetilir."
+      ],
+      [
+        "Müşteri kendisi rezervasyon oluşturabilir mi?",
+        "Bu kılavuzda öyle bir özellik varsayılmıyor."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Bir antrenman paketinde kaç seans bulunmalı?",
+    "desc": "Anlaşılan sıklık ve plan süresinden yola çıkarak paket büyüklüğünü hesaplayın.",
+    "intro": "Her müşteriye aynı sayıda seans satmak zorunda değilsiniz.",
+    "example": "Haftada iki kez antrenman yapan müşteri dört haftada yaklaşık sekiz seans kullanır; haftada bir kez sekiz hafta sürer.",
+    "steps": [
+      "Müşterinin beklenen sıklığını konuşun.",
+      "Uygun plan süresini belirleyin.",
+      "Sıklığı hafta sayısıyla çarpıp yaklaşık seans sayısını hesaplayın.",
+      "Gerçek katılımın süreyi değiştirebileceğini belirtin."
+    ],
+    "cautions": [
+      "Örnek sıklıklar tıbbi tavsiye veya antrenman reçetesi değildir; durum kişiye göre değişir."
+    ],
+    "faq": [
+      [
+        "Herkes için 10 seans uygun mu?",
+        "Hayır, müşterinin planına göre belirleyin."
+      ],
+      [
+        "Seans sayısı tam tarihte biteceğini garanti eder mi?",
+        "Hayır, gerçek katılım ve anlaşma önemlidir."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Paketin içindeki tek seans fiyatını hesaplayın",
+    "desc": "Anlaşılan toplam bedeli geçerli seans sayısına bölerek ortalama seans tutarını bulun.",
+    "intro": "Bu işlem paketleri karşılaştırmaya yardım eder; piyasa fiyatı tavsiyesi değildir.",
+    "example": "Sekiz seans 4.000 TL ise seans başına tutar 500 TL olur; diğer maliyetler bunun dışındadır.",
+    "steps": [
+      "Toplam paket bedelini ve seans sayısını doğrulayın.",
+      "Toplamı seans sayısına bölün.",
+      "Karşılaştırırken aynı para birimini ve şartları kullanın.",
+      "Fiilen alınan ödemeleri ayrı tutun."
+    ],
+    "cautions": [
+      "Tutarlar yalnızca örnektir; piyasa fiyatı veya vergi tavsiyesi değildir."
+    ],
+    "faq": [
+      [
+        "Sekiz seans 4.000 TL ise her seans kaç TL?",
+        "4.000÷8=500 TL."
+      ],
+      [
+        "Bu tutar tahsil edilmiş mi demektir?",
+        "Hayır, gerçek ödeme ayrı doğrulanmalıdır."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Paket yenilemesini konuşmadan önce kalan hakları kontrol edin",
+    "desc": "Müşteriye kalan hakları ve yaklaşan rezervasyonları doğru aktararak yeni paketi konuşun.",
+    "intro": "Düşük bakiye kontrol hatırlatmasıdır, ödeme yetkisi değildir.",
+    "example": "On seanslık pakette iki hak kaldıysa yaklaşan rezervasyonların bu haklara sığıp sığmadığını kontrol edin.",
+    "steps": [
+      "Kalan hakları ve tamamlanan kayıtları inceleyin.",
+      "Yaklaşan randevuları kontrol edin.",
+      "Müşteriye doğru bakiye ve seçenekleri açıklayın.",
+      "Yeni paket yalnızca açık anlaşma sonrası oluşturulur."
+    ],
+    "cautions": [
+      "Düşük bakiye otomatik ücretlendirme veya yenileme yetkisi değildir."
+    ],
+    "faq": [
+      [
+        "İki hak kalınca otomatik ödeme alabilir miyim?",
+        "Hayır, gerçek anlaşma ve ödeme gerekir."
+      ],
+      [
+        "Yeni paket açınca eski kaydı silmeli miyim?",
+        "Hayır, gerçek geçmişi saklayın."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Paketin kararlaştırılan bitiş tarihini gözden geçirin",
+    "desc": "Paketin tarihi, kalan hak ve gerçek randevulara bakarak müşteriyle sonraki adımı doğrulayın.",
+    "intro": "Bitiş hatırlatması iletişime yardım eder; kalan hakların otomatik silindiği anlamına gelmez.",
+    "example": "Paket 30 Haziran'da sona eriyor, iki seans kaldı. Önce anlaşmayı kontrol edin.",
+    "steps": [
+      "Paketin bitiş tarihini ve kalan hakları inceleyin.",
+      "Önceki anlaşmayı tekrar kontrol edin.",
+      "Müşteriyle uygun randevu zamanlarını konuşun.",
+      "Onaylanan düzeni kaydedip geçmişi koruyun."
+    ],
+    "cautions": [
+      "Bitiş tarihinin hakları otomatik iptal ettiğini veya ücret oluşturduğunu varsaymayın; anlaşmalar ve kurallar değişebilir."
+    ],
+    "faq": [
+      [
+        "Bitişte hakları sıfırlayabilir miyim?",
+        "Böyle bir varsayım yapmayın; anlaşma ve geçerli kuralları kontrol edin."
+      ],
+      [
+        "Hatırlatma yenilemenin yapıldığını gösterir mi?",
+        "Hayır, yalnızca kontrol fırsatıdır."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Telafi seansını iki kez hak tüketmeden kaydedin",
+    "desc": "Orijinal rezervasyonun durumunu ve telafi seansının gerçek tamamlanmasını ayrı kontrol edin.",
+    "intro": "Bir seansın yer değiştirmesi iki antrenman gerçekleştiği anlamına gelmez.",
+    "example": "Salı rezervasyonu iptal edilir, müşteri perşembe gelir. Önce salı durumunu doğrulayın, sonra perşembe seansını kaydedin.",
+    "steps": [
+      "Eski randevuyu bulup gerçek durumu inceleyin.",
+      "İptali veya değişikliği kaydedin.",
+      "Yeni saati planlayın.",
+      "Gerçekleşen telafiden sonra iki kez hak kullanılmadığını kontrol edin."
+    ],
+    "cautions": [
+      "Otomatik iade veya gelmeme istisnası vaat etmeyin; fiilen kararlaştırılanı kaydedin."
+    ],
+    "faq": [
+      [
+        "İptal ve telafi iki hak tüketir mi?",
+        "Normal iptal hak tüketmez; gerçek durumları ve anlaşmayı kontrol edin."
+      ],
+      [
+        "Eski kaydı tamamen silebilir miyim?",
+        "Geçmişi doğru şekilde saklayın."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Bağımsız antrenörler için haftalık kısa kontrol listesi",
+    "desc": "Randevu durumlarını, kalan paketleri ve kendi ödeme kayıtlarınızı düzenli kontrol edin.",
+    "intro": "Her hafta kısa bir gözden geçirme eksik kayıt ve yanlış bakiye riskini azaltır.",
+    "example": "Cuma incelemesinde dört randevu tamamlandı, biri hâlâ planlanmış görünüyor, biri iptal; iki pakette az hak kaldı.",
+    "steps": [
+      "Haftanın randevu durumlarını doğrulayın.",
+      "Eksik veya yinelenmiş kayıtları inceleyin.",
+      "Kalan haklar ve gelecek haftanın planına bakın.",
+      "Kendi ödeme kayıtlarınızla karşılaştırıp düşük bakiyeleri müşterilerle paylaşın."
+    ],
+    "cautions": [
+      "Kontrol listesi kayıtları düzenlemeye yardım eder; muhasebe veya sağlık belgesi onayı değildir."
+    ],
+    "faq": [
+      [
+        "Her cuma yapmak şart mı?",
+        "Size uygun sabit bir zaman seçin."
+      ],
+      [
+        "Bu kontrol otomatik ücretlendirir mi?",
+        "Hayır, kendi ödeme sürecinizi kullanın."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Seans takibini elektronik tablodan uygulamaya taşıyın",
+    "desc": "Önce eski tablodaki hakları doğrulayın; gerçek müşteri ve paket verilerini kontrollü biçimde girin.",
+    "intro": "Aktarım, doğrulanmamış sayıların körlemesine kopyalanması değildir.",
+    "example": "Tabloda 12 satın alınan ve beş kullanılan seans görünüyor. Kontrol sonrası gerçek kalan yedi seanstır.",
+    "steps": [
+      "Orijinal tabloyu güvenli şekilde yedekleyin.",
+      "Her müşterinin gerçek paket ve kullanılan haklarını doğrulayın.",
+      "Doğrulanmış bilgileri desteklenen akışla kaydedin.",
+      "Bir süre eski tabloyla karşılaştırıp doğruluğu teyit edin."
+    ],
+    "cautions": [
+      "Otomatik Excel aktarımı vaat etmeyin; gerçek müşteri dosyalarını doğrulanmamış hizmetlere göndermeyin."
+    ],
+    "faq": [
+      [
+        "Tüm tabloyu otomatik içe alabilir miyim?",
+        "Bu kılavuz otomatik içe aktarma varsaymaz."
+      ],
+      [
+        "Eski tabloyu ne zaman bırakmalıyım?",
+        "Doğruluk ve güvenli yedek sağlandıktan sonra."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Rezervasyon sitesi olmadan antrenman randevularını onaylayın",
+    "desc": "Mevcut mesajlaşma kanalında zamanı doğrulayıp kendi takviminize ekleyin.",
+    "intro": "Düzenli seanslar için müşteri rezervasyon sitesi zorunlu değildir.",
+    "example": "Müşteri salı 16.00 ister. Takvimi kontrol edin, süre ve uygun paketi doğrulayın.",
+    "steps": [
+      "Müşterinin zaman talebini alın.",
+      "Kendi takviminizde çakışmayı kontrol edin.",
+      "Seans süresi ve geçerli türü onaylayın.",
+      "Randevuyu oluşturup seans sonrası gerçek durumu kaydedin."
+    ],
+    "cautions": [
+      "Bu iş akışı müşteri tarafından kendi kendine rezervasyon yapılabilen bir site değildir."
+    ],
+    "faq": [
+      [
+        "Müşteriye doğrudan rezervasyon bağlantısı verebilir miyim?",
+        "Bu kılavuz böyle bir özellik varsaymaz."
+      ],
+      [
+        "Rezervasyon gelir sayılır mı?",
+        "Hayır, fiili ödeme ayrı kaydedilmelidir."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Randevu saatlerini paket haklarının kullanımından ayırın",
+    "desc": "Takvimde görünen kayıtlar ile gerçekten kullanılan seansları birbirine karıştırmadan takip edin.",
+    "intro": "Takvim ne zaman randevu olduğunu söyler; kalan hak gerçek durum ve anlaşmaya bağlıdır.",
+    "example": "Beş takvim kaydında üç tamamlanan, bir gelecekte ve bir iptal edilen randevu var. Sadece gerçek tüketim durumlarını kullanın.",
+    "steps": [
+      "Randevu durumlarını tek tek inceleyin.",
+      "Her randevunun müşteri ve paketini doğrulayın.",
+      "Yalnızca uygun tüketim durumlarını hesaba katın.",
+      "Değişen randevularda eski kaydı kontrol edin."
+    ],
+    "cautions": [
+      "Yeniden planlanan seansı iki kez düşmeyin; takvim girdilerini ödeme kaydı olarak kullanmayın."
+    ],
+    "faq": [
+      [
+        "Beş takvim kaydı beş hak tüketir mi?",
+        "Hayır, gerçek tüketim durumuna göre hesaplayın."
+      ],
+      [
+        "İptal hakkı düşürür mü?",
+        "İptal edilen rezervasyon seans tüketmez."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Tek seans ve ön ödemeli paketleri karşılaştırın",
+    "desc": "Müşterinin gerçek antrenman sıklığı ve anlaşmasına göre tek seans ya da paket seçin.",
+    "intro": "Her müşteri uzun vadeli paket almak zorunda değildir; gerçek beklentiler ve fiyat şartları önemlidir.",
+    "example": "Bir müşteri arada bir tek seans alır; düzenli antrenman isteyen başka müşteri sekiz seanslık paket seçer.",
+    "steps": [
+      "Müşterinin planlanan sıklığını öğrenin.",
+      "Tek seans ve paket fiyat/şartlarını karşılaştırın.",
+      "Gerçekte satın alınan seçeneği kaydedin.",
+      "Her antrenmandan sonra kullanımı takip edip yeni alımları ayrıca onaylayın."
+    ],
+    "cautions": [
+      "Otomatik üyelik, tekrar eden ücretlendirme veya ödeme işleme vaat etmeyin."
+    ],
+    "faq": [
+      [
+        "Herkese paket satmalı mıyım?",
+        "Hayır, müşterinin gerçek ihtiyacına göre seçim yapın."
+      ],
+      [
+        "Paket kendiliğinden yenilenir mi?",
+        "Otomatik ödeme vaadi yok; yeni anlaşma gerekir."
+      ]
+    ]
   }
 ]

@@ -172,5 +172,501 @@
         "Fjern unødvendige klientnavne, datoer og betalingsoplysninger."
       ]
     ]
+  },
+  {
+    "locale": "da",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Hold styr på forudbetalte træningstimer",
+    "desc": "Se hvilke klip der er brugt, og hvor mange der er tilbage.",
+    "intro": "Kalenderen viser ikke alene hvor mange timer klienten har købt. Giv hver klient sit eget klippekort og sammenhold det med fremmøde.",
+    "example": "En klient køber ti timer, gennemfører tre og har én udeblivelse, som efter aftalen koster et klip. Seks klip er tilbage.",
+    "steps": [
+      "Registrer klienten og et klippekort med det aftalte antal timer.",
+      "Book timer på det korrekte klippekort.",
+      "Markér faktisk fremmøde eller relevant udeblivelsesstatus efter timen.",
+      "Sammenhold de resterende klip med klientens aftale."
+    ],
+    "cautions": [
+      "Brug kun udeblivelsesstatus efter aftalte regler; aflyste bookinger bruger ikke klip."
+    ],
+    "faq": [
+      [
+        "Tæller fremtidige bookinger som gennemførte?",
+        "Nej, kontrollér den faktiske status."
+      ],
+      [
+        "Kan jeg slå klienternes saldi sammen?",
+        "Hold hver klients klippekort adskilt."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Planlæg træningsugen i kalenderen",
+    "desc": "Se bookinger og ledige mellemrum, før du aftaler næste tid.",
+    "intro": "Selvstændige trænere skal også tage højde for transport, andre aftaler og forberedelser. Se hele ugen frem for at stole på hukommelsen.",
+    "example": "Mandag er der timer kl. 9 og 10.30, hver på 60 minutter. Mellemrummet er 30 minutter, ikke en hel ny time.",
+    "steps": [
+      "Gennemgå ugekalenderen, før du tilbyder tider.",
+      "Afsæt margen til transport, forberedelse og pauser.",
+      "Bekræft klient og korrekt klippekort før ny booking.",
+      "Kontrollér ugen igen efter en ombooking."
+    ],
+    "cautions": [
+      "Et synligt mellemrum betyder ikke nødvendigvis, at du har tid. Husk aftaler uden for appen."
+    ],
+    "faq": [
+      [
+        "Booker klienterne selv gennem appen?",
+        "Nej, træneren styrer kalenderen. Det er ikke en selvbetjeningsportal."
+      ],
+      [
+        "Kan jeg se både dag og uge?",
+        "Ja, brug kalendervisningerne."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Planlæg gentagne timer efter klippekortets saldo",
+    "desc": "Book gentagelser uden at love flere timer end kortet indeholder.",
+    "intro": "En fast tid gør booking nemmere, men serien er begrænset af resterende klip på det valgte kort.",
+    "example": "Otte klip med træning mandag og torsdag rækker til fire uger, hvis intet ændrer sig.",
+    "steps": [
+      "Vælg klient og et gyldigt klippekort.",
+      "Vælg gentagelsesdage eller interval i bookingforløbet.",
+      "Kontrollér de oprettede bookinger og tilgængelige klip.",
+      "Tilpas hver aftale efter faktisk fremmøde eller ændringer."
+    ],
+    "cautions": [
+      "En serie må højst have 30 bookinger og tilbydes ikke ved valg af flere klienter."
+    ],
+    "faq": [
+      [
+        "Bruger fremtidige bookinger klip med det samme?",
+        "Nej, den faktiske status afgør forbruget."
+      ],
+      [
+        "Kan jeg gentage en hel gruppe?",
+        "Brug de understøttede individuelle serier."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Administrer klientoplysninger uden regneark",
+    "desc": "Saml klientoplysninger, klippekort og træningshistorik.",
+    "intro": "Særskilte regneark, beskeder og kalendere kan skjule, hvad der er sket med hver klient. Saml historik og klippekort.",
+    "example": "To klienter køber fem timer hver. Den ene træner to gange og den anden én gang. De har henholdsvis tre og fire klip tilbage.",
+    "steps": [
+      "Tilføj hver klient separat med kun nødvendige oplysninger.",
+      "Opret det aftalte klippekort for klienten.",
+      "Book og registrer timer for den korrekte klient.",
+      "Gennemgå klientens historik før samtale om fortsættelse."
+    ],
+    "cautions": [
+      "Undlad unødvendige følsomme eller medicinske oplysninger, og kontrollér hvad du deler."
+    ],
+    "faq": [
+      [
+        "Skal klienten have appen?",
+        "Nej, træneren administrerer oplysningerne."
+      ],
+      [
+        "Kan jeg se tidligere timer?",
+        "Ja, gennemgå klienthistorikken."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Gennemgå træningsforretningen for en valgt periode",
+    "desc": "Skeln mellem registreret salg af klippekort, gennemførte timer og klienter der kræver opmærksomhed.",
+    "intro": "Ved månedens afslutning skal du vide hvad der faktisk er sket, ikke bare tælle bookinger. Salg og træning kan ligge i forskellige måneder.",
+    "example": "Et klippekort sælges i februar og bruges i marts. Februars salg og marts’ træning hører til forskellige perioder.",
+    "steps": [
+      "Åbn virksomhedsvisningen.",
+      "Vælg datointervallet for gennemgangen.",
+      "Sammenlign registreret klippekortsalg, brugte eller gennemførte timer og aktive kort som separate målepunkter.",
+      "Eksporter den relevante rapport ved behov."
+    ],
+    "cautions": [
+      "Oplysningerne er ikke bankafstemning, faktura eller skatteopgørelse."
+    ],
+    "faq": [
+      [
+        "Kan gennemførte timer betragtes som omsætning?",
+        "Nej, kontrollér det registrerede salg i den valgte periode særskilt."
+      ],
+      [
+        "Kan jeg eksportere data?",
+        "Brug den tilgængelige eksport af klippekortsalg eller træningshistorik."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Driv privat træning uden klientportal",
+    "desc": "Organisér din egen kalender og behold de sædvanlige kontaktkanaler.",
+    "intro": "Selvstændige trænere kan have brug for enkel administration uden at klienter skal lære en ny app.",
+    "example": "En privatunderviser modtager en forespørgsel på besked, bekræfter tidspunktet og tilføjer det i egen kalender.",
+    "steps": [
+      "Bekræft tidspunktet direkte via din normale kontaktkanal.",
+      "Registrér klienten én gang og angiv klippekortet, hvis det bruges.",
+      "Tilføj den aftalte booking i Client Session Tracker.",
+      "Send nødvendige ændringer privat og kontrollér fremmøde bagefter."
+    ],
+    "cautions": [
+      "Lov ikke automatiske beskeder eller bookinglinks."
+    ],
+    "faq": [
+      [
+        "Skal klienten oprette sig?",
+        "Nej, træneren styrer kalenderen."
+      ],
+      [
+        "Sender appen et link til en bookingside?",
+        "Nej, det er trænerstyret administration, ikke en online bookingportal."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Vælg antal timer i et træningsklippekort",
+    "desc": "Sammenlign kort efter faktisk kapacitet og klientens træningsrytme.",
+    "intro": "Størrelsen på klippekortet er en forretningsbeslutning uden universel regel. Tag højde for klientens tilgængelighed og egen kapacitet.",
+    "example": "Træning to gange om ugen bruger otte klip på fire uger ved regelmæssigt fremmøde. Én gang om ugen tager cirka otte uger.",
+    "steps": [
+      "Aftal en realistisk rytme.",
+      "Beregn forventet antal timer i perioden.",
+      "Bekræft pris og vilkår særskilt med klienten.",
+      "Opret kortet med det aftalte antal og følg forbruget."
+    ],
+    "cautions": [
+      "Eksempelfrekvenser er ikke medicinske råd eller træningsordinationer; faktisk fremmøde varierer."
+    ],
+    "faq": [
+      [
+        "Er ti klip altid bedre end otte?",
+        "Nej, vælg efter aftalen."
+      ],
+      [
+        "Kan appen håndtere forskellige størrelser?",
+        "Ja, opret hver klients faktiske klippekort."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Beregn prisen pr. træningstime i et klippekort",
+    "desc": "Find stykprisen uden at gætte lokale markedspriser.",
+    "intro": "Kortets samlede pris kan skjule den effektive timepris. Brug simpel matematik og den faktiske aftale.",
+    "example": "Et klippekort på otte timer koster 4.000 kr. Dermed er prisen 500 kr. pr. time før øvrige omkostninger.",
+    "steps": [
+      "Indtast aftalt totalpris og antal timer.",
+      "Divider prisen med antallet af timer.",
+      "Sammenlign med prisen for enkelttimer og virksomhedens faktiske omkostninger.",
+      "Hold pris og resterende klip adskilt i registreringen."
+    ],
+    "cautions": [
+      "Eksempelbeløb er ikke markedsprisråd eller skatterådgivning."
+    ],
+    "faq": [
+      [
+        "Beregner dette min fortjeneste?",
+        "Nej, fortjeneste afhænger også af omkostninger og andre forpligtelser."
+      ],
+      [
+        "Modtager appen betalingen?",
+        "Nej, brug din sædvanlige betalingsmetode."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Kontrollér resterende klip før samtale om fornyelse",
+    "desc": "Undgå overraskelser ved næste træning med et rettidigt saldotjek.",
+    "intro": "En tidlig kontrol er nyttig, men pres ikke klienten til fornyelse og antag ikke at den allerede er aftalt.",
+    "example": "Når to klip er tilbage af ti, kontrollér om kommende bookinger passer inden for saldoen.",
+    "steps": [
+      "Gennemgå klippekort med få resterende klip.",
+      "Bekræft hvilke bookinger der faktisk er gennemført.",
+      "Spørg om klienten ønsker at fortsætte; registrér først nyt kort efter aftale.",
+      "Bevar tidligere korthistorik separat fra fornyelsen."
+    ],
+    "cautions": [
+      "Lav saldo er ikke tilladelse til opkrævning eller automatisk fornyelse."
+    ],
+    "faq": [
+      [
+        "Opkræver appen fornyelsesbetaling automatisk?",
+        "Nej, den hjælper med at følge klip og fornyelsesbehov."
+      ],
+      [
+        "Kan jeg beholde det gamle kort?",
+        "Ja, bevar historikken."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Kontrollér et klippekorts aftalte udløbsdato",
+    "desc": "Hold den aftalte dato adskilt fra resterende klip.",
+    "intro": "Klienten kan have klip tilbage ved udløb af kortperioden. Kontrollér dato og vilkår frem for at antage kontraktlige konsekvenser.",
+    "example": "Kortet udløber 30. juni med to klip tilbage. Kontrollér aftalen og tal med klienten, før du ændrer noget.",
+    "steps": [
+      "Registrér aftalt startdato og eventuel slutdato.",
+      "Kontrollér udløb og klip før fremtidige bookinger.",
+      "Drøft ændringer individuelt, hvis det er nødvendigt.",
+      "Registrér den nye aftale og bevar historikken."
+    ],
+    "cautions": [
+      "Antag ikke at udløb fjerner klientens rettigheder eller udløser et gebyr; lokale regler og aftaler varierer."
+    ],
+    "faq": [
+      [
+        "Er udløb det samme som nul klip?",
+        "Nej, der kan stadig være klip tilbage."
+      ],
+      [
+        "Kan appen løse juridiske tvister?",
+        "Nej, den registrerer oplysninger og yder ikke juridisk rådgivning."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Registrér en erstatningstime uden dobbelt klip",
+    "desc": "Kontrollér den oprindelige booking og status, før erstatningstimen oprettes.",
+    "intro": "Når en aflyst eller udeblevet time flyttes, skal det samme klip ikke bruges to gange.",
+    "example": "Tirsdagens booking aflyses, og klienten træner torsdag. Kontrollér tirsdagens status før torsdag registreres.",
+    "steps": [
+      "Gennemgå den oprindelige booking og faktiske status.",
+      "Vælg den status, der passer til den aftalte regel.",
+      "Opret eller ombook erstatningstimen til aftalt tid.",
+      "Kontrollér forbrug og historik efter gennemførelsen."
+    ],
+    "cautions": [
+      "Lov ikke refundering eller undtagelser for udeblivelse; registrér den faktiske aftale."
+    ],
+    "faq": [
+      [
+        "Bruger en aflyst booking et klip?",
+        "Appens aflyste status bruger ikke klip."
+      ],
+      [
+        "Bruger udeblivelse et klip?",
+        "Ja, ét. Benyt kun status når den er relevant."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Ugentlig tjekliste for selvstændige trænere",
+    "desc": "Gennemgå kalender, klip og virksomhedsdata i en kort fast rutine.",
+    "intro": "Et ugentligt tjek opdager glemte timer, uoverensstemmelser i saldi og huller i planlægningen.",
+    "example": "Fredag finder du fire gennemførte timer, én der fejlagtigt stadig er planlagt, én aflysning og to kort med få klip tilbage.",
+    "steps": [
+      "Gennemgå sidste uges bookingstatus.",
+      "Ret kun glemte gennemførte timer, hvis de ikke allerede er registreret.",
+      "Kontrollér aktive klippekort og lave saldi.",
+      "Gennemgå kommende bookinger og registreret salg særskilt."
+    ],
+    "cautions": [
+      "Tjeklisten hjælper med gennemgang, ikke med certificering af regnskab eller sundhedsregistre."
+    ],
+    "faq": [
+      [
+        "Hvor ofte bør jeg gøre dette?",
+        "Vælg en rytme der passer virksomheden."
+      ],
+      [
+        "Tæller fremtidig booking som leveret?",
+        "Nej, bekræft faktisk status."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Skift fra regneark til træningsadministration",
+    "desc": "Afstem eksisterende saldi, før du starter nye appregistre.",
+    "intro": "Start med saldi du allerede har bekræftet med klienterne, i stedet for at genskabe alle gamle bookinger på én gang.",
+    "example": "Regnearket viser tolv købte timer og fem brugte. Den bekræftede saldo er syv.",
+    "steps": [
+      "Tag sikkerhedskopi af regnearket før ændringer.",
+      "Kontrollér klient, aktivt klippekort og resterende timer.",
+      "Registrér kun korrekte oplysninger i appen; gem gammel historik som arkiv, hvis den ikke kan importeres.",
+      "Sammenlign den første uge med regnearket og beslut, hvornår dobbeltregistrering kan stoppe."
+    ],
+    "cautions": [
+      "Lov ikke automatisk Excel-import uden understøttelse. Upload aldrig virkelige klientfiler til en ubekræftet tjeneste."
+    ],
+    "faq": [
+      [
+        "Kan jeg slette regnearket med det samme?",
+        "Bevar en sikkerhedskopi til nye registre er verificeret."
+      ],
+      [
+        "Skal alle gamle bookinger indtastes?",
+        "Kun hvis det er nødvendigt og korrekt; behold originalen."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Bekræft træningsbookinger uden bookingside",
+    "desc": "Omsæt et aftalt tidspunkt til en pålidelig intern booking.",
+    "intro": "Du kan aftale tider via samtale eller beskeder uden en separat bookingside. Bekræft detaljerne før du forpligter dig.",
+    "example": "En klient ønsker tirsdag kl. 16.00. Kontrollér kalender, varighed og relevant klippekort inden booking.",
+    "steps": [
+      "Kontrollér din tilgængelighed.",
+      "Aftal nøjagtig dato, tid, varighed og ydelse.",
+      "Indtast bookingen i din trænerstyrede kalender.",
+      "Ved ændringer opdateres eksisterende booking og bekræftes direkte."
+    ],
+    "cautions": [
+      "Appen tilbyder ikke klientens selvbetjeningsbookingside i dette forløb."
+    ],
+    "faq": [
+      [
+        "Kan klienter vælge ledige tider online?",
+        "Ikke via denne trænerstyrede arbejdsgang."
+      ],
+      [
+        "Kan jeg bruge min sædvanlige beskedapp?",
+        "Ja, bekræft tider gennem den normale kanal."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Hold bookingtider og forbrugte klip adskilt",
+    "desc": "Brug ikke antal kalenderposter som bevis på gennemførte timer.",
+    "intro": "Kalenderen viser planlagt tid, mens kortregistret viser forbrugte timer. Begge dele er vigtige.",
+    "example": "Fem bookingposter omfatter tre gennemførte, én fremtidig og én aflyst time. Kun relevante forbrugte statusser hører til i klipregistret.",
+    "steps": [
+      "Behold én identificerbar booking pr. klient.",
+      "Kontrollér status efter bookingen.",
+      "Knyt timen til korrekt klippekort eller prøvetime.",
+      "Sammenlign forbrug med faktisk træningshistorik i stedet for at tælle alle poster."
+    ],
+    "cautions": [
+      "Dobbelttæl ikke ombookinger, eller brug kalenderposter som betalingsregistrer."
+    ],
+    "faq": [
+      [
+        "Bruger alle kalenderposter et klip?",
+        "Nej, den faktiske status afgør det."
+      ],
+      [
+        "Hvordan adskiller kortet sig fra kalenderen?",
+        "Kortet registrerer aftalt total og resterende klip."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "da",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Sammenlign enkelttimer og forudbetalte klippekort",
+    "desc": "Vælg en klipstruktur som passer til din træningsydelse.",
+    "intro": "Enkelttimer kan passe til lejlighedsvise klienter, mens forudbetalte kort gør gentagelser nemmere. Sammenlign faktisk brug frem for kun forudbetalingen.",
+    "example": "En klient bestiller én betalt time. En anden ønsker regelmæssig coaching og aftaler et kort på otte timer.",
+    "steps": [
+      "Afklar om aftalen gælder enkelttime eller et bestemt antal klip.",
+      "Aftal omfang, varighed og pris med klienten.",
+      "Registrér det faktiske kort eller den betalte enkelttime.",
+      "Gennemgå bookingstatus og resterende klip frem for at antage et tilbagevendende abonnement."
+    ],
+    "cautions": [
+      "Lov ikke automatiske medlemskaber, gentagne opkrævninger eller betalingsbehandling."
+    ],
+    "faq": [
+      [
+        "Er et klippekort et abonnement?",
+        "Ikke nødvendigvis; det har et fast antal klip."
+      ],
+      [
+        "Kan jeg registrere én betalt time?",
+        "Brug det understøttede forløb for betalte timer eller kort."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
   }
 ]

@@ -169,5 +169,485 @@
         "Nem, használd a saját fizetési és könyvelési folyamatodat."
       ]
     ]
+  },
+  {
+    "locale": "hu",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Előre fizetett edzésalkalmak követése",
+    "desc": "Ellenőrizd ügyfelenként a felhasznált és fennmaradó alkalmakat.",
+    "intro": "A naptár az időpontokat mutatja, a bérletnyilvántartás a tényleges krediteket. Tartsd külön a vendégek bérleteit.",
+    "example": "Tíz alkalomból három teljesült, egy pedig az egyezség szerint felhasználtként jelölt meg nem jelenés. Hat alkalom maradt.",
+    "steps": [
+      "Hozd létre a vendég adatlapját és bérletét.",
+      "A megfelelő bérlethez foglalj időpontot.",
+      "Az időpont után rögzítsd a tényleges állapotot.",
+      "A következő foglalás előtt ellenőrizd az egyenleget."
+    ],
+    "cautions": [
+      "Meg nem jelenést csak megfelelő megállapodás esetén jelölj felhasználtként; a lemondott időpont nem fogyaszt alkalmat."
+    ],
+    "faq": [
+      [
+        "A jövőbeni foglalás teljesített edzés?",
+        "Nem. Ellenőrizd az állapotot."
+      ],
+      [
+        "Összeadhatom a vendégek krediteit?",
+        "Kezeld külön a bérleteket."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Heti edzésnaptár tervezése",
+    "desc": "Ellenőrizd a foglalásokat és a szüneteket új időpont egyeztetése előtt.",
+    "intro": "A heti nézet segít az edzések, az utazás, az előkészületek és a pihenőidő összehangolásában.",
+    "example": "A 9 órakor kezdődő edzés egyórás, a következő 10:30-kor kezdődik. A köztes idő 30 perc.",
+    "steps": [
+      "Új időpont előtt tekintsd át a hetet.",
+      "Hagyj időt az utazásra és az előkészületekre.",
+      "Ellenőrizd a vendéget, a bérletet és az időtartamot.",
+      "Módosítás után nézd át újra a naptárt."
+    ],
+    "cautions": [
+      "Egy üres időszak nem feltétlenül jelent egy teljes edzésre elegendő időt."
+    ],
+    "faq": [
+      [
+        "A vendég maga foglal?",
+        "Nem, a naptárt az edző kezeli."
+      ],
+      [
+        "Van napi és heti nézet?",
+        "Igen, a naptár nézetei között válthatsz."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Ismétlődő edzések ütemezése a bérlet alapján",
+    "desc": "Tervezz állandó időpontokat a rendelkezésre álló alkalmakon belül.",
+    "intro": "Az ismétlés egyszerűsíti az adminisztrációt, de az időpontok számát a kiválasztott bérlet fennmaradó alkalmai korlátozzák.",
+    "example": "Nyolc alkalom hétfői és csütörtöki edzésekkel négy hétre elegendő, ha nincs változás.",
+    "steps": [
+      "Válaszd ki a vendéget és az alkalmakat tartalmazó bérletet.",
+      "Állítsd be az ismétlődési napokat vagy időközt.",
+      "Ellenőrizd a létrehozandó időpontokat és a darabszámot.",
+      "A tényleges események szerint módosítsd az egyes foglalásokat."
+    ],
+    "cautions": [
+      "Egy sorozat legfeljebb 30 időpontot tartalmaz; több vendég kijelölésekor az ismétlés nem érhető el."
+    ],
+    "faq": [
+      [
+        "A jövőbeni időpontok rögtön levonódnak?",
+        "Nem, a felhasználást az edzés állapota határozza meg."
+      ],
+      [
+        "Ismételhető egy egész többszemélyes csoport?",
+        "Nem ebben a folyamatban."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Vendégadatok kezelése szétszórt táblázatok nélkül",
+    "desc": "Egy helyen kezeld a vendég adatait, bérletét és edzésnaplóját.",
+    "intro": "Ha az adatok üzenetekben, táblázatokban és naptárakban vannak, könnyű elveszíteni a pontos egyenleget.",
+    "example": "Két vendég öt-öt alkalmat vesz. Az első kettőt, a második egyet használ fel; három és négy marad.",
+    "steps": [
+      "Készíts külön vendégadatlapot a szükséges adatokkal.",
+      "Rögzítsd a megbeszélt bérletet.",
+      "A megfelelő vendéghez rögzítsd az edzéseket.",
+      "A folytatás megbeszélése előtt ellenőrizd az előzményeket."
+    ],
+    "cautions": [
+      "Kerüld a szükségtelen személyes adatokat, és megosztás előtt ellenőrizd a tartalmat."
+    ],
+    "faq": [
+      [
+        "A vendégnek is telepítenie kell az appot?",
+        "Nem, az edző kezeli a nyilvántartást."
+      ],
+      [
+        "Megnézhetem a korábbi alkalmakat?",
+        "Igen, a vendég előzményeiben."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Edzői vállalkozás áttekintése adott időszakban",
+    "desc": "Különítsd el a bérleteladásokat, az edzéseket és az aktív bérleteket.",
+    "intro": "A naptárbejegyzések száma nem azonos a ténylegesen nyújtott szolgáltatással vagy a rögzített eladásokkal.",
+    "example": "Egy februárban eladott bérletet márciusban használnak. A két eseményt a saját időszakában ellenőrizd.",
+    "steps": [
+      "Nyisd meg az üzleti áttekintést.",
+      "Válaszd ki a vizsgált időszakot.",
+      "Külön mutatóként tekintsd át az eladásokat, az edzésrekordokat és az aktív bérleteket.",
+      "Szükség esetén exportáld a megfelelő adatokat."
+    ],
+    "cautions": [
+      "A jelentés nem banki egyeztetés, számla vagy adóügyi bizonylat."
+    ],
+    "faq": [
+      [
+        "A teljesített edzés pénzbevételt jelent?",
+        "Nem. Nézd meg külön az eladási adatokat."
+      ],
+      [
+        "Exportálhatók a rekordok?",
+        "Igen, a bérleteladási vagy edzésrekord-exportálással."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Magánedzések kezelése vendégportál nélkül",
+    "desc": "Rendezd a saját időpontjaidat, anélkül hogy másik appra kérnéd a vendégeket.",
+    "intro": "Maradhatsz a megszokott kommunikációs csatornádnál, miközben egy saját naptárban vezeted az edzéseket és alkalmakat.",
+    "example": "Egy oktató üzenetben kap időpontkérést 14 órára, visszaigazolja és rögzíti a naptárában.",
+    "steps": [
+      "Egyeztess közvetlenül a vendéggel.",
+      "Rögzítsd a vendég adatlapját és bérletét, ha van.",
+      "Add hozzá az időpontot a Client Session Trackerben.",
+      "Változáskor egyeztess a megszokott csatornán és módosítsd a foglalást."
+    ],
+    "cautions": [
+      "Ne ígérj automatikus ügyfélüzeneteket, foglalóportált vagy fizetésbeszedést."
+    ],
+    "faq": [
+      [
+        "A vendégnek regisztrálnia kell?",
+        "Nem, az edző kezeli a naptárt."
+      ],
+      [
+        "Küld foglalási weboldalt az app?",
+        "Nem ebben a folyamatban."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Hány alkalmat érdemes egy edzésbérletbe tenni?",
+    "desc": "Igazítsd az alkalomszámot a gyakorisághoz és a rendelkezésre álló időhöz.",
+    "intro": "A bérlet mérete nem univerzális szabály: függ az ügyfél időbeosztásától és a vállalható időpontoktól.",
+    "example": "Heti két alkalommal nyolc edzés körülbelül négy hét; heti egy alkalommal nyolc hét.",
+    "steps": [
+      "Egyezzetek meg reális gyakoriságban.",
+      "Számold ki a tervezett időszakhoz tartozó alkalmakat.",
+      "Egyeztessétek az árat és feltételeket.",
+      "Rögzítsd az alkalmak számát és kövesd a felhasználást."
+    ],
+    "cautions": [
+      "A példa időponttervezés, nem edzésszakmai ajánlás."
+    ],
+    "faq": [
+      [
+        "Mindig tíz alkalmas bérlet a jobb?",
+        "Nem, a megállapodástól függ."
+      ],
+      [
+        "Rögzíthetők eltérő méretű bérletek?",
+        "Igen, a megbeszélt alkalomszámmal."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Egy edzés árának kiszámítása a bérletből",
+    "desc": "Az egységárat a megbeszélt teljes árból számold ki.",
+    "intro": "A teljes bérletár megnehezítheti az összehasonlítást. Az egységár nem azonos a nyereséggel.",
+    "example": "Nyolc alkalom 40 000 Ft-ért: alkalmonként 5 000 Ft, a költségek levonása előtt.",
+    "steps": [
+      "Jegyezd fel a teljes árat és alkalomszámot.",
+      "Oszd el az árat az alkalomszámmal.",
+      "Vesd össze költségeiddel és az egyalkalmas árral.",
+      "Rögzítsd az elfogadott bérletet, és külön kezeld a krediteket."
+    ],
+    "cautions": [
+      "A számok példák, nem piaci vagy adózási ajánlások."
+    ],
+    "faq": [
+      [
+        "A számítás megmutatja a nyereséget?",
+        "Nem, a költségek is számítanak."
+      ],
+      [
+        "Az app beszedi az összeget?",
+        "Nem, a megszokott fizetési módodat használd."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Alkalomegyenleg ellenőrzése a hosszabbítás megbeszélése előtt",
+    "desc": "Vedd észre a kevés fennmaradó alkalmat automatikus terhelés nélkül.",
+    "intro": "Az egyenleg előzetes áttekintése segít időben megbeszélni a folytatást, de nem helyettesíti az ügyfél döntését.",
+    "example": "Tíz edzésből kettő maradt. Ellenőrizd a következő foglalásokat, mielőtt a folytatásról beszéltek.",
+    "steps": [
+      "Nézd át az alacsony egyenlegű bérleteket.",
+      "Ellenőrizd a teljesített edzéseket.",
+      "Kérdezd meg, folytatni szeretné-e az ügyfél.",
+      "Megállapodás után hozz létre új bérletet, a régit megőrizve."
+    ],
+    "cautions": [
+      "Az alacsony egyenleg nem engedély automatikus terhelésre vagy hosszabbításra."
+    ],
+    "faq": [
+      [
+        "Az app automatikusan beszed megújítási díjat?",
+        "Nem, az alkalmak követésében segít."
+      ],
+      [
+        "Megmaradnak a korábbi bérlet adatai?",
+        "Igen, őrizd meg az előzményeket."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Edzésbérlet lejárati dátumának áttekintése",
+    "desc": "Kezeld külön a megállapodott dátumot és a fennmaradó alkalmakat.",
+    "intro": "A bérlet az egyeztetett időszak végére érhet fel nem használt alkalmakkal. Ellenőrizd a megállapodást bármilyen változtatás előtt.",
+    "example": "A bérlet június 30-án ér véget két fennmaradó alkalommal. Beszéljétek meg a helyzetet az ügyféllel.",
+    "steps": [
+      "Rögzítsd a kezdő és az egyeztetett végdátumot, ha van.",
+      "Új időpont előtt nézd meg a dátumot és az egyenleget.",
+      "A változásokat beszéljétek meg.",
+      "Rögzítsd a megállapodást az előzmények megőrzésével."
+    ],
+    "cautions": [
+      "Ne feltételezz automatikus jogvesztést vagy díjat: a megállapodások és helyi szabályok eltérnek."
+    ],
+    "faq": [
+      [
+        "A lejárat nulla alkalmat jelent?",
+        "Nem, két külön adat."
+      ],
+      [
+        "Az app jogi vitát dönt el?",
+        "Nem, nyilvántartási eszköz."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Pótedzés rögzítése dupla levonás nélkül",
+    "desc": "Ellenőrizd az eredeti foglalást a pótlás előtt.",
+    "intro": "Áthelyezett edzésnél jegyezd fel, mi történt az eredeti időpontban, hogy ne fogyjon kétszer ugyanaz az alkalom.",
+    "example": "A keddi edzést lemondták, a vendég csütörtökön megjelent. Először ellenőrizd a keddi állapotot.",
+    "steps": [
+      "Nyisd meg az eredeti időpontot.",
+      "A történteknek és megállapodásnak megfelelően kezeld az állapotát.",
+      "Ütemezd át vagy rögzítsd a pótlást.",
+      "Az edzés után ellenőrizd a naplót és az egyenleget."
+    ],
+    "cautions": [
+      "A meg nem jelenés állapota alkalmat fogyaszt; csak indokolt esetben használd."
+    ],
+    "faq": [
+      [
+        "A lemondott időpont fogyaszt alkalmat?",
+        "Nem, a lemondott állapot nem fogyaszt."
+      ],
+      [
+        "Hogyan kerülhetem el a dupla rögzítést?",
+        "Ellenőrizd az eredetit a pótlás előtt."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Heti ellenőrzőlista önálló edzőknek",
+    "desc": "Rövid rutinban ellenőrizd a naptárt, a bérleteket és az eladási rekordokat.",
+    "intro": "A rendszeres áttekintés feltárhat elfelejtett edzéseket, eltérő egyenlegeket és változó időpontokat.",
+    "example": "Pénteken négy edzés teljesített, egy még foglaltként szerepel, két bérleten kevés alkalom maradt.",
+    "steps": [
+      "Nézd át a heti időpontok állapotát.",
+      "Az elfelejtett edzést csak akkor rögzítsd, ha még nincs a naplóban.",
+      "Tekintsd át az aktív bérleteket és az alacsony egyenlegeket.",
+      "Külön ellenőrizd a közelgő foglalásokat és az eladásokat."
+    ],
+    "cautions": [
+      "Az áttekintés nem helyettesíti a banki vagy adóügyi ellenőrzést."
+    ],
+    "faq": [
+      [
+        "Milyen gyakran érdemes ellenőrizni?",
+        "A munkádhoz illő gyakoriságban."
+      ],
+      [
+        "A jövőbeni foglalás teljesített szolgáltatás?",
+        "Nem, ellenőrizd a tényleges állapotot."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Áttérés táblázatos edzésnyilvántartásról alkalmazásra",
+    "desc": "Ellenőrizd a meglévő egyenlegeket az új nyilvántartás előtt.",
+    "intro": "Kezdd az ügyfelekkel ellenőrzött egyenlegekkel. Hiányos előzményekhez ne találj ki régi dátumokat.",
+    "example": "A táblázat szerint tizenkét alkalmat vásároltak, ötkor részt vettek. A megerősített egyenleg hét.",
+    "steps": [
+      "Készíts biztonsági másolatot a táblázatról.",
+      "Ellenőrizd a vendéget, az aktív bérletet és az alkalmakat.",
+      "Rögzíts megbízható adatokat az alkalmazásban; szükség esetén őrizd meg a régi archívumot.",
+      "Az első héten hasonlítsd össze a rekordokat, mielőtt elhagyod a kettős nyilvántartást."
+    ],
+    "cautions": [
+      "Ne feltételezz automatikus Excel-importálást; ne tölts fel valós ügyfélfájlokat nem ellenőrzött szolgáltatásba."
+    ],
+    "faq": [
+      [
+        "Törölhetem azonnal a táblázatot?",
+        "Az ellenőrzés befejezéséig őrizd meg a másolatot."
+      ],
+      [
+        "Minden régi edzést újra kell rögzíteni?",
+        "Csak ha szükséges és megbízható adatod van."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Edzésidőpontok egyeztetése külön foglalási weboldal nélkül",
+    "desc": "A megbeszélt időpontot alakítsd át megbízható naptárbejegyzéssé.",
+    "intro": "Sok önálló edző üzenetben egyeztet időpontokat. Ehhez nem feltétlenül szükséges külön ügyfélportál.",
+    "example": "Egy vendég kedd 16 órára kér edzést. Nézd meg a rendelkezésre álló időt, a hosszt és a bérletet.",
+    "steps": [
+      "Ellenőrizd a szabad idődet.",
+      "Egyeztessétek a dátumot, időt, időtartamot és szolgáltatást.",
+      "Rögzítsd a foglalást a saját naptáradba.",
+      "Változáskor módosítsd a rekordot és igazold vissza közvetlenül."
+    ],
+    "cautions": [
+      "Ez a folyamat nem biztosít ügyféloldali önálló online foglalóoldalt."
+    ],
+    "faq": [
+      [
+        "A vendég maga választhat online időpontot?",
+        "Nem ezen a munkafolyamaton keresztül."
+      ],
+      [
+        "Maradhatok a megszokott üzenetküldőnél?",
+        "Igen, azon egyeztesd a foglalást."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "A naptári foglalás és a felhasznált alkalmak különbsége",
+    "desc": "A naptáresemények számát ne tekintsd automatikusan megtartott edzésszámnak.",
+    "intro": "A naptár a tervet mutatja, az alkalomnyilvántartás azt, ami ténylegesen felhasználódott.",
+    "example": "Öt időpontból három teljesült, egy jövőbeni és egy lemondott. Csak az alkalmat fogyasztó állapotok módosítják az egyenleget.",
+    "steps": [
+      "Minden vendégnek legyen azonosítható foglalása.",
+      "Az időpont után ellenőrizd az állapotot.",
+      "A megfelelő bérlethez társítsd az edzést, vagy jelöld próbaalkalomként.",
+      "Az egyenleget az előzményekkel hasonlítsd össze, ne az összes időponttal."
+    ],
+    "cautions": [
+      "Ne számold kétszer az áthelyezett időpontot, és ne tekintsd fizetési igazolásnak."
+    ],
+    "faq": [
+      [
+        "Minden naptáresemény levon egy alkalmat?",
+        "Nem, az állapot számít."
+      ],
+      [
+        "A bérlet azonos a naptárral?",
+        "Nem, a bérlet az egyeztetett és maradék alkalmakat tartalmazza."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Egyalkalmas edzések és előre fizetett bérletek összehasonlítása",
+    "desc": "Az ügyfél időbeosztásához válassz alkalomszerkezetet.",
+    "intro": "Az egy alkalom ritka igényekhez illik; egy rögzített alkalomszámú bérlet több időpont szervezését könnyítheti.",
+    "example": "Az egyik ügyfél egy edzést kér, a másik nyolc rendszeres alkalmat. A tényleges megállapodást rögzítsd.",
+    "steps": [
+      "Tisztázzátok, egy alkalomról vagy fix alkalomszámról van-e szó.",
+      "Egyeztessétek a szolgáltatást, időtartamot és árat.",
+      "Rögzítsd a fizetős edzést vagy a bérletet a megfelelő folyamatban.",
+      "Tekintsd át az állapotokat és az alkalomegyenleget."
+    ],
+    "cautions": [
+      "Ne ígérj automatikus előfizetést, ismétlődő fizetést vagy terhelést az alkalmazáson belül."
+    ],
+    "faq": [
+      [
+        "A bérlet mindig előfizetés?",
+        "Nem, lehet rögzített alkalomszámú megállapodás."
+      ],
+      [
+        "Egyetlen fizetős alkalom rögzíthető?",
+        "Igen, használd a megfelelő fizetős edzés- vagy bérletfolyamatot."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Próbáld ki a Client Session Trackert"
   }
 ]

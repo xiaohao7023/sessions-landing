@@ -170,5 +170,485 @@
         "No, usa il tuo sistema di pagamento e contabilità."
       ]
     ]
+  },
+  {
+    "locale": "it",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Controllare le lezioni prepagate di ciascun cliente",
+    "desc": "Verifica crediti utilizzati e lezioni disponibili.",
+    "intro": "Il calendario indica gli appuntamenti, mentre il saldo del pacchetto dipende dalle sessioni effettivamente consumate.",
+    "example": "Dieci lezioni: tre completate, una assenza conteggiata come da accordo, sei rimanenti.",
+    "steps": [
+      "Crea la scheda cliente e il pacchetto",
+      "Associa le prenotazioni al pacchetto corretto",
+      "Registra lo stato effettivo dopo la lezione",
+      "Controlla il saldo prima del nuovo appuntamento"
+    ],
+    "cautions": [
+      "Usa lo stato di assenza solo quando previsto dall'accordo; l'annullamento non usa un credito."
+    ],
+    "faq": [
+      [
+        "Prenotare equivale a completare?",
+        "No, controlla lo stato effettivo."
+      ],
+      [
+        "Posso unire i crediti di clienti diversi?",
+        "No, mantieni i pacchetti separati."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Organizzare il calendario settimanale degli allenamenti",
+    "desc": "Verifica appuntamenti e intervalli prima di confermare nuove lezioni.",
+    "intro": "La vista settimanale consente di tenere conto di spostamenti, preparazione e riposo.",
+    "example": "Una lezione dalle 9 alle 10 e la successiva alle 10:30 lasciano soltanto 30 minuti.",
+    "steps": [
+      "Controlla la settimana prima di proporre un orario",
+      "Prevedi tempo per gli spostamenti",
+      "Conferma cliente, durata e pacchetto",
+      "Ricontrolla dopo ogni modifica"
+    ],
+    "cautions": [
+      "Uno spazio vuoto non garantisce disponibilità per una lezione completa."
+    ],
+    "faq": [
+      [
+        "Il cliente prenota da solo?",
+        "No, il professionista gestisce il calendario."
+      ],
+      [
+        "Posso visualizzare giorno e settimana?",
+        "Sì, usa le relative viste."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Pianificare le lezioni ricorrenti in base al pacchetto",
+    "desc": "Programma appuntamenti nel limite dei crediti disponibili.",
+    "intro": "Una serie di appuntamenti riduce il lavoro amministrativo ma dipende dal pacchetto selezionato.",
+    "example": "Otto crediti con lezioni lunedì e giovedì coprono quattro settimane se il piano non cambia.",
+    "steps": [
+      "Seleziona cliente e pacchetto con crediti",
+      "Scegli giorni o intervallo di ripetizione",
+      "Controlla le date generate e il numero",
+      "Aggiorna singolarmente le prenotazioni dopo eventuali cambiamenti"
+    ],
+    "cautions": [
+      "Una serie è limitata a 30 appuntamenti; la selezione multipla non consente la ripetizione."
+    ],
+    "faq": [
+      [
+        "Gli appuntamenti futuri consumano subito i crediti?",
+        "No, conta lo stato effettivo della lezione."
+      ],
+      [
+        "Posso ripetere un gruppo di clienti?",
+        "Non in questo flusso."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Gestire le schede clienti senza fogli di calcolo sparsi",
+    "desc": "Riunisci dati, pacchetti e storico delle lezioni.",
+    "intro": "Informazioni disperse fra messaggi e calendari rendono difficile ricostruire i crediti di ogni persona.",
+    "example": "Due clienti acquistano cinque lezioni ciascuno; uno ne svolge due, l'altro una. Restano tre e quattro.",
+    "steps": [
+      "Crea una scheda con i soli dati necessari",
+      "Registra il pacchetto concordato",
+      "Prenota e registra le lezioni del cliente corretto",
+      "Consulta lo storico prima di discutere la continuazione"
+    ],
+    "cautions": [
+      "Evita dati personali non necessari e controlla le informazioni prima di condividerle."
+    ],
+    "faq": [
+      [
+        "Il cliente deve installare l'app?",
+        "No, il professionista gestisce le schede."
+      ],
+      [
+        "Posso rivedere le lezioni precedenti?",
+        "Sì, nello storico del cliente."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Rivedere l'attività di coaching in un periodo",
+    "desc": "Distingui vendite registrate, lezioni e pacchetti attivi.",
+    "intro": "Il numero delle prenotazioni non rappresenta automaticamente il servizio erogato o il ricavo.",
+    "example": "Un pacchetto venduto a febbraio viene usato a marzo: vendita e lezioni appartengono a periodi diversi.",
+    "steps": [
+      "Apri la panoramica dell'attività",
+      "Scegli il periodo",
+      "Esamina vendite, sessioni e pacchetti come indicatori distinti",
+      "Esporta i dati utili"
+    ],
+    "cautions": [
+      "I registri non sostituiscono estratti bancari, fatture o documenti fiscali."
+    ],
+    "faq": [
+      [
+        "Le lezioni completate sono denaro incassato?",
+        "No, controlla separatamente le vendite registrate."
+      ],
+      [
+        "Posso esportare i registri?",
+        "Sì, scegli vendite dei pacchetti o registri delle sessioni."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Gestire lezioni private senza un portale per clienti",
+    "desc": "Organizza l'agenda senza richiedere altre app ai clienti.",
+    "intro": "Puoi confermare gli orari attraverso il canale abituale e registrarli nel tuo calendario.",
+    "example": "Un allievo richiede una lezione alle 14; confermala e aggiungila alla tua agenda.",
+    "steps": [
+      "Conferma direttamente l'appuntamento",
+      "Crea la scheda e l'eventuale pacchetto",
+      "Registra la prenotazione in Client Session Tracker",
+      "Comunica le modifiche e aggiorna l'appuntamento"
+    ],
+    "cautions": [
+      "Non promettere messaggi automatici, una piattaforma per prenotare o incassi tramite l'app."
+    ],
+    "faq": [
+      [
+        "Il cliente deve creare un account?",
+        "No, l'agenda è gestita dal professionista."
+      ],
+      [
+        "L'app invia un link di prenotazione?",
+        "Non in questo percorso."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Scegliere quante lezioni inserire in un pacchetto",
+    "desc": "Adatta i crediti alla frequenza e al tempo disponibili.",
+    "intro": "La dimensione del pacchetto dipende dagli accordi con il cliente, non da un numero ideale per tutti.",
+    "example": "Otto lezioni con due appuntamenti alla settimana coprono circa quattro settimane; una a settimana, otto settimane.",
+    "steps": [
+      "Concorda una frequenza realistica",
+      "Calcola il numero di lezioni nel periodo",
+      "Conferma prezzo e condizioni",
+      "Registra il pacchetto e controlla l'utilizzo"
+    ],
+    "cautions": [
+      "L'esempio riguarda l'organizzazione, non una prescrizione di allenamento."
+    ],
+    "faq": [
+      [
+        "Dieci lezioni sono sempre meglio di otto?",
+        "No, dipende dall'accordo."
+      ],
+      [
+        "Posso gestire pacchetti diversi?",
+        "Sì, indica il numero concordato."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Calcolare il prezzo di una lezione nel pacchetto",
+    "desc": "Ricava il prezzo unitario dai valori effettivamente concordati.",
+    "intro": "Dividere il totale per le lezioni incluse facilita il confronto, ma non determina l'utile.",
+    "example": "Otto lezioni da 400 € equivalgono a 50 € per lezione, prima dei costi.",
+    "steps": [
+      "Annota prezzo totale e numero di lezioni",
+      "Dividi il prezzo per il numero",
+      "Confronta il risultato con costi e prezzo della singola lezione",
+      "Registra il pacchetto tenendo separati pagamenti e crediti"
+    ],
+    "cautions": [
+      "Gli importi sono esempi, non tariffe di mercato o consulenza fiscale."
+    ],
+    "faq": [
+      [
+        "Il risultato indica il profitto?",
+        "No, occorre considerare i costi."
+      ],
+      [
+        "L'app incassa il pagamento?",
+        "No, usa il tuo consueto metodo di pagamento."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Controllare i crediti prima di parlare di rinnovo",
+    "desc": "Individua pacchetti quasi esauriti senza addebiti automatici.",
+    "intro": "Un controllo anticipato evita sorprese al prossimo appuntamento ma non sostituisce il consenso del cliente.",
+    "example": "Restano due lezioni di dieci. Controlla gli appuntamenti futuri prima di discutere il rinnovo.",
+    "steps": [
+      "Consulta i pacchetti con pochi crediti",
+      "Verifica le lezioni realmente svolte",
+      "Chiedi al cliente se desidera continuare",
+      "Crea un altro pacchetto dopo l'accordo, conservando la cronologia"
+    ],
+    "cautions": [
+      "Il saldo basso non autorizza rinnovi o addebiti automatici."
+    ],
+    "faq": [
+      [
+        "L'app addebita il rinnovo?",
+        "No, aiuta a controllare i crediti."
+      ],
+      [
+        "Rimane lo storico precedente?",
+        "Sì, conserva i registri precedenti."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Controllare la scadenza di un pacchetto",
+    "desc": "Tieni distinti i crediti rimanenti e la scadenza concordata.",
+    "intro": "Un pacchetto può arrivare alla fine del periodo con lezioni ancora disponibili. Verifica le condizioni prima di prendere decisioni.",
+    "example": "Il pacchetto termina il 30 giugno e restano due lezioni. Consulta l'accordo e parla con il cliente.",
+    "steps": [
+      "Annota inizio ed eventuale scadenza concordata",
+      "Controlla la data e i crediti prima di prenotare",
+      "Discuti eventuali cambiamenti",
+      "Aggiorna le informazioni concordate e conserva lo storico"
+    ],
+    "cautions": [
+      "Non presumere la perdita di diritti o l'applicazione di penali; gli accordi e le regole locali variano."
+    ],
+    "faq": [
+      [
+        "Scadenza significa zero crediti?",
+        "No, sono due dati distinti."
+      ],
+      [
+        "L'app risolve contestazioni legali?",
+        "No, è uno strumento di registrazione."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Registrare una lezione di recupero senza scalare due volte il credito",
+    "desc": "Verifica la prenotazione iniziale prima di completare il recupero.",
+    "intro": "Quando una lezione cambia data, occorre registrare ciò che è successo al primo appuntamento per evitare doppi conteggi.",
+    "example": "Martedì la lezione viene annullata e giovedì il cliente si presenta. Controlla martedì prima di completare giovedì.",
+    "steps": [
+      "Apri la prenotazione originale",
+      "Aggiorna lo stato secondo i fatti e l'accordo",
+      "Sposta o registra la nuova lezione",
+      "Controlla storico e saldo dopo la lezione"
+    ],
+    "cautions": [
+      "Lo stato di mancata presentazione consuma un credito; applicalo solo quando appropriato."
+    ],
+    "faq": [
+      [
+        "Una prenotazione annullata consuma un credito?",
+        "No."
+      ],
+      [
+        "Come evito il doppio conteggio?",
+        "Controlla il primo appuntamento prima del recupero."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Checklist settimanale per personal trainer indipendenti",
+    "desc": "Rivedi agenda, crediti e registri di vendita con regolarità.",
+    "intro": "Una breve revisione aiuta a individuare lezioni dimenticate, saldi incoerenti e modifiche del calendario.",
+    "example": "Venerdì risultano quattro lezioni completate, una ancora prenotata e due pacchetti con pochi crediti.",
+    "steps": [
+      "Verifica gli stati degli appuntamenti della settimana",
+      "Registra le lezioni dimenticate se non risultano nello storico",
+      "Controlla pacchetti attivi e crediti residui",
+      "Rivedi separatamente appuntamenti futuri e vendite"
+    ],
+    "cautions": [
+      "La checklist non sostituisce i controlli bancari o fiscali."
+    ],
+    "faq": [
+      [
+        "Quanto spesso devo fare il controllo?",
+        "Scegli una frequenza adatta alla tua attività."
+      ],
+      [
+        "Una prenotazione futura è una prestazione resa?",
+        "No, verifica lo stato reale."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Passare da un foglio di calcolo a un'app per le lezioni",
+    "desc": "Verifica i saldi esistenti prima di avviare il nuovo registro.",
+    "intro": "Inizia dagli importi e crediti confermati, senza inventare vecchie lezioni quando mancano informazioni.",
+    "example": "Il foglio mostra dodici lezioni acquistate e cinque usate. Il saldo verificato è sette.",
+    "steps": [
+      "Crea una copia di sicurezza del foglio",
+      "Verifica cliente, pacchetto e saldo",
+      "Inserisci i dati affidabili e conserva il vecchio archivio quando serve",
+      "Confronta i due registri durante la prima settimana"
+    ],
+    "cautions": [
+      "Non dare per scontata l'importazione automatica da Excel; evita servizi non verificati per i dati dei clienti."
+    ],
+    "faq": [
+      [
+        "Posso cancellare subito il foglio?",
+        "Conserva una copia fino al completamento della verifica."
+      ],
+      [
+        "Devo ricreare tutte le lezioni passate?",
+        "Solo quando necessario e con dati affidabili."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Confermare le lezioni senza un sito di prenotazione",
+    "desc": "Trasforma un orario concordato in una prenotazione nel calendario.",
+    "intro": "Puoi continuare a usare i canali di comunicazione abituali e tenere una tua agenda ordinata.",
+    "example": "Un cliente chiede martedì alle 16. Verifica disponibilità, durata e pacchetto prima di confermare.",
+    "steps": [
+      "Controlla la disponibilità",
+      "Concorda data, ora, durata e servizio",
+      "Registra l'appuntamento nel tuo calendario",
+      "Se cambia, aggiorna e conferma direttamente"
+    ],
+    "cautions": [
+      "Il flusso non offre un portale di prenotazione autonoma per il cliente."
+    ],
+    "faq": [
+      [
+        "Il cliente sceglie online i propri orari?",
+        "Non in questo percorso."
+      ],
+      [
+        "Posso continuare a usare il mio servizio di messaggi?",
+        "Sì, conferma tramite il canale abituale."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Distinguere appuntamenti e crediti consumati",
+    "desc": "Non contare ogni evento del calendario come una lezione completata.",
+    "intro": "Il calendario mostra ciò che è programmato; il saldo dipende dalle lezioni effettivamente consumate.",
+    "example": "Cinque appuntamenti: tre completati, uno futuro e uno annullato. Solo gli stati che consumano crediti cambiano il saldo.",
+    "steps": [
+      "Mantieni un appuntamento identificabile per cliente",
+      "Verifica lo stato al termine",
+      "Collegalo al pacchetto o alla prova appropriata",
+      "Confronta i crediti con lo storico, non con il totale degli eventi"
+    ],
+    "cautions": [
+      "Evita di contare due volte gli appuntamenti spostati o considerarli una prova di pagamento."
+    ],
+    "faq": [
+      [
+        "Tutti gli eventi consumano un credito?",
+        "No, conta lo stato effettivo."
+      ],
+      [
+        "Pacchetto e calendario sono la stessa cosa?",
+        "No, il pacchetto indica crediti concordati e residui."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Prova Client Session Tracker"
+  },
+  {
+    "locale": "it",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Confrontare lezioni singole e pacchetti prepagati",
+    "desc": "Scegli una struttura di crediti in base agli appuntamenti concordati.",
+    "intro": "Una lezione singola soddisfa esigenze occasionali; un pacchetto può facilitare l'organizzazione di più appuntamenti.",
+    "example": "Un cliente concorda una lezione, un altro otto appuntamenti. Registra ciò che ciascuno ha acquistato.",
+    "steps": [
+      "Chiarisci se è una singola lezione o un insieme di crediti",
+      "Concorda contenuto, durata e prezzo",
+      "Registra lezione pagata o pacchetto nel flusso adeguato",
+      "Controlla stati e crediti residui"
+    ],
+    "cautions": [
+      "Non promettere abbonamenti automatici, fatturazione ricorrente o incassi tramite l'app."
+    ],
+    "faq": [
+      [
+        "Un pacchetto è sempre un abbonamento?",
+        "No, può essere un insieme fisso di crediti."
+      ],
+      [
+        "Posso registrare una sola lezione pagata?",
+        "Sì, usa il flusso appropriato."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Prova Client Session Tracker"
   }
 ]

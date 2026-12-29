@@ -172,5 +172,501 @@
         "Ta bort klientnamn, datum och betalningsuppgifter som inte behövs."
       ]
     ]
+  },
+  {
+    "locale": "sv",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Håll koll på förbetalda träningspass",
+    "desc": "Se vilka pass som har använts och vilka som återstår.",
+    "intro": "Kalendern visar inte i sig hur många pass kunden har köpt. Ge varje kund ett eget paket och jämför med den faktiska närvaron.",
+    "example": "Kunden köper tio pass, genomför tre och har en debiterad utebliven bokning. Sex pass återstår.",
+    "steps": [
+      "Registrera kunden och paketet med överenskommet antal pass.",
+      "Boka tider mot rätt paket.",
+      "Markera faktisk närvaro eller rätt frånvarostatus efter passet.",
+      "Jämför återstående pass med kundens överenskommelse."
+    ],
+    "cautions": [
+      "Använd status för uteblivet besök endast enligt överenskomna villkor; avbokningar förbrukar inget pass."
+    ],
+    "faq": [
+      [
+        "Räknas framtida bokning som genomförd?",
+        "Nej, kontrollera faktisk status."
+      ],
+      [
+        "Kan kundernas saldon slås ihop?",
+        "Håll paketen separata per kund."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Planera träningsveckan i kalendern",
+    "desc": "Kontrollera bokningar och luckor innan du lovar en ny tid.",
+    "intro": "En självständig tränare behöver även ta hänsyn till resor och andra åtaganden. Utgå från en översikt över hela veckan.",
+    "example": "Måndag har två pass om 60 minuter, kl. 09.00 och 10.30. Mellanrummet är 30 minuter, inte ett helt nytt pass.",
+    "steps": [
+      "Kontrollera veckokalendern innan du erbjuder tider.",
+      "Planera marginal för resor, förberedelser och pauser.",
+      "Kontrollera kund och rätt paket innan bokning.",
+      "Granska hela veckan efter en ombokning."
+    ],
+    "cautions": [
+      "En synlig lucka betyder inte att du verkligen är tillgänglig; ta hänsyn till åtaganden utanför appen."
+    ],
+    "faq": [
+      [
+        "Bokar kunderna själva via appen?",
+        "Nej, tränaren administrerar kalendern. Det är ingen självbokningsportal."
+      ],
+      [
+        "Kan jag se dag och vecka?",
+        "Ja, använd kalendervyerna."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Planera återkommande pass utifrån paketets saldo",
+    "desc": "Boka återkommande pass utan att lova fler än paketet innehåller.",
+    "intro": "En stående tid minskar bokningsarbetet, men serien begränsas av återstående pass i det valda paketet.",
+    "example": "Åtta återstående pass på måndagar och torsdagar räcker fyra veckor om inget ändras.",
+    "steps": [
+      "Välj kund och ett lämpligt paket.",
+      "Välj återkommande dagar eller intervall i bokningsflödet.",
+      "Kontrollera de skapade bokningarna och tillgängliga pass.",
+      "Justera enskilda bokningar efter verklig närvaro och ändringar."
+    ],
+    "cautions": [
+      "Serien begränsas till 30 tillfällen och erbjuds inte när flera kunder valts."
+    ],
+    "faq": [
+      [
+        "Förbrukas alla framtida pass direkt?",
+        "Nej, den faktiska bokningsstatusen avgör."
+      ],
+      [
+        "Kan hela gruppen upprepas?",
+        "Använd individuella serier som stöds."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Hantera kundhistoriken utan kalkylblad",
+    "desc": "Samla kunduppgifter, paket och träningshistorik.",
+    "intro": "Separata kalkylblad, meddelanden och kalender kan göra det svårt att följa varje kund. Samla uppgifter och närvaro på ett ställe.",
+    "example": "Två kunder köper fem pass var. Den första tränar två gånger, den andra en. De har tre respektive fyra pass kvar.",
+    "steps": [
+      "Registrera varje kund separat med endast nödvändiga uppgifter.",
+      "Skapa det överenskomna paketet per kund.",
+      "Boka och registrera träningspass för rätt kund.",
+      "Gå igenom historiken före samtal om fortsättning."
+    ],
+    "cautions": [
+      "Registrera inte onödiga känsliga eller medicinska uppgifter; kontrollera vad du delar."
+    ],
+    "faq": [
+      [
+        "Behöver kunden appen?",
+        "Nej, tränaren administrerar uppgifterna."
+      ],
+      [
+        "Kan jag se gamla träningspass?",
+        "Ja, öppna kundhistoriken."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Följ upp träningsföretaget för en vald period",
+    "desc": "Skilj mellan registrerad paketförsäljning, genomförda pass och kunder som behöver uppmärksamhet.",
+    "intro": "Vid månadsslut vill du veta vad som verkligen hänt, inte bara räkna bokningar. Försäljning och leverans kan ske olika månader.",
+    "example": "Ett paket säljs i februari och används i mars. Försäljningen i februari och passen i mars tillhör olika perioder.",
+    "steps": [
+      "Öppna företagsvyn.",
+      "Välj datumintervallet som ska granskas.",
+      "Jämför registrerad paketförsäljning, förbrukade eller genomförda pass och aktiva paket som separata mått.",
+      "Exportera relevant rapport vid behov."
+    ],
+    "cautions": [
+      "Uppgifterna är inte bankavstämning, fakturor eller deklarationer."
+    ],
+    "faq": [
+      [
+        "Kan jag behandla genomförda pass som intäkter?",
+        "Nej, jämför registrerad försäljning för perioden separat."
+      ],
+      [
+        "Kan jag exportera uppgifter?",
+        "Använd export av paketförsäljning eller träningshistorik."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Bedriv privat träning utan kundportal",
+    "desc": "Organisera din kalender och behåll dina vanliga kontaktvägar.",
+    "intro": "Självständiga tränare kan föredra en enkel intern administration utan att kunderna behöver lära sig ännu en app.",
+    "example": "En privatlärare får en förfrågan i ett meddelande, bekräftar tiden och lägger in den i sin kalender.",
+    "steps": [
+      "Bekräfta tiden direkt med kunden i den vanliga kanalen.",
+      "Registrera kunden en gång och ange paketet vid behov.",
+      "Lägg in den överenskomna bokningen i Client Session Tracker.",
+      "Meddela ändringar privat och kontrollera närvaro efteråt."
+    ],
+    "cautions": [
+      "Utlova inte automatiska meddelanden eller bokningslänkar."
+    ],
+    "faq": [
+      [
+        "Måste kunden registrera sig?",
+        "Nej, tränaren administrerar kalendern."
+      ],
+      [
+        "Skickar appen en länk till en bokningssida?",
+        "Nej, detta är tränaradministration och inte en nätbaserad bokningsportal."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Välj antal pass i ett träningspaket",
+    "desc": "Jämför paket utifrån faktisk kapacitet och kundens träningsrytm.",
+    "intro": "Paketstorlek är ett affärsbeslut utan en universell regel. Ta hänsyn till kundens tillgänglighet och den egna kapaciteten.",
+    "example": "En kund som tränar två gånger i veckan använder åtta pass på fyra veckor vid regelbunden närvaro. En gång i veckan tar cirka åtta veckor.",
+    "steps": [
+      "Kom överens om en realistisk rytm.",
+      "Beräkna förväntat antal pass under perioden.",
+      "Bekräfta pris och villkor separat med kunden.",
+      "Skapa paketet med rätt antal och följ upp användningen."
+    ],
+    "cautions": [
+      "Exempel på frekvens är inga medicinska råd eller träningsordinationer. Den faktiska närvaron varierar."
+    ],
+    "faq": [
+      [
+        "Är tio pass alltid bättre än åtta?",
+        "Nej, välj utifrån överenskommelsen."
+      ],
+      [
+        "Kan appen hantera olika paketstorlekar?",
+        "Ja, skapa varje kunds faktiska paket."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Beräkna pris per pass i ett paket",
+    "desc": "Räkna fram styckpriset utan att gissa lokala marknadspriser.",
+    "intro": "Paketets totalpris kan dölja den effektiva kostnaden för ett pass. Utgå från enkel matematik och den faktiska överenskommelsen.",
+    "example": "Ett paket med åtta pass kostar 4 000 kr. Priset är 500 kr per pass före andra kostnader.",
+    "steps": [
+      "Ange överenskommet totalpris och antal pass.",
+      "Dela totalpriset med antalet pass.",
+      "Jämför med priset för enstaka pass och företagets kostnader.",
+      "Håll pris och återstående pass i separata uppgifter."
+    ],
+    "cautions": [
+      "Exempelbeloppen är inte marknadsprisråd eller skatterådgivning."
+    ],
+    "faq": [
+      [
+        "Beräknas vinsten här?",
+        "Nej, vinsten beror även på utgifter och andra åtaganden."
+      ],
+      [
+        "Tar appen emot paketbetalningen?",
+        "Nej, använd din vanliga betalmetod."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Kontrollera återstående pass innan du diskuterar förnyelse",
+    "desc": "Undvik överraskningar när nästa pass ska genomföras.",
+    "intro": "En tidig kontroll är hjälpsam, men pressa inte kunden att förnya och anta inte att en ny överenskommelse redan finns.",
+    "example": "När två pass återstår av tio, kontrollera om kommande bokningar ryms inom saldot.",
+    "steps": [
+      "Granska paket med få återstående pass.",
+      "Bekräfta vilka bokningar som genomförts.",
+      "Fråga kunden om fortsatt träning; registrera nytt paket först efter överenskommelse.",
+      "Behåll tidigare pakethistorik separat från det nya paketet."
+    ],
+    "cautions": [
+      "Ett lågt saldo är inget medgivande till debitering eller automatisk förnyelse."
+    ],
+    "faq": [
+      [
+        "Tar appen automatiskt emot förnyelsebetalningar?",
+        "Nej, den hjälper dig följa saldot och uppmärksamma förnyelse."
+      ],
+      [
+        "Kan det gamla paketet bevaras?",
+        "Ja, behåll historiken."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Kontrollera paketets överenskomna slutdatum",
+    "desc": "Följ upp slutdatum separat från antalet kvarvarande pass.",
+    "intro": "Kunden kan ha pass kvar när paketperioden löper ut. Kontrollera datum och villkor i stället för att anta juridiska följder.",
+    "example": "Paketets slutdatum är 30 juni och två pass kvarstår. Kontrollera villkoren och prata med kunden innan ändring.",
+    "steps": [
+      "Registrera avtalat startdatum och eventuellt slutdatum.",
+      "Kontrollera datum och pass innan framtida bokningar.",
+      "Diskutera ändringar individuellt vid behov.",
+      "Registrera det ni kommer överens om och bevara träningshistoriken."
+    ],
+    "cautions": [
+      "Anta inte att slutdatum tar bort kundens rättigheter eller skapar en avgift; lokala regler och avtal varierar."
+    ],
+    "faq": [
+      [
+        "Är slutdatum samma som noll pass?",
+        "Nej, pass kan finnas kvar vid slutdatumet."
+      ],
+      [
+        "Kan appen lösa juridiska tvister?",
+        "Nej, den registrerar uppgifter och ger inte juridisk rådgivning."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Registrera ersättningspass utan dubbelräkning",
+    "desc": "Kontrollera den ursprungliga bokningen och statusen innan ersättningen läggs till.",
+    "intro": "När en inställd eller missad träning flyttas, undvik att förbruka samma pass två gånger.",
+    "example": "Tisdagens bokning avbokas och kunden tränar torsdag. Kontrollera tisdagens status innan torsdag registreras.",
+    "steps": [
+      "Granska den ursprungliga bokningen och faktiska statusen.",
+      "Använd den status som passar den överenskomna regeln.",
+      "Skapa eller boka om ersättningspasset till avtalad tid.",
+      "Kontrollera paketets saldo och historik efter genomförandet."
+    ],
+    "cautions": [
+      "Utlova inte återbetalningar eller undantag för uteblivna besök; dokumentera faktisk överenskommelse."
+    ],
+    "faq": [
+      [
+        "Förbrukar en avbokning ett pass?",
+        "Appens avbokade status förbrukar inget pass."
+      ],
+      [
+        "Förbrukar ett uteblivet besök ett pass?",
+        "Ja, ett. Använd statusen endast när den är motiverad."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Veckochecklista för självständiga tränare",
+    "desc": "Granska kalender, passaldo och företagsuppgifter i en kort återkommande rutin.",
+    "intro": "En veckokontroll kan upptäcka glömda träningspass, fel saldo och luckor i planeringen.",
+    "example": "På fredag hittar du fyra genomförda pass, en felaktigt kvarstående bokning, en avbokning och två paket med få pass kvar.",
+    "steps": [
+      "Granska senaste veckans bokningsstatusar.",
+      "Korrigera glömda genomförda pass endast om de inte redan finns registrerade.",
+      "Granska aktiva paket och låga saldon.",
+      "Kontrollera kommande bokningar och registrerad försäljning separat."
+    ],
+    "cautions": [
+      "Checklistan hjälper dig granska uppgifter, men certifierar inte redovisning eller hälsoregister."
+    ],
+    "faq": [
+      [
+        "Hur ofta ska jag kontrollera?",
+        "Välj en rytm som passar verksamheten."
+      ],
+      [
+        "Räknas framtida bokning som levererad?",
+        "Nej, bekräfta faktisk status."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Byt från kalkylblad till träningsadministration",
+    "desc": "Stäm av befintliga saldon innan du börjar skapa appregister.",
+    "intro": "Utgå från de saldon som redan har bekräftats med kunderna i stället för att återskapa alla gamla bokningar på en gång.",
+    "example": "Kalkylbladet visar tolv köpta pass och fem använda. Det verifierade saldot är sju.",
+    "steps": [
+      "Säkerhetskopiera befintligt kalkylblad.",
+      "Verifiera kund, aktivt paket och kvarvarande pass.",
+      "Registrera endast korrekta uppgifter och behåll historiken som arkiv om den inte kan importeras.",
+      "Jämför första veckan med kalkylbladet och avgör när dubbelregistreringen ska upphöra."
+    ],
+    "cautions": [
+      "Utlova inte automatisk Excelimport om den inte stöds. Ladda aldrig upp verkliga kundfiler till en okontrollerad tjänst."
+    ],
+    "faq": [
+      [
+        "Kan jag radera kalkylbladet direkt?",
+        "Behåll en säkerhetskopia tills nya uppgifter verifierats."
+      ],
+      [
+        "Behöver jag skriva in alla gamla bokningar?",
+        "Endast om det behövs och uppgifterna är korrekta. Bevara originalet."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Bekräfta träningsbokningar utan bokningssida",
+    "desc": "Gör överenskommen tid till en tillförlitlig intern bokning.",
+    "intro": "Du kan planera tider via samtal eller meddelanden utan en separat bokningssida. Bekräfta detaljer innan du förbinder dig.",
+    "example": "Kunden vill ha tisdag kl. 16.00. Kontrollera tillgänglighet, passlängd och tillämpligt paket före bokning.",
+    "steps": [
+      "Kontrollera när du är tillgänglig.",
+      "Kom överens om datum, tid, längd och tjänst.",
+      "Registrera bokningen i din tränarstyrda kalender.",
+      "Vid ändring, uppdatera befintligt register och bekräfta direkt."
+    ],
+    "cautions": [
+      "Appen tillhandahåller inte en självbokningssida för kunder i detta arbetsflöde."
+    ],
+    "faq": [
+      [
+        "Kan kunden välja lediga tider på nätet?",
+        "Inte via detta tränarstyrda arbetssätt."
+      ],
+      [
+        "Kan jag använda min vanliga meddelandeapp?",
+        "Ja, bekräfta tider via den vanliga kontaktvägen."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Håll bokade tider och förbrukade paketpass isär",
+    "desc": "Använd inte antalet kalenderhändelser som bevis på genomförda pass.",
+    "intro": "Kalendern berättar när något planerats; paketregistret visar hur många pass förbrukats. Båda behövs.",
+    "example": "Fem bokningar omfattar tre genomförda, en framtida och en avbokad. Endast relevanta förbrukade statusar ska ingå i saldot.",
+    "steps": [
+      "Håll en identifierbar bokning per kund.",
+      "Kontrollera status efter bokningen.",
+      "Koppla passet till rätt paket eller provpass.",
+      "Jämför förbrukning mot faktisk historik i stället för att räkna alla händelser."
+    ],
+    "cautions": [
+      "Dubbelräkna inte ombokade tider och använd inte kalenderposter som betalningsregister."
+    ],
+    "faq": [
+      [
+        "Förbrukar alla kalenderhändelser ett pass?",
+        "Nej, den faktiska statusen avgör."
+      ],
+      [
+        "Vad skiljer paket från kalender?",
+        "Paketet innehåller avtalat totalt antal och återstående pass."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "sv",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Jämför enstaka pass och förbetalda träningspaket",
+    "desc": "Välj en passmodell som passar ditt sätt att leverera träning.",
+    "intro": "Enstaka pass kan passa kunder som tränar ibland; förbetalda paket förenklar återkommande träning. Jämför verklig användning snarare än bara förskottspriset.",
+    "example": "En kund bokar ett enstaka betalt pass. En annan vill träna regelbundet och kommer överens om ett åttapasspaket.",
+    "steps": [
+      "Klargör om avtalet gäller ett enstaka pass eller ett bestämt antal.",
+      "Kom överens om omfattning, längd och belopp.",
+      "Registrera det faktiska paketet eller betalda passet i appen.",
+      "Granska bokningsstatus och återstående pass i stället för att förutsätta återkommande abonnemang."
+    ],
+    "cautions": [
+      "Utlova inte automatiska medlemskap, återkommande fakturering eller betalningshantering."
+    ],
+    "faq": [
+      [
+        "Är ett träningspaket en prenumeration?",
+        "Inte nödvändigtvis; ett paket har ett fast antal pass."
+      ],
+      [
+        "Kan jag registrera ett enstaka betalt pass?",
+        "Använd det stödda arbetsflödet för betalda pass eller paket."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Prova Client Session Tracker",
+    "localization_only": true
   }
 ]

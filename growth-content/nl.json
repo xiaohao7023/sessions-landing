@@ -172,5 +172,501 @@
         "Verwijder overbodige klantnamen, data en betaalinformatie."
       ]
     ]
+  },
+  {
+    "locale": "nl",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Vooraf betaalde trainingscredits bijhouden",
+    "desc": "Controleer welke lessen zijn verbruikt en welke nog beschikbaar zijn.",
+    "intro": "Een agenda alleen toont niet hoeveel lessen een klant heeft betaald. Houd voor elke klant een apart pakket bij en vergelijk met de aanwezigheidsstatus.",
+    "example": "Een klant koopt tien lessen, voltooit er drie en heeft één afgeschreven no-show. Er blijven zes lessen over.",
+    "steps": [
+      "Registreer de klant en het afgesproken pakket.",
+      "Boek afspraken voor het juiste pakket.",
+      "Markeer na afloop de werkelijke aanwezigheid of toepasselijke no-show.",
+      "Vergelijk het resterende aantal lessen met de afspraak met de klant."
+    ],
+    "cautions": [
+      "Gebruik no-show uitsluitend volgens afgesproken voorwaarden; geannuleerde afspraken verbruiken geen les."
+    ],
+    "faq": [
+      [
+        "Telt een toekomstige afspraak als voltooid?",
+        "Nee, controleer de daadwerkelijke status."
+      ],
+      [
+        "Kan ik de tegoeden van klanten samenvoegen?",
+        "Houd de pakketten per klant gescheiden."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Een weekagenda voor coaching plannen",
+    "desc": "Bekijk geboekte lessen en beschikbare tussenruimte voor u een nieuwe afspraak maakt.",
+    "intro": "Zelfstandige trainers moeten ook reistijd, andere verplichtingen en voorbereiding meenemen. Een weekoverzicht helpt daarbij.",
+    "example": "Maandag zijn er trainingen om 09.00 en 10.30 uur, elk 60 minuten. De tussenruimte is 30 minuten, niet een volledige extra les.",
+    "steps": [
+      "Bekijk de weekagenda voordat u tijden aanbiedt.",
+      "Plan ruimte voor reizen, voorbereiding en pauzes.",
+      "Controleer klant en pakket voordat u een afspraak toevoegt.",
+      "Controleer de volledige week na een wijziging."
+    ],
+    "cautions": [
+      "Een zichtbaar vrij tijdvak bewijst niet dat u beschikbaar bent. Houd rekening met afspraken buiten de app."
+    ],
+    "faq": [
+      [
+        "Maakt de app zelf afspraken met klanten?",
+        "Nee, de trainer beheert de planning. Het is geen klantportaal voor zelf boeken."
+      ],
+      [
+        "Kan ik dag en week bekijken?",
+        "Ja, gebruik de agendaweergaven."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Terugkerende lessen plannen op basis van pakkettegoeden",
+    "desc": "Plan herhalingen zonder meer afspraken te beloven dan het pakket toestaat.",
+    "intro": "Een vaste tijd vermindert handmatig boeken, maar de reeks is begrensd door het beschikbare tegoed van het gekozen pakket.",
+    "example": "Acht resterende trainingen op maandag en donderdag beslaan vier weken als er niets verandert.",
+    "steps": [
+      "Kies de klant en een geschikt pakket.",
+      "Selecteer herhaaldagen of een interval in de terugkerende boeking.",
+      "Controleer de aangemaakte afspraken en resterende credits.",
+      "Pas individuele afspraken aan op basis van aanwezigheid of veranderingen."
+    ],
+    "cautions": [
+      "Een reeks heeft maximaal 30 afspraken en is niet beschikbaar bij selectie van meerdere klanten."
+    ],
+    "faq": [
+      [
+        "Verbruiken toekomstige afspraken meteen credits?",
+        "Nee, de werkelijke status bepaalt het verbruik."
+      ],
+      [
+        "Kan ik een hele groep laten herhalen?",
+        "Gebruik de ondersteunde individuele reeksen."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Klantdossiers beheren zonder spreadsheet",
+    "desc": "Bewaar klantgegevens, pakketten en lesgeschiedenis bij elkaar.",
+    "intro": "Verspreide tabellen, berichten en agenda’s maken het moeilijk om te zien wat per klant gebeurd is. Houd een klantdossier met bijbehorende afspraken en pakketten.",
+    "example": "Twee klanten kopen elk vijf lessen. De eerste volgt er twee, de tweede één. Hun tegoeden zijn drie en vier.",
+    "steps": [
+      "Voeg klanten afzonderlijk toe met uitsluitend noodzakelijke gegevens.",
+      "Maak voor elke klant het afgesproken pakket.",
+      "Boek en registreer lessen bij de juiste klant.",
+      "Bekijk de geschiedenis voordat u vervolglessen bespreekt."
+    ],
+    "cautions": [
+      "Voer geen overbodige gevoelige of medische informatie in en controleer wat u deelt."
+    ],
+    "faq": [
+      [
+        "Heeft de klant de app nodig?",
+        "Nee, de trainer beheert de administratie."
+      ],
+      [
+        "Kan ik eerdere lessen terugzien?",
+        "Ja, open de geschiedenis van de klant."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Uw coachingbedrijf over een gekozen periode beoordelen",
+    "desc": "Onderscheid pakketverkopen, uitgevoerde trainingen en klanten die aandacht vragen.",
+    "intro": "Aan het einde van de maand wilt u weten wat er echt gebeurd is, niet alleen het aantal afspraken. Verkoop en uitvoering kunnen in verschillende maanden vallen.",
+    "example": "Een pakket wordt verkocht in februari en gebruikt in maart. De verkoop van februari en de lessen van maart horen bij verschillende overzichten.",
+    "steps": [
+      "Open het bedrijfsoverzicht.",
+      "Kies de periode die u wilt bekijken.",
+      "Vergelijk geregistreerde pakketverkopen, verbruikte of voltooide trainingen en actieve pakketten als afzonderlijke cijfers.",
+      "Exporteer indien nodig het relevante rapport."
+    ],
+    "cautions": [
+      "Deze gegevens vervangen geen bankafstemming, facturen of belastingaangiften."
+    ],
+    "faq": [
+      [
+        "Mag ik voltooide lessen als omzet zien?",
+        "Nee, controleer de geregistreerde verkopen voor de periode apart."
+      ],
+      [
+        "Kan ik gegevens exporteren?",
+        "Gebruik de beschikbare export van pakketverkopen of trainingsrecords."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Privécoaching organiseren zonder klantenportaal",
+    "desc": "Beheer uw eigen agenda terwijl u de gebruikelijke communicatiekanalen blijft gebruiken.",
+    "intro": "Een zelfstandige coach heeft soms vooral een overzichtelijke administratie nodig, zonder klanten een extra app te laten installeren.",
+    "example": "Een bijlesdocent ontvangt een verzoek via een bericht, bevestigt de afspraak en voegt die aan de eigen agenda toe.",
+    "steps": [
+      "Bevestig het tijdstip rechtstreeks via uw gebruikelijke kanaal.",
+      "Registreer de klant één keer en indien van toepassing het afgesproken pakket.",
+      "Voeg de afspraak toe aan Client Session Tracker.",
+      "Geef wijzigingen indien nodig privé door en controleer daarna de aanwezigheid."
+    ],
+    "cautions": [
+      "Beloof geen automatische klantberichten of boekingslinks."
+    ],
+    "faq": [
+      [
+        "Moet de klant zich registreren?",
+        "Nee, de coach beheert de agenda."
+      ],
+      [
+        "Stuurt de app een link naar een boekingssite?",
+        "Nee, dit is een door de coach beheerde werkwijze en geen online boekingsportaal."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Het aantal trainingen in een pakket kiezen",
+    "desc": "Vergelijk pakketten op basis van werkelijke capaciteit en de regelmaat van de klant.",
+    "intro": "Een pakketgrootte is een zakelijke keuze, geen algemene regel. Houd rekening met beschikbaarheid van de klant en uw eigen capaciteit.",
+    "example": "Iemand die tweemaal per week traint, gebruikt bij regelmatige aanwezigheid acht lessen in vier weken. Bij één keer per week duurt dit ongeveer acht weken.",
+    "steps": [
+      "Spreek een haalbare frequentie af.",
+      "Schat hoeveel trainingen in die periode nodig zijn.",
+      "Bevestig prijs en voorwaarden afzonderlijk met de klant.",
+      "Maak het afgesproken pakket en controleer het werkelijke gebruik."
+    ],
+    "cautions": [
+      "Voorbeeldfrequenties zijn geen medische of trainingsvoorschriften; aanwezigheid kan veranderen."
+    ],
+    "faq": [
+      [
+        "Is tien altijd beter dan acht?",
+        "Nee, kies wat bij de afspraak past."
+      ],
+      [
+        "Kan de app verschillende pakketgroottes bijhouden?",
+        "Ja, maak per klant het werkelijke pakket."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "De prijs per training binnen een pakket berekenen",
+    "desc": "Bereken de effectieve prijs zonder lokale markttarieven te veronderstellen.",
+    "intro": "Een pakketprijs kan de prijs per afzonderlijke training verhullen. Begin met rekenwerk op basis van de werkelijke afspraak.",
+    "example": "Een pakket van acht trainingen kost €400. De effectieve prijs is €50 per training, exclusief overige kosten.",
+    "steps": [
+      "Voer de afgesproken totaalprijs en het aantal lessen in.",
+      "Deel de prijs door het aantal lessen.",
+      "Vergelijk met uw losse lestarief en de werkelijke bedrijfskosten.",
+      "Houd prijs en resterende credits gescheiden bij."
+    ],
+    "cautions": [
+      "De voorbeeldbedragen zijn geen prijsadvies of fiscale begeleiding."
+    ],
+    "faq": [
+      [
+        "Berekent dit mijn winst?",
+        "Nee, die hangt ook af van kosten en andere verplichtingen."
+      ],
+      [
+        "Int de app de pakketprijs?",
+        "Nee, gebruik uw eigen betaalmethode."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Voor een verlenging de resterende credits controleren",
+    "desc": "Voorkom verrassingen bij de volgende training door lage tegoeden tijdig te controleren.",
+    "intro": "Een tijdige controle is nuttig, maar zet klanten niet onder druk en neem niet aan dat verlenging al is afgesproken.",
+    "example": "Er zijn nog twee lessen over in een pakket van tien. Controleer of komende afspraken binnen dit tegoed vallen.",
+    "steps": [
+      "Bekijk pakketten met weinig resterende lessen.",
+      "Controleer welke afspraken daadwerkelijk zijn voltooid.",
+      "Vraag de klant of die wil doorgaan; registreer een nieuw pakket pas na akkoord.",
+      "Bewaar de geschiedenis van het eerdere pakket apart."
+    ],
+    "cautions": [
+      "Een laag tegoed is geen toestemming om te incasseren of automatisch te verlengen."
+    ],
+    "faq": [
+      [
+        "Int de app automatisch verlengingsbetalingen?",
+        "Nee, deze helpt tegoeden en verlengingsmomenten bij te houden."
+      ],
+      [
+        "Kan ik het oude pakket bewaren?",
+        "Ja, behoud de geschiedenis in plaats van deze te wissen."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "De afgesproken vervaldatum van een pakket controleren",
+    "desc": "Houd een afgesproken einddatum gescheiden van het aantal resterende lessen.",
+    "intro": "Een klant kan nog lessen tegoed hebben wanneer de pakketperiode eindigt. Controleer de afspraak in plaats van veronderstellingen over contractuele rechten te maken.",
+    "example": "Een pakket eindigt op 30 juni met twee lessen over. Controleer de voorwaarden en overleg met de klant voordat u iets wijzigt.",
+    "steps": [
+      "Noteer de afgesproken startdatum en eventuele einddatum.",
+      "Controleer de vervaldatum en credits voordat u toekomstige lessen boekt.",
+      "Bespreek eventuele wijzigingen per klant.",
+      "Leg de uiteindelijke afspraak vast en bewaar vorige trainingsrecords."
+    ],
+    "cautions": [
+      "Ga niet ervan uit dat een vervaldatum rechten beëindigt of kosten oplevert; lokale regels en afspraken verschillen."
+    ],
+    "faq": [
+      [
+        "Is verlopen hetzelfde als nul credits?",
+        "Nee, op de einddatum kunnen credits over zijn."
+      ],
+      [
+        "Kan de app een juridisch geschil oplossen?",
+        "Nee, het is een administratief hulpmiddel, geen juridisch advies."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Een inhaalles registreren zonder credits dubbel af te schrijven",
+    "desc": "Controleer de oorspronkelijke afspraak en status vóór u een vervangende les toevoegt.",
+    "intro": "Verplaatst u een gemiste of geannuleerde les, voorkom dan dat hetzelfde tegoed tweemaal wordt gebruikt.",
+    "example": "De dinsdagafspraak is geannuleerd en de klant traint donderdag alsnog. Controleer dinsdag en registreer donderdag.",
+    "steps": [
+      "Bekijk de oorspronkelijke afspraak en werkelijke status.",
+      "Kies volgens uw afspraak de toepasselijke status.",
+      "Maak of verplaats de inhaalles naar het afgesproken tijdstip.",
+      "Controleer na afloop het pakketverbruik en de trainingsgeschiedenis."
+    ],
+    "cautions": [
+      "Beloof geen terugbetaling of uitzondering bij no-show; leg de werkelijke afspraak vast."
+    ],
+    "faq": [
+      [
+        "Verbruikt annuleren een credit?",
+        "De geannuleerde status van de app verbruikt geen les."
+      ],
+      [
+        "Verbruikt een no-show een credit?",
+        "Ja, één. Pas dit alleen toe wanneer het passend is."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Een wekelijkse checklist voor zelfstandige coaches",
+    "desc": "Controleer agenda, credits en zakelijke gegevens in een korte terugkerende routine.",
+    "intro": "Met een wekelijkse controle signaleert u vergeten lessen, afwijkende pakkettegoeden en gaten in de planning.",
+    "example": "Op vrijdag ziet u vier voltooide afspraken, één die nog onterecht als gepland staat, één annulering en twee pakketten met weinig credits.",
+    "steps": [
+      "Controleer afspraakstatussen van de afgelopen week.",
+      "Corrigeer vergeten voltooide lessen uitsluitend als ze nog niet geregistreerd zijn.",
+      "Controleer actieve pakketten en lage tegoeden.",
+      "Bekijk toekomstige afspraken en geregistreerde verkopen afzonderlijk."
+    ],
+    "cautions": [
+      "Een checklist ondersteunt controle van gegevens, geen certificering van administratie of medische dossiers."
+    ],
+    "faq": [
+      [
+        "Hoe vaak moet ik controleren?",
+        "Kies een ritme dat bij uw werk past."
+      ],
+      [
+        "Telt een toekomstige afspraak als geleverd?",
+        "Nee, bevestig de daadwerkelijke status."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Overstappen van spreadsheet naar trainingsadministratie",
+    "desc": "Stem bestaande tegoeden af vóór u nieuwe apprecords maakt.",
+    "intro": "Begin bij de tegoeden die u met uw klanten heeft bevestigd, in plaats van alle oude afspraken tegelijk opnieuw te maken.",
+    "example": "In het spreadsheet staan twaalf gekochte lessen en vijf gebruikte. Het geverifieerde tegoed is zeven.",
+    "steps": [
+      "Maak eerst een back-up van uw spreadsheet.",
+      "Controleer per klant identiteit, actief pakket en resterende lessen.",
+      "Voer uitsluitend juiste gegevens in de app in; bewaar oude geschiedenis als archief als import niet mogelijk is.",
+      "Vergelijk de eerste week met het spreadsheet en bepaal wanneer u stopt met dubbele administratie."
+    ],
+    "cautions": [
+      "Beloof geen automatische Excel-import als deze niet wordt ondersteund. Upload geen echte klantbestanden naar een ongecontroleerde dienst."
+    ],
+    "faq": [
+      [
+        "Kan ik het spreadsheet direct verwijderen?",
+        "Bewaar een back-up totdat de nieuwe administratie is geverifieerd."
+      ],
+      [
+        "Moet ik alle oude afspraken invoeren?",
+        "Alleen indien nodig en juist; bewaar uw oorspronkelijke gegevens."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Trainingen bevestigen zonder boekingswebsite",
+    "desc": "Verander een afgesproken tijd in een betrouwbaar intern agendarecord.",
+    "intro": "Zonder een afzonderlijke boekingssite kunt u tijden afspreken via gesprek of bericht. Bevestig details voordat u de afspraak vastlegt.",
+    "example": "Een klant vraagt dinsdag om 16.00 uur. Controleer beschikbaarheid, duur en toepasselijk pakket voordat u boekt.",
+    "steps": [
+      "Controleer uw beschikbaarheid.",
+      "Spreek exacte datum, tijd, duur en dienst af.",
+      "Plaats de afspraak in uw door de coach beheerde agenda.",
+      "Werk bij wijzigingen het bestaande record bij en bevestig rechtstreeks aan de klant."
+    ],
+    "cautions": [
+      "De app biedt in deze werkwijze geen boekingswebsite voor klanten."
+    ],
+    "faq": [
+      [
+        "Kunnen klanten online zelf vrije tijden kiezen?",
+        "Niet via deze door de coach beheerde werkwijze."
+      ],
+      [
+        "Kan ik mijn eigen berichtenapp blijven gebruiken?",
+        "Ja, bevestig afspraken via uw gebruikelijke kanaal."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Afspraaktijden en verbruik van pakkettegoeden scheiden",
+    "desc": "Gebruik het aantal agendapunten niet als bewijs van uitgevoerde trainingen.",
+    "intro": "De agenda toont wanneer iets gepland was; de tegoedadministratie toont hoeveel lessen zijn verbruikt. Beide zijn belangrijk.",
+    "example": "Van vijf agenda-afspraken zijn er drie voltooid, één toekomstig en één geannuleerd. Alleen toepasselijke verbruikte statussen horen in het tegoedrecord.",
+    "steps": [
+      "Houd per klant één herkenbare afspraak bij.",
+      "Controleer de status na afloop.",
+      "Koppel de training aan het juiste pakket of de proefles.",
+      "Vergelijk het tegoedverbruik met de daadwerkelijke lesgeschiedenis, niet met alle agendapunten."
+    ],
+    "cautions": [
+      "Tel verplaatste afspraken niet dubbel en gebruik agendapunten niet als betaalbewijs."
+    ],
+    "faq": [
+      [
+        "Verbruiken alle agendapunten een credit?",
+        "Nee, dat hangt af van de werkelijke status."
+      ],
+      [
+        "Wat onderscheidt een pakket van de agenda?",
+        "Het registreert het afgesproken totaal en resterende lessen."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "nl",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Losse trainingen en vooraf betaalde pakketten vergelijken",
+    "desc": "Kies een tegoedstructuur die past bij de manier waarop u lessen levert.",
+    "intro": "Een losse training past bij incidentele klanten; vooruitbetaalde pakketten kunnen een reeks vereenvoudigen. Vergelijk het werkelijke verwachte gebruik, niet alleen de prijs vooraf.",
+    "example": "Een klant die eenmaal boekt, kan één betaalde les kiezen. Een andere klant die regelmatige coaching wil, spreekt een pakket van acht af.",
+    "steps": [
+      "Bepaal of het om een losse les of een vast aantal credits gaat.",
+      "Spreek inhoud, duur en bedrag met de klant af.",
+      "Registreer het werkelijke pakket of de losse betaalde les.",
+      "Beoordeel afspraakstatus en resterende credits in plaats van automatisch herhalende abonnementen te veronderstellen."
+    ],
+    "cautions": [
+      "Beloof geen automatische lidmaatschappen, periodieke facturering of betalingsverwerking."
+    ],
+    "faq": [
+      [
+        "Is een trainingspakket een abonnement?",
+        "Niet noodzakelijk; een pakket heeft een vast aantal credits."
+      ],
+      [
+        "Kan ik één betaalde training bijhouden?",
+        "Gebruik de ondersteunde registratie van betaalde lessen of pakketten."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Probeer Client Session Tracker",
+    "localization_only": true
   }
 ]

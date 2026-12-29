@@ -172,5 +172,501 @@
         "Fjern unødvendige kundenavn, datoer og betalingsopplysninger."
       ]
     ]
+  },
+  {
+    "locale": "no",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Hold oversikt over forhåndsbetalte treningstimer",
+    "desc": "Se hvilke timer som er brukt og hvilke som gjenstår.",
+    "intro": "Kalenderen alene viser ikke hvor mange timer kunden har kjøpt. Opprett en egen pakke per kunde og sammenhold med faktisk oppmøte.",
+    "example": "En kunde kjøper ti timer, gjennomfører tre og har ett fravær som etter avtalen bruker en time. Seks timer gjenstår.",
+    "steps": [
+      "Registrer kunden og en pakke med avtalt antall timer.",
+      "Bestill timer mot riktig pakke.",
+      "Marker faktisk oppmøte eller aktuell fraværsstatus etter timen.",
+      "Sammenlign gjenstående timer med kundeavtalen."
+    ],
+    "cautions": [
+      "Bruk fraværsstatus bare når det følger av avtalt regel; avbestilte timer bruker ikke en time fra pakken."
+    ],
+    "faq": [
+      [
+        "Regnes fremtidige bestillinger som gjennomførte?",
+        "Nei, kontroller faktisk status."
+      ],
+      [
+        "Kan flere kunders saldo slås sammen?",
+        "Hold hver kundes pakke adskilt."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Planlegg treningsuken i kalenderen",
+    "desc": "Se bestilte timer og ledige mellomrom før neste avtale bekreftes.",
+    "intro": "Selvstendige trenere må også ta hensyn til reise, forberedelser og andre avtaler. Bruk oversikten over hele uken.",
+    "example": "Mandag har to timer kl. 09.00 og 10.30, hver på 60 minutter. Mellomrommet er 30 minutter, ikke en hel ny time.",
+    "steps": [
+      "Sjekk ukekalenderen før du tilbyr tider.",
+      "Sett av tid til reise, forberedelser og pauser.",
+      "Bekreft kunde og riktig pakke før ny bestilling.",
+      "Kontroller hele uken etter ombooking."
+    ],
+    "cautions": [
+      "Et synlig mellomrom betyr ikke nødvendigvis at du er tilgjengelig; husk avtaler utenfor appen."
+    ],
+    "faq": [
+      [
+        "Bestiller kundene selv via appen?",
+        "Nei, treneren administrerer kalenderen. Det er ingen selvbetjeningsportal."
+      ],
+      [
+        "Kan jeg se dag og uke?",
+        "Ja, bruk kalendervisningene."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Planlegg gjentakende timer etter pakkens saldo",
+    "desc": "Bestill gjentakelser uten å love flere timer enn pakken inneholder.",
+    "intro": "Et fast tidspunkt reduserer bestillingsarbeidet, men serien begrenses av de gjenstående timene i valgt pakke.",
+    "example": "Åtte gjenstående timer på mandager og torsdager varer i fire uker hvis ingenting endres.",
+    "steps": [
+      "Velg kunde og en tilgjengelig pakke.",
+      "Velg gjentakelsesdager eller intervall i bestillingsflyten.",
+      "Kontroller opprettede bestillinger og tilgjengelige timer.",
+      "Tilpass enkeltbestillinger etter faktisk oppmøte eller endringer."
+    ],
+    "cautions": [
+      "En serie har maksimalt 30 bestillinger og tilbys ikke ved valg av flere kunder."
+    ],
+    "faq": [
+      [
+        "Bruker fremtidige bestillinger timer umiddelbart?",
+        "Nei, faktisk status avgjør forbruket."
+      ],
+      [
+        "Kan jeg gjenta en hel gruppe?",
+        "Bruk støttede individuelle serier."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Administrer kundehistorikk uten regneark",
+    "desc": "Samle kundeopplysninger, pakker og treningshistorikk.",
+    "intro": "Separate regneark, meldinger og kalendere kan skjule hva som har skjedd for hver kunde. Samle pakken og historikken på ett sted.",
+    "example": "To kunder kjøper fem timer hver. Én trener to ganger, den andre én gang. De har tre og fire timer igjen.",
+    "steps": [
+      "Legg til hver kunde separat med bare nødvendige opplysninger.",
+      "Opprett avtalt pakke for kunden.",
+      "Bestill og registrer timer på riktig kunde.",
+      "Se historikken før du diskuterer fortsettelse."
+    ],
+    "cautions": [
+      "Unngå unødvendige sensitive eller medisinske opplysninger, og kontroller hva du deler."
+    ],
+    "faq": [
+      [
+        "Trenger kunden appen?",
+        "Nei, treneren administrerer opplysningene."
+      ],
+      [
+        "Kan jeg se tidligere timer?",
+        "Ja, åpne kundehistorikken."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Gjennomgå treningsvirksomheten for en valgt periode",
+    "desc": "Skill registrerte pakkesalg, gjennomførte timer og kunder som trenger oppfølging.",
+    "intro": "Ved månedsslutt skal du se hva som virkelig skjedde, ikke bare telle kalenderavtaler. Salg og trening kan skje i ulike måneder.",
+    "example": "En pakke selges i februar og brukes i mars. Salget i februar og timene i mars tilhører forskjellige perioder.",
+    "steps": [
+      "Åpne virksomhetsoversikten.",
+      "Velg datointervallet som skal gjennomgås.",
+      "Sammenlign registrert pakkesalg, forbrukte eller fullførte timer og aktive pakker som separate mål.",
+      "Eksporter relevant rapport ved behov."
+    ],
+    "cautions": [
+      "Registrene er ikke bankavstemming, fakturaer eller skattemeldinger."
+    ],
+    "faq": [
+      [
+        "Kan gjennomførte timer regnes som inntekt?",
+        "Nei, kontroller registrert salg for perioden separat."
+      ],
+      [
+        "Kan jeg eksportere opplysninger?",
+        "Bruk eksport av pakkesalg eller treningshistorikk."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Driv privattrening uten kundeportal",
+    "desc": "Organiser egen kalender og behold vanlige kommunikasjonskanaler.",
+    "intro": "Selvstendige trenere kan trenge enkel administrasjon uten å be kunder om å lære en ny app.",
+    "example": "En privatlærer får et ønske på melding, bekrefter tiden og legger den i sin kalender.",
+    "steps": [
+      "Bekreft tidspunktet direkte via din vanlige kontaktkanal.",
+      "Registrer kunden én gang og opprett pakke hvis det brukes.",
+      "Legg avtalen inn i Client Session Tracker.",
+      "Send nødvendige endringer privat og kontroller oppmøte etterpå."
+    ],
+    "cautions": [
+      "Ikke lov automatiske meldinger eller bestillingslenker."
+    ],
+    "faq": [
+      [
+        "Må kunden registrere seg?",
+        "Nei, treneren administrerer kalenderen."
+      ],
+      [
+        "Sender appen en lenke til en bestillingsside?",
+        "Nei, dette er trenerstyrt administrasjon og ikke en nettbasert bestillingsportal."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Velg antall timer i en treningspakke",
+    "desc": "Sammenlign pakker etter faktisk kapasitet og kundens treningsrytme.",
+    "intro": "Pakkestørrelse er en forretningsbeslutning uten universell regel. Ta hensyn til kundens tilgjengelighet og egen kapasitet.",
+    "example": "Ved to timer i uken brukes åtte timer på fire uker ved regelmessig oppmøte. Én time i uken tar omtrent åtte uker.",
+    "steps": [
+      "Avtal en realistisk rytme.",
+      "Beregn forventet antall timer i perioden.",
+      "Bekreft pris og vilkår separat med kunden.",
+      "Opprett pakken med avtalt antall og følg bruken."
+    ],
+    "cautions": [
+      "Eksempelfrekvens er ikke medisinsk råd eller treningsresept; faktisk oppmøte varierer."
+    ],
+    "faq": [
+      [
+        "Er ti timer alltid bedre enn åtte?",
+        "Nei, velg det som passer avtalen."
+      ],
+      [
+        "Kan appen håndtere ulike pakkestørrelser?",
+        "Ja, opprett hver kundes faktiske pakke."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Beregn pris per treningstime i en pakke",
+    "desc": "Finn stykkprisen uten å gjette lokale markedspriser.",
+    "intro": "Totalprisen kan skjule hva én time faktisk koster. Bruk enkel matematikk og den faktiske avtalen.",
+    "example": "Åtte timer koster 4 000 kr. Det blir 500 kr per time før øvrige kostnader.",
+    "steps": [
+      "Skriv inn avtalt totalpris og antall timer.",
+      "Del prisen på antall timer.",
+      "Sammenlign med prisen for enkelttimer og faktiske driftskostnader.",
+      "Hold pris og gjenstående timer i separate registre."
+    ],
+    "cautions": [
+      "Eksempelbeløpene er ikke markedsprisråd eller skatterådgivning."
+    ],
+    "faq": [
+      [
+        "Beregner dette overskudd?",
+        "Nei, overskudd avhenger også av kostnader og andre forpliktelser."
+      ],
+      [
+        "Tar appen imot betalingen?",
+        "Nei, bruk eksisterende betalingsmåte."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Sjekk gjenstående timer før samtale om fornyelse",
+    "desc": "Unngå overraskelser ved neste trening med en tidlig saldosjekk.",
+    "intro": "En rettidig kontroll er nyttig, men ikke press kunden til å fornye eller anta at fornyelse er avtalt.",
+    "example": "Når to timer gjenstår av ti, sjekk om kommende bestillinger passer inn i saldoen.",
+    "steps": [
+      "Se gjennom pakker med få gjenstående timer.",
+      "Bekreft hvilke bestillinger som faktisk er fullført.",
+      "Spør kunden om videre trening; registrer ny pakke først etter enighet.",
+      "Behold tidligere pakkehistorikk separat fra fornyelsen."
+    ],
+    "cautions": [
+      "Lav saldo er ikke fullmakt til betaling eller automatisk fornyelse."
+    ],
+    "faq": [
+      [
+        "Krever appen inn fornyelsesbetaling automatisk?",
+        "Nei, den hjelper deg følge saldo og oppfølging."
+      ],
+      [
+        "Kan jeg beholde gammel pakke?",
+        "Ja, bevar historikken."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Kontroller pakkens avtalte utløpsdato",
+    "desc": "Hold avtalt dato adskilt fra antall gjenstående timer.",
+    "intro": "Kunden kan ha timer igjen når pakkeperioden ender. Kontroller dato og vilkår fremfor å anta kontraktsrettigheter.",
+    "example": "Pakken ender 30. juni med to timer igjen. Sjekk avtalen og snakk med kunden før du endrer noe.",
+    "steps": [
+      "Registrer avtalt startdato og eventuell sluttdato.",
+      "Kontroller utløp og gjenstående timer før fremtidige bestillinger.",
+      "Diskuter endringer individuelt ved behov.",
+      "Registrer det dere blir enige om og behold gammel treningshistorikk."
+    ],
+    "cautions": [
+      "Ikke anta at utløp fjerner rettigheter eller skaper gebyr; lokale regler og avtaler varierer."
+    ],
+    "faq": [
+      [
+        "Betyr utløp at null timer gjenstår?",
+        "Nei, det kan være timer igjen på sluttdatoen."
+      ],
+      [
+        "Kan appen løse juridiske tvister?",
+        "Nei, den registrerer opplysninger og gir ikke juridiske råd."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Registrer erstatningstime uten dobbeltforbruk",
+    "desc": "Kontroller opprinnelig bestilling og faktisk status før erstatningstime.",
+    "intro": "Når en avbestilt eller uteblitt time flyttes, bør samme time ikke trekkes fra pakken to ganger.",
+    "example": "Tirsdagens time avbestilles og kunden trener torsdag. Kontroller tirsdagsstatus før torsdag registreres.",
+    "steps": [
+      "Gå gjennom opprinnelig bestilling og faktisk status.",
+      "Velg status som passer avtalt regel.",
+      "Opprett eller flytt erstatningstimen til avtalt tidspunkt.",
+      "Kontroller pakkeforbruk og historikk etter gjennomføring."
+    ],
+    "cautions": [
+      "Ikke lov refundering eller unntak ved fravær; dokumenter det som faktisk er avtalt."
+    ],
+    "faq": [
+      [
+        "Bruker en avbestilling en time fra pakken?",
+        "Appens avbestilte status bruker ingen time."
+      ],
+      [
+        "Bruker en uteblivelse én time?",
+        "Ja, én. Bruk statusen bare når den er relevant."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Ukentlig sjekkliste for selvstendige trenere",
+    "desc": "Gjennomgå kalender, saldo og virksomhetsregistre i en kort fast rutine.",
+    "intro": "En ukentlig sjekk kan avdekke glemte timer, pakkefeil og planleggingshull.",
+    "example": "Fredag finner du fire gjennomførte timer, én som feilaktig står som planlagt, én avbestilling og to pakker med få timer igjen.",
+    "steps": [
+      "Gå gjennom siste ukes bestillingsstatuser.",
+      "Korriger glemte gjennomførte timer bare om de ikke allerede er registrert.",
+      "Kontroller aktive pakker og lave saldi.",
+      "Gå gjennom kommende bestillinger og registrert salg separat."
+    ],
+    "cautions": [
+      "Sjekklisten hjelper med kontroll, ikke sertifisering av regnskap eller helseopplysninger."
+    ],
+    "faq": [
+      [
+        "Hvor ofte bør jeg gjøre dette?",
+        "Velg en rytme som passer virksomheten."
+      ],
+      [
+        "Teller fremtidig bestilling som levert?",
+        "Nei, bekreft faktisk status."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Overgang fra regneark til treningsadministrasjon",
+    "desc": "Avstem eksisterende saldo før nye appregistre opprettes.",
+    "intro": "Start med saldoer du har bekreftet med kundene i stedet for å gjenskape alle gamle bestillinger samtidig.",
+    "example": "Regnearket viser tolv kjøpte timer og fem brukte. Bekreftet saldo er sju.",
+    "steps": [
+      "Ta sikkerhetskopi av regnearket før endring.",
+      "Bekreft kunde, aktiv pakke og gjenstående timer.",
+      "Legg inn bare riktige opplysninger; behold gammel historikk som arkiv hvis den ikke kan importeres.",
+      "Sammenlign første uke med regnearket og bestem når dobbeltregistrering skal slutte."
+    ],
+    "cautions": [
+      "Ikke lov automatisk Excel-import uten støtte. Last aldri opp ekte kundefiler til en ubekreftet tjeneste."
+    ],
+    "faq": [
+      [
+        "Kan jeg slette regnearket med en gang?",
+        "Behold sikkerhetskopien til nye opplysninger er verifisert."
+      ],
+      [
+        "Må jeg legge inn alle gamle timer?",
+        "Bare når nødvendig og korrekt; behold originalen."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Bekreft treningstimer uten bestillingsside",
+    "desc": "Gjør avtalt tidspunkt til en pålitelig intern bestilling.",
+    "intro": "Du kan avtale tider via samtaler eller meldinger uten en egen bestillingsside. Bekreft detaljene før du forplikter deg.",
+    "example": "En kunde ønsker tirsdag kl. 16.00. Kontroller tilgjengelighet, varighet og aktuell pakke før bestilling.",
+    "steps": [
+      "Kontroller din tilgjengelighet.",
+      "Avtal dato, tidspunkt, varighet og tjeneste.",
+      "Legg inn bestillingen i trenerens kalender.",
+      "Ved endring oppdater eksisterende register og bekreft direkte."
+    ],
+    "cautions": [
+      "Appen tilbyr ikke selvbetjent bestillingsside for kunder i denne arbeidsflyten."
+    ],
+    "faq": [
+      [
+        "Kan kunder velge ledige tider på nett?",
+        "Ikke gjennom denne trenerstyrte arbeidsmåten."
+      ],
+      [
+        "Kan jeg bruke min vanlige meldingsapp?",
+        "Ja, bekreft tidene via vanlige kontaktkanaler."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Hold bestillingstid og forbrukte pakketimer adskilt",
+    "desc": "Ikke bruk antall kalenderhendelser som bevis på gjennomførte treningstimer.",
+    "intro": "Kalenderen viser hva som var planlagt; pakkeregisteret viser hvor mange timer som er brukt. Begge er viktige.",
+    "example": "Fem kalenderposter omfatter tre gjennomførte, én fremtidig og én avbestilt. Bare relevante forbrukte statuser skal inngå i saldoregisteret.",
+    "steps": [
+      "Behold én identifiserbar bestilling per kunde.",
+      "Kontroller status etter bestillingen.",
+      "Knytt timen til riktig pakke eller prøvetime.",
+      "Sammenlign forbruk med faktisk treningshistorikk, ikke antall kalenderhendelser."
+    ],
+    "cautions": [
+      "Ikke dobbelttell flyttede timer eller bruk kalenderposter som betalingsregister."
+    ],
+    "faq": [
+      [
+        "Bruker alle kalenderposter én pakketid?",
+        "Nei, faktisk status avgjør."
+      ],
+      [
+        "Hva skiller en pakke fra kalenderen?",
+        "Pakken viser avtalt total og gjenstående timer."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "no",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Sammenlign enkelttimer og forhåndsbetalte treningspakker",
+    "desc": "Velg en timestruktur som passer måten du tilbyr trening på.",
+    "intro": "Enkelttimer passer kunder som trener av og til, mens forhåndsbetalte pakker kan gjøre faste timer enklere å følge opp. Sammenlign faktisk bruk, ikke bare forskuddsprisen.",
+    "example": "En kunde bestiller én betalt time; en annen ønsker regelmessig trening og avtaler en pakke med åtte timer.",
+    "steps": [
+      "Avklar om avtalen gjelder én time eller et bestemt antall.",
+      "Avtal omfang, varighet og beløp med kunden.",
+      "Registrer faktisk pakke eller betalt enkelttime i appen.",
+      "Kontroller bestillingsstatus og saldo fremfor å anta et automatisk gjentakende abonnement."
+    ],
+    "cautions": [
+      "Ikke lov automatiske medlemskap, gjentakende fakturering eller betalingsbehandling."
+    ],
+    "faq": [
+      [
+        "Er en treningspakke et abonnement?",
+        "Ikke nødvendigvis; pakken har et fast antall timer."
+      ],
+      [
+        "Kan jeg registrere én betalt time?",
+        "Bruk den støttede arbeidsflyten for betalte timer eller pakker."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Prøv Client Session Tracker",
+    "localization_only": true
   }
 ]
