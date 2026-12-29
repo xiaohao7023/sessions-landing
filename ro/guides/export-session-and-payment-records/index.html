@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ro" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cum exporți istoricul ședințelor și vânzările de pachete | Client Session Tracker</title>
+<meta name="description" content="Exportă două rapoarte CSV din zona de activitate și verifică încasările separat.">
+<link rel="canonical" href="https://sessions.haoapps.tech/ro/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ar" href="https://sessions.haoapps.tech/ar/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="cs" href="https://sessions.haoapps.tech/cs/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="da" href="https://sessions.haoapps.tech/da/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="de" href="https://sessions.haoapps.tech/de/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="el" href="https://sessions.haoapps.tech/el/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="en" href="https://sessions.haoapps.tech/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="es" href="https://sessions.haoapps.tech/es/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="fi" href="https://sessions.haoapps.tech/fi/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="fr" href="https://sessions.haoapps.tech/fr/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="he" href="https://sessions.haoapps.tech/he/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="hi" href="https://sessions.haoapps.tech/hi/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="hr" href="https://sessions.haoapps.tech/hr/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="hu" href="https://sessions.haoapps.tech/hu/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="id" href="https://sessions.haoapps.tech/id/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="it" href="https://sessions.haoapps.tech/it/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ja" href="https://sessions.haoapps.tech/ja/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ko" href="https://sessions.haoapps.tech/ko/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ms" href="https://sessions.haoapps.tech/ms/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="nl" href="https://sessions.haoapps.tech/nl/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="no" href="https://sessions.haoapps.tech/no/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="pl" href="https://sessions.haoapps.tech/pl/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="pt-BR" href="https://sessions.haoapps.tech/pt/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ro" href="https://sessions.haoapps.tech/ro/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ru" href="https://sessions.haoapps.tech/ru/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="sk" href="https://sessions.haoapps.tech/sk/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="sv" href="https://sessions.haoapps.tech/sv/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="th" href="https://sessions.haoapps.tech/th/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="tr" href="https://sessions.haoapps.tech/tr/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="uk" href="https://sessions.haoapps.tech/uk/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="vi" href="https://sessions.haoapps.tech/vi/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="zh-Hans" href="https://sessions.haoapps.tech/zh-hans/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="zh-Hant" href="https://sessions.haoapps.tech/zh-hant/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="x-default" href="https://sessions.haoapps.tech/guides/export-session-and-payment-records/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cum exporți istoricul ședințelor și vânzările de pachete | Client Session Tracker">
+<meta property="og:description" content="Exportă două rapoarte CSV din zona de activitate și verifică încasările separat.">
+<meta property="og:url" content="https://sessions.haoapps.tech/ro/guides/export-session-and-payment-records/">
+<meta property="og:image" content="https://sessions.haoapps.tech/assets/app-icon.png">
+<link rel="icon" href="/assets/app-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<!-- human-visitor-beacon -->
+<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/growth.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "Cum exporți istoricul ședințelor și vânzările de pachete | Client Session Tracker", "description": "Exportă două rapoarte CSV din zona de activitate și verifică încasările separat.", "url": "https://sessions.haoapps.tech/ro/guides/export-session-and-payment-records/", "inLanguage": "ro", "headline": "Cum exporți istoricul ședințelor și vânzările de pachete | Client Session Tracker", "publisher": {"@type": "Organization", "name": "Client Session Tracker"}}</script>
+</head><body id="main"><header class="nav"><div class="wrap nav-in growth-nav"><a href="/ro/" class="brand"><img src="/assets/app-icon.png" alt=""><span>Client Session Tracker</span></a><a class="growth-home" href="/ro/guides/">Ghiduri</a><a class="btn small" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">App Store</a></div></header><main><section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/ro/">Acasă</a> &rsaquo; <a href="/ro/guides/">Ghiduri</a></div><h1>Cum exporți istoricul ședințelor și vânzările de pachete</h1><p class="sub">Vânzările de pachete și ședințele efectuate răspund unor întrebări diferite și pot avea date diferite.</p></div></section><section><div class="wrap narrow prose growth-prose"><h2>Exemplu practic</h2><div class="growth-example">În aprilie antrenorul primește 400 lei pentru pachetul convenit pe 30 martie și efectuează șase ședințe din pachete anterioare. Încasările și ședințele au momente diferite.</div><h2>Pași</h2><ol class="steps"><li>Deschide zona de activitate și selectează aceeași perioadă pentru cele două rapoarte.</li><li>Exportă vânzările de pachete; verifică data, clientul, pachetul, numărul și prețurile față de registrul de plăți.</li><li>Exportă înregistrările ședințelor și verifică datele și stările ședințelor efectuate și absențele.</li><li>Deschide fișierele CSV local și protejează informațiile clienților la reconciliere și distribuire.</li></ol><h2>Evită aceste greșeli</h2><ul><li>Nu trata programările, consumul și încasările ca valori identice.</li><li>Verifică intervalul datelor.</li><li>Exportul nu este procesare de plăți online, declarație fiscală automată sau generator de facturi.</li></ul><h2>Întrebări frecvente</h2><div class="growth-faq"><details><summary>De ce diferă rapoartele?</summary><p>Vânzarea, plata și antrenamentul pot avea date diferite.</p></details><details><summary>Ce verific înainte de distribuire?</summary><p>Elimină numele, datele și informațiile de plată inutile.</p></details></div></div></section><section class="alt"><div class="wrap narrow"><h2>Ghiduri și instrumente conexe</h2><div class="grid c2"><a class="card growth-card" href="/ro/guides/record-partial-package-payments/"><h3>Cum urmărești plățile parțiale pentru un pachet de ședințe</h3><p>Separă prețul convenit, încasările, suma restantă și ședințele disponibile.</p></a><a class="card growth-card" href="/ro/guides/track-trial-sessions/"><h3>Cum înregistrezi ședințe de probă gratuite fără venituri</h3><p>Păstrează vizita gratuită separat de vânzarea pachetelor.</p></a><a class="card growth-card" href="/ro/guides/log-a-completed-session/"><h3>Cum înregistrezi ulterior o ședință efectuată pe care ai uitat-o</h3><p>Adaugă ședința reală la data și pachetul corect o singură dată.</p></a><a class="card growth-card" href="/features/business-view/"><h3>Business view</h3><p>English</p></a></div></div></section><section class="growth-cta"><div class="wrap narrow"><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138" class="btn">Încearcă Client Session Tracker</a></div></section></main><section class="growth-languages"><div class="wrap narrow"><h2>Alege limba</h2><nav aria-label="Alege limba"><a lang="ar" hreflang="ar" href="/ar/guides/export-session-and-payment-records/">العربية</a><a lang="cs" hreflang="cs" href="/cs/guides/export-session-and-payment-records/">Čeština</a><a lang="da" hreflang="da" href="/da/guides/export-session-and-payment-records/">Dansk</a><a lang="de" hreflang="de" href="/de/guides/export-session-and-payment-records/">Deutsch</a><a lang="el" hreflang="el" href="/el/guides/export-session-and-payment-records/">Ελληνικά</a><a lang="en" hreflang="en" href="/guides/export-session-and-payment-records/">English</a><a lang="es" hreflang="es" href="/es/guides/export-session-and-payment-records/">Español</a><a lang="fi" hreflang="fi" href="/fi/guides/export-session-and-payment-records/">Suomi</a><a lang="fr" hreflang="fr" href="/fr/guides/export-session-and-payment-records/">Français</a><a lang="he" hreflang="he" href="/he/guides/export-session-and-payment-records/">עברית</a><a lang="hi" hreflang="hi" href="/hi/guides/export-session-and-payment-records/">हिन्दी</a><a lang="hr" hreflang="hr" href="/hr/guides/export-session-and-payment-records/">Hrvatski</a><a lang="hu" hreflang="hu" href="/hu/guides/export-session-and-payment-records/">Magyar</a><a lang="id" hreflang="id" href="/id/guides/export-session-and-payment-records/">Bahasa Indonesia</a><a lang="it" hreflang="it" href="/it/guides/export-session-and-payment-records/">Italiano</a><a lang="ja" hreflang="ja" href="/ja/guides/export-session-and-payment-records/">日本語</a><a lang="ko" hreflang="ko" href="/ko/guides/export-session-and-payment-records/">한국어</a><a lang="ms" hreflang="ms" href="/ms/guides/export-session-and-payment-records/">Bahasa Melayu</a><a lang="nl" hreflang="nl" href="/nl/guides/export-session-and-payment-records/">Nederlands</a><a lang="no" hreflang="no" href="/no/guides/export-session-and-payment-records/">Norsk</a><a lang="pl" hreflang="pl" href="/pl/guides/export-session-and-payment-records/">Polski</a><a lang="pt-BR" hreflang="pt-BR" href="/pt/guides/export-session-and-payment-records/">Português (Brasil)</a><a lang="ro" hreflang="ro" href="/ro/guides/export-session-and-payment-records/">Română</a><a lang="ru" hreflang="ru" href="/ru/guides/export-session-and-payment-records/">Русский</a><a lang="sk" hreflang="sk" href="/sk/guides/export-session-and-payment-records/">Slovenčina</a><a lang="sv" hreflang="sv" href="/sv/guides/export-session-and-payment-records/">Svenska</a><a lang="th" hreflang="th" href="/th/guides/export-session-and-payment-records/">ไทย</a><a lang="tr" hreflang="tr" href="/tr/guides/export-session-and-payment-records/">Türkçe</a><a lang="uk" hreflang="uk" href="/uk/guides/export-session-and-payment-records/">Українська</a><a lang="vi" hreflang="vi" href="/vi/guides/export-session-and-payment-records/">Tiếng Việt</a><a lang="zh-Hans" hreflang="zh-Hans" href="/zh-hans/guides/export-session-and-payment-records/">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="/zh-hant/guides/export-session-and-payment-records/">繁體中文</a></nav></div></section><footer lang="en" dir="ltr"><div class="wrap">
+<div class="f-grid">
+<div><div class="f-brand">Client Session Tracker</div>
+<p>Ghiduri practice pentru antrenori</p></div>
+<div><h2>Product</h2><ul>
+<li><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download on the App Store</a></li>
+<li><a href="/docs/faq/">FAQ</a></li>
+<li><a href="/docs/">Ghiduri</a></li></ul></div>
+<div><h2>Features</h2><ul>
+<li><a href="/features/">All features</a></li>
+<li><a href="/features/session-packs/">Session packs</a></li>
+<li><a href="/features/week-calendar/">Week calendar</a></li>
+<li><a href="/features/recurring-sessions/">Recurring sessions</a></li>
+<li><a href="/features/business-view/">Business view</a></li>
+<li><a href="/features/no-client-app/">No client app</a></li></ul></div>
+<div><h2>Solutions</h2><ul>
+<li><a href="/session-pack-tracker/">Session pack tracker</a></li>
+<li><a href="/personal-trainer-scheduling-app/">Trainer scheduling app</a></li>
+<li><a href="/trainer-client-management-app/">Client management app</a></li>
+<li><a href="/excel-alternative-for-trainers/">Excel alternative</a></li></ul></div>
+<div><h2>Resources</h2><ul>
+<li><a href="/blog/">Blog</a></li>
+<li><a href="/tools/trainer-rate-calculator/">Trainer rate calculator</a></li>
+<li><a href="/tools/pt-package-calculator/">PT package calculator</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy Policy</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/terms.html">Terms of Service</a></li>
+<li><a href="mailto:cst.coachtools@gmail.com">Contact Support</a></li></ul></div>
+</div>
+<div class="f-bottom"><span>&copy; 2026 Xiaohao Huang</span><span>Folosește datele reale ale clienților doar în evidențele tale private.</span></div>
+</div></footer>
+</body></html>

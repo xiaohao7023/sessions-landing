@@ -356,5 +356,305 @@
     ],
     "more": "/features/no-client-app/",
     "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Como decidir quantas aulas oferecer em um pacote",
+    "desc": "Escolha uma quantidade de créditos compatível com a frequência e a disponibilidade.",
+    "intro": "O tamanho do pacote depende da rotina do aluno e de sua capacidade de atender, não de um número universal.",
+    "example": "Com duas aulas por semana, oito aulas podem cobrir quatro semanas; com uma por semana, oito semanas.",
+    "steps": [
+      "Combine uma frequência realista.",
+      "Calcule quantas aulas cabem no período previsto.",
+      "Confirme as condições e o preço com o aluno.",
+      "Registre o número de créditos contratado e acompanhe o uso."
+    ],
+    "cautions": [
+      "O exemplo é uma organização de horários, não uma prescrição de treinamento."
+    ],
+    "faq": [
+      [
+        "Devo sempre vender dez aulas?",
+        "Não. A quantidade depende do acordo e da disponibilidade."
+      ],
+      [
+        "Posso registrar pacotes de tamanhos diferentes?",
+        "Sim. Cada pacote pode ter o número de sessões acordado."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Como calcular o valor de cada aula em um pacote",
+    "desc": "Encontre o preço por sessão sem presumir valores de mercado.",
+    "intro": "Divida o preço combinado pelo número de aulas para comparar propostas. O resultado é receita por aula, não lucro.",
+    "example": "Um pacote de oito aulas custa R$ 400: R$ 50 por aula, antes das despesas.",
+    "steps": [
+      "Anote o preço total e a quantidade de aulas.",
+      "Divida o preço pela quantidade.",
+      "Compare com seus custos e preço avulso.",
+      "Registre o pacote real, mantendo os créditos separados do valor financeiro."
+    ],
+    "cautions": [
+      "Os valores são exemplos; não constituem preço recomendado nem orientação fiscal."
+    ],
+    "faq": [
+      [
+        "Esse cálculo mostra lucro?",
+        "Não. É necessário considerar os custos."
+      ],
+      [
+        "O app cobra o aluno?",
+        "Não. Use seu meio de recebimento habitual."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Como revisar os créditos antes de conversar sobre renovação",
+    "desc": "Identifique pacotes com poucas aulas restantes sem cobrar automaticamente.",
+    "intro": "Conferir o saldo com antecedência ajuda a combinar a próxima etapa sem surpreender o aluno.",
+    "example": "Restam duas sessões de um pacote de dez. Verifique se os próximos agendamentos cabem no saldo antes de conversar sobre a continuidade.",
+    "steps": [
+      "Consulte os pacotes com poucos créditos.",
+      "Confira quais aulas realmente foram realizadas.",
+      "Pergunte ao aluno se deseja continuar.",
+      "Crie um novo pacote apenas após o acordo, preservando o histórico."
+    ],
+    "cautions": [
+      "Saldo baixo não autoriza cobrança ou renovação automática."
+    ],
+    "faq": [
+      [
+        "O app renova a cobrança automaticamente?",
+        "Não. Ele ajuda a acompanhar créditos."
+      ],
+      [
+        "O histórico do pacote anterior é mantido?",
+        "Sim. Preserve os registros anteriores."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Como acompanhar a data de validade de um pacote de aulas",
+    "desc": "Revise a data combinada e o saldo de créditos separadamente.",
+    "intro": "Um pacote pode chegar à data prevista de encerramento com sessões ainda disponíveis. Isso exige conferir o acordo, não presumir uma penalidade.",
+    "example": "O pacote termina em 30 de junho com duas aulas restantes. Verifique as condições combinadas e converse com o aluno.",
+    "steps": [
+      "Registre início e eventual data final acordados.",
+      "Confira a validade e os créditos antes de agendar.",
+      "Converse sobre alterações quando necessário.",
+      "Atualize os registros conforme o novo acordo, preservando o histórico."
+    ],
+    "cautions": [
+      "Não presuma perda de créditos ou cobrança por vencimento; os acordos e regras locais variam."
+    ],
+    "faq": [
+      [
+        "Vencimento significa que o saldo chegou a zero?",
+        "Não. São informações diferentes."
+      ],
+      [
+        "O app decide direitos contratuais?",
+        "Não. Apenas organiza os registros."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Como registrar uma reposição de aula sem descontar duas vezes",
+    "desc": "Confira a aula original antes de registrar a reposição.",
+    "intro": "Quando uma sessão muda de data, revise o status do horário anterior para não duplicar o desconto.",
+    "example": "A aula de terça foi cancelada e o aluno compareceu na quinta. Revise a terça antes de registrar a conclusão da quinta.",
+    "steps": [
+      "Abra a reserva original.",
+      "Atualize o status de acordo com o ocorrido e o acordo.",
+      "Remarque ou registre a reposição no horário combinado.",
+      "Confira histórico e saldo após a aula."
+    ],
+    "cautions": [
+      "O status de falta consome um crédito; aplique apenas quando apropriado."
+    ],
+    "faq": [
+      [
+        "Uma aula cancelada desconta crédito?",
+        "Não, o status cancelado não consome a sessão."
+      ],
+      [
+        "Como evitar dupla contagem?",
+        "Confira o horário antigo antes de registrar o novo."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Checklist semanal para personal trainers independentes",
+    "desc": "Confira agenda, créditos e registros de vendas em uma rotina curta.",
+    "intro": "Uma revisão frequente ajuda a detectar aulas esquecidas, saldos incorretos e horários a reorganizar.",
+    "example": "Na sexta-feira, você encontra quatro aulas concluídas, uma ainda marcada como agendada e dois pacotes com poucos créditos.",
+    "steps": [
+      "Confira os status das aulas da semana.",
+      "Registre aulas esquecidas somente se não constarem do histórico.",
+      "Revise os pacotes ativos e saldos baixos.",
+      "Compare os próximos horários e registros de vendas separadamente."
+    ],
+    "cautions": [
+      "Essa revisão não substitui conciliação bancária ou controles fiscais."
+    ],
+    "faq": [
+      [
+        "Com que frequência devo revisar?",
+        "Escolha uma rotina adequada ao seu trabalho."
+      ],
+      [
+        "Agendamento futuro conta como serviço entregue?",
+        "Não. Confira o status real."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Como passar do controle de aulas em planilhas para um aplicativo",
+    "desc": "Confira os saldos antes de iniciar o registro no app.",
+    "intro": "Comece pelos saldos que você já confirmou com seus alunos. Não invente datas antigas para reconstruir um histórico incompleto.",
+    "example": "A planilha indica 12 aulas compradas e cinco usadas. O saldo confirmado é sete.",
+    "steps": [
+      "Faça uma cópia de segurança da planilha.",
+      "Confira cada aluno, pacote e saldo.",
+      "Registre dados corretos no app e mantenha o arquivo anterior se necessário.",
+      "Durante a primeira semana, compare os registros antes de abandonar o controle duplicado."
+    ],
+    "cautions": [
+      "Não presuma importação automática de Excel; evite enviar dados reais a serviços não verificados."
+    ],
+    "faq": [
+      [
+        "Posso apagar a planilha de imediato?",
+        "Não; guarde a cópia até confirmar os novos registros."
+      ],
+      [
+        "Preciso recriar todas as aulas antigas?",
+        "Apenas se for necessário e houver informação confiável."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Como confirmar horários com alunos sem criar um site de agendamento",
+    "desc": "Transforme conversas em reservas organizadas na agenda.",
+    "intro": "Você pode combinar horários pelo canal habitual sem exigir que o aluno acesse outro sistema.",
+    "example": "Um aluno pede terça às 16h. Confira duração e disponibilidade antes de registrar a reserva.",
+    "steps": [
+      "Veja seus horários disponíveis.",
+      "Combine data, hora, duração e serviço.",
+      "Registre a reserva na agenda administrada por você.",
+      "Se houver alteração, atualize o registro e confirme diretamente."
+    ],
+    "cautions": [
+      "O fluxo não oferece um portal de autoagendamento para o cliente."
+    ],
+    "faq": [
+      [
+        "O aluno pode escolher horários online sozinho?",
+        "Não nesse fluxo."
+      ],
+      [
+        "Posso continuar usando meu aplicativo de mensagens?",
+        "Sim. Use o canal habitual para confirmar."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Diferença entre eventos da agenda e créditos usados",
+    "desc": "Não conte todos os horários marcados como aulas realizadas.",
+    "intro": "Uma agenda indica o que foi programado. O controle de créditos precisa refletir o que ocorreu.",
+    "example": "Cinco horários incluem três aulas concluídas, uma futura e uma cancelada. Apenas os status que consomem créditos devem afetar o saldo.",
+    "steps": [
+      "Mantenha registros identificáveis por aluno.",
+      "Confira o status após cada horário.",
+      "Vincule a aula ao pacote adequado ou marque como experimental.",
+      "Compare o saldo com o histórico, não com o total de eventos."
+    ],
+    "cautions": [
+      "Evite contar uma remarcação duas vezes ou tratar horários como pagamentos."
+    ],
+    "faq": [
+      [
+        "Todo evento da agenda desconta crédito?",
+        "Não. Depende do status real."
+      ],
+      [
+        "O pacote é igual à agenda?",
+        "Não. O pacote mostra créditos contratados e restantes."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Como comparar aulas avulsas e pacotes pré-pagos",
+    "desc": "Escolha um modelo de créditos compatível com a frequência do aluno.",
+    "intro": "Aula avulsa atende quem precisa de um horário pontual; pacotes podem facilitar a organização de várias aulas futuras.",
+    "example": "Uma pessoa contrata uma aula. Outra combina oito encontros regulares. Cada registro deve refletir o serviço contratado.",
+    "steps": [
+      "Defina se será uma aula avulsa ou número fixo de créditos.",
+      "Combine escopo, duração e valor.",
+      "Registre a aula paga ou pacote no fluxo correspondente.",
+      "Revise o status e os créditos utilizados."
+    ],
+    "cautions": [
+      "Não prometa assinatura, cobrança recorrente ou pagamento automático pelo app."
+    ],
+    "faq": [
+      [
+        "Pacote de aulas é sempre assinatura?",
+        "Não. É um conjunto de créditos acordados."
+      ],
+      [
+        "Posso registrar uma única aula paga?",
+        "Sim, use o fluxo de aula paga ou pacote adequado."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Experimente o Client Session Tracker"
   }
 ]

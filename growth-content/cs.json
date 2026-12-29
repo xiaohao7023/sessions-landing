@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "cs",
+    "slug": "record-partial-package-payments",
+    "title": "Jak evidovat částečné platby za balíček tréninků",
+    "desc": "Oddělte sjednanou cenu, přijaté platby, nedoplatek a zbývající lekce.",
+    "intro": "Klient může mít zbývající lekce, i když ještě nezaplatil celou cenu. Platební evidence ukazuje peníze, balíček zbývající lekce.",
+    "example": "Klient si dohodne deset lekcí po 600 Kč za 6 000 Kč. Zaplatí 4 000 Kč a absolvuje tři lekce. Zbývá sedm lekcí a 2 000 Kč. Doplatek počet lekcí nezmění.",
+    "steps": [
+      "Zapište sjednanou cenu a počet lekcí a vytvořte odpovídající balíček v aplikaci.",
+      "V oddělené evidenci zapište přijaté 4 000 Kč a datum, nedoplatek ověřte kalkulačkou.",
+      "Zaznamenávejte absolvované lekce nezávisle na platbách.",
+      "Po přijetí 2 000 Kč doplňte evidenci a před sdílením zkontrolujte saldo."
+    ],
+    "cautions": [
+      "Neoznačujte očekávanou platbu za přijatou.",
+      "Zpoždění platby, čerpání lekce a zrušení jsou odlišné události.",
+      "Aplikace sleduje lekce a balíčky, nikoli automatické splátky; používejte samostatnou evidenci."
+    ],
+    "faq": [
+      [
+        "Změní částečná platba počet lekcí?",
+        "Ne, u sjednaného balíčku deseti lekcí se evidují zvlášť."
+      ],
+      [
+        "Co při přeplatku?",
+        "Ověřte dohodu. Kalkulačka zobrazuje přeplatek samostatně, nepřeměňujte jej automaticky na lekce."
+      ]
+    ]
+  },
+  {
+    "locale": "cs",
+    "slug": "track-trial-sessions",
+    "title": "Jak evidovat bezplatné zkušební lekce bez příjmů",
+    "desc": "Evidujte bezplatnou návštěvu odděleně od prodeje balíčku.",
+    "intro": "Zkušební lekce patří do historie klienta, není ovšem placenou lekcí nebo prodejem.",
+    "example": "Klient absolvuje v úterý bezplatnou půlhodinu a ve čtvrtek přijme placený balíček osmi lekcí. Zaznamenejte každý zvlášť.",
+    "steps": [
+      "Vyberte potenciálního klienta a naplánujte zkušební lekci.",
+      "Po lekci zapište skutečný výsledek s nulovou cenou.",
+      "Ponechte návštěvu v historii bez odečtení nesouvisející placené lekce.",
+      "Placený balíček vytvořte až po přijetí nabídky a zaznamenejte skutečnou platbu."
+    ],
+    "cautions": [
+      "Účast na zkoušce není prodej.",
+      "Neměňte bezplatnou návštěvu na placenou kvůli příjmu.",
+      "Zkontrolujte, zda lekce nepatří do již existujícího balíčku."
+    ],
+    "faq": [
+      [
+        "Zůstane zkouška v historii?",
+        "Ano, odděleně od příjmů."
+      ],
+      [
+        "Vytvořit balíček před souhlasem?",
+        "Ne, až po přijetí nabídky."
+      ]
+    ]
+  },
+  {
+    "locale": "cs",
+    "slug": "log-a-completed-session",
+    "title": "Jak dodatečně zapsat zapomenutou absolvovanou lekci",
+    "desc": "Zapište skutečnou lekci se správným datem a balíčkem pouze jednou.",
+    "intro": "Pokud včerejší lekce není v kalendáři, zapište ji jako absolvovanou, nikoli budoucí rezervaci. Nejprve zkontrolujte historii.",
+    "example": "Klient má osm lekcí. Včera v 18 hodin proběhla lekce bez zápisu. Není-li v historii, zapište ji jednou. Zbude sedm.",
+    "steps": [
+      "Zkontrolujte den a historii včetně dokončených lekcí a absencí.",
+      "Vyberte klienta, skutečné datum a čas, správný balíček.",
+      "Zapište absolvovanou lekci a ověřte odečet jedné lekce.",
+      "Ověřte historii a saldo; při okamžité chybě využijte dostupné krátkodobé vrácení akce."
+    ],
+    "cautions": [
+      "Nezapisujte stejnou lekci dvakrát.",
+      "Nevkládejte lekce, které neproběhly.",
+      "Pokud absence podle pravidel už spotřebovala lekci, nezapisujte duplicitní dokončení."
+    ],
+    "faq": [
+      [
+        "Lze zapsat lekci bez rezervace?",
+        "Ano, po kontrole historie použijte zápis absolvované lekce se skutečným datem."
+      ],
+      [
+        "Odečte se lekce?",
+        "U správného balíčku jedna, ověřte saldo."
+      ]
+    ]
+  },
+  {
+    "locale": "cs",
+    "slug": "monthly-client-session-summary",
+    "title": "Jak připravit měsíční přehled lekcí klienta",
+    "desc": "Zkontrolujte absolvované lekce a zbývající balíček před sdílením.",
+    "intro": "Přehled ukazuje skutečné tréninky, čerpání a zbytek. Není fakturou ani seznamem všech rezervací.",
+    "example": "V březnu má klient osm rezervací: šest absolvovaných, jednu zrušenou a jednu absenci. Před vysvětlením salda ověřte pravidla absencí.",
+    "steps": [
+      "Otevřete historii klienta a vyberte měsíc.",
+      "Oddělte absolvované lekce, zrušení a absence.",
+      "Zkontrolujte zbytek balíčku a samostatné platební záznamy.",
+      "Použijte sdílení měsíčního kalendáře a ověřte měsíc a příjemce."
+    ],
+    "cautions": [
+      "Nezapočítejte budoucí nebo zrušené lekce jako absolvované.",
+      "Přehled není faktura ani daňový doklad.",
+      "Nesdílejte údaje jiných klientů."
+    ],
+    "faq": [
+      [
+        "Jde o počet rezervací?",
+        "Ne, rozlišujte jejich stavy."
+      ],
+      [
+        "Nahradí doklad o platbě?",
+        "Ne, evidujte platby zvlášť."
+      ]
+    ]
+  },
+  {
+    "locale": "cs",
+    "slug": "group-session-booking",
+    "title": "Jak rezervovat lekci pro více klientů ve stejný čas",
+    "desc": "Zachovejte oddělené klienty, balíčky a účast při společném tréninku.",
+    "intro": "Malá skupina neznamená společné saldo. Každý klient má vlastní historii.",
+    "example": "V 7 hodin přijdou tři klienti s aktivním balíčkem. Každý má svůj zápis a zbývající lekce. Bezplatná skupinová zkouška má typ zkoušky pro celou skupinu.",
+    "steps": [
+      "Vytvořte rezervaci a vyberte očekávané účastníky.",
+      "U placené rezervace musí mít každý aktivní balíček s lekcemi; aplikace vybere aktivní balíček každého. Zkouška platí pro celý výběr.",
+      "Zapište skutečnou účast každého klienta.",
+      "Zkontrolujte všechna zbývající salda samostatně."
+    ],
+    "cautions": [
+      "Společný čas neznamená společný balíček.",
+      "Nepřítomné automaticky neoznačujte jako účastníky.",
+      "Aplikaci spravuje trenér, nejde o samoobslužné tržiště rezervací."
+    ],
+    "faq": [
+      [
+        "Potřebují společný balíček?",
+        "Ne, každý má svůj."
+      ],
+      [
+        "Lze kombinovat zkoušku a placenou lekci?",
+        "Výběr více klientů používá jeden typ rezervace; případně je rozdělte."
+      ]
+    ]
+  },
+  {
+    "locale": "cs",
+    "slug": "export-session-and-payment-records",
+    "title": "Jak exportovat historii lekcí a prodej balíčků",
+    "desc": "Vyvezte dva samostatné CSV přehledy z obchodního zobrazení a porovnejte se skutečnými platbami.",
+    "intro": "Prodej balíčků a absolvované lekce odpovídají různým otázkám a mohou mít různá data.",
+    "example": "V dubnu dostane trenér 4 000 Kč na balíček sjednaný 30. března a vede šest lekcí ze starších balíčků. Peníze a lekce mají různé načasování.",
+    "steps": [
+      "Otevřete obchodní zobrazení, pro oba reporty nastavte stejné období.",
+      "Exportujte prodej balíčků a zkontrolujte data, klienty, balíčky, počty a ceny s evidencí plateb.",
+      "Exportujte záznamy lekcí a ověřte absolvované lekce a absence.",
+      "Otevřete CSV místně, porovnejte záznamy a chraňte osobní údaje."
+    ],
+    "cautions": [
+      "Rezervace, čerpání a příjem jsou odlišné veličiny.",
+      "Ověřte rozsah dat.",
+      "Export není zpracování online plateb, automatické daňové přiznání ani fakturace."
+    ],
+    "faq": [
+      [
+        "Proč se reporty liší?",
+        "Prodej, platba a trénink mohou být v různých termínech."
+      ],
+      [
+        "Co kontrolovat před sdílením?",
+        "Odstraňte nepotřebné údaje o klientech, datech a platbách."
+      ]
+    ]
+  }
+]

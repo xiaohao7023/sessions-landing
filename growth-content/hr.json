@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "hr",
+    "slug": "record-partial-package-payments",
+    "title": "Kako pratiti djelomične uplate za paket treninga",
+    "desc": "Odvojite dogovorenu cijenu, zaprimljene uplate, dugovanje i preostale treninge.",
+    "intro": "Klijent može imati preostale treninge iako još nije platio puni iznos. Evidencija uplata pokazuje primljeni novac, a saldo paketa preostale treninge.",
+    "example": "Deset treninga po 60 € stoji 600 €. Klijent uplati 400 € i odradi tri treninga. Preostaje sedam treninga i 200 € duga. Doplatom se broj treninga ne mijenja.",
+    "steps": [
+      "Zapišite dogovorenu cijenu i broj treninga pa u aplikaciji izradite odgovarajući paket.",
+      "U odvojenoj evidenciji zabilježite primljenih 400 € s datumom; provjerite dug kalkulatorom na stranici.",
+      "Bilježite odrađene treninge neovisno o uplatama.",
+      "Kada stigne 200 €, dopunite evidenciju i provjerite saldo prije dijeljenja sažetka."
+    ],
+    "cautions": [
+      "Ne označavajte dogovorenu uplatu kao primljenu prije primitka.",
+      "Kašnjenje uplate, korištenje treninga i otkazivanje različiti su događaji.",
+      "Aplikacija prati pakete i treninge, ne naplaćuje rate automatski; koristite odvojenu evidenciju."
+    ],
+    "faq": [
+      [
+        "Mijenja li djelomična uplata broj treninga?",
+        "Ne, u dogovorenom paketu od deset treninga uplate i treninge vodite zasebno."
+      ],
+      [
+        "Što s preplatom?",
+        "Provjerite dogovor. Kalkulator preplatu pokazuje zasebno; nemojte je automatski pretvoriti u treninge."
+      ]
+    ]
+  },
+  {
+    "locale": "hr",
+    "slug": "track-trial-sessions",
+    "title": "Kako evidentirati besplatni probni trening bez prihoda",
+    "desc": "Bilježite besplatni probni trening odvojeno od prodaje paketa i uplata.",
+    "intro": "Uvodni trening koristan je dio povijesti klijenta, ali nije plaćeni trening ni prodaja.",
+    "example": "U utorak klijent odradi besplatnih 30 minuta, a u četvrtak prihvati plaćeni paket od osam treninga. Vodite odvojene zapise.",
+    "steps": [
+      "Odaberite potencijalnog klijenta i zakažite probni trening.",
+      "Nakon susreta zabilježite stvarni ishod uz cijenu nula.",
+      "Sačuvajte prisustvo u povijesti bez trošenja nepovezanog plaćenog paketa.",
+      "Izradite plaćeni paket tek nakon prihvaćanja ponude i zabilježite stvarno primljenu uplatu."
+    ],
+    "cautions": [
+      "Dolazak na probni trening nije dokaz prodaje.",
+      "Nemojte besplatni dolazak pretvoriti u plaćeni samo radi većeg prihoda.",
+      "Provjerite pripada li termin postojećem paketu."
+    ],
+    "faq": [
+      [
+        "Može li probni trening ostati u povijesti?",
+        "Da, odvojeno od prihoda."
+      ],
+      [
+        "Trebam li napraviti paket prije pristanka?",
+        "Ne, tek nakon prihvaćanja ponude."
+      ]
+    ]
+  },
+  {
+    "locale": "hr",
+    "slug": "log-a-completed-session",
+    "title": "Kako naknadno evidentirati zaboravljeni odrađeni trening",
+    "desc": "Zabilježite stvarni trening s datumom i pravilnim paketom samo jednom.",
+    "intro": "Ako jučerašnji trening nije u kalendaru, zabilježite ga kao odrađenog umjesto budućeg termina. Najprije provjerite povijest.",
+    "example": "Klijent ima osam treninga. Jučer u 18 sati odradili ste trening bez zapisa. Ako u povijesti nema odgovarajućeg zapisa, evidentirajte ga jednom; ostaje sedam.",
+    "steps": [
+      "Provjerite dan i povijest odrađenih treninga i nedolazaka.",
+      "Odaberite klijenta, stvarni datum i vrijeme te odgovarajući paket.",
+      "Zabilježite odrađeni trening i provjerite je li potrošen jedan trening.",
+      "Provjerite povijest i saldo; ako odmah uočite pogrešku, koristite kratkotrajnu mogućnost poništavanja radnje."
+    ],
+    "cautions": [
+      "Nemojte isti trening zapisati dvaput.",
+      "Ne dodajte treninge koji se nisu održali.",
+      "Ako nedolazak prema postojećem pravilu troši trening, nemojte dodati duplikat odrađenog treninga."
+    ],
+    "faq": [
+      [
+        "Mogu li upisati trening bez rezervacije?",
+        "Da, nakon provjere povijesti upišite stvarni datum i odrađeni trening."
+      ],
+      [
+        "Troši li se trening iz paketa?",
+        "Da, jedan iz odgovarajućeg paketa; provjerite saldo."
+      ]
+    ]
+  },
+  {
+    "locale": "hr",
+    "slug": "monthly-client-session-summary",
+    "title": "Kako pripremiti mjesečni pregled treninga klijenta",
+    "desc": "Provjerite odrađene treninge i preostali paket prije dijeljenja.",
+    "intro": "Pregled pokazuje kad je klijent trenirao, koliko je treninga potrošio i koliko je preostalo. Nije račun niti popis svih rezervacija.",
+    "example": "U ožujku klijent ima osam termina: šest odrađenih, jedan otkazan i jedan nedolazak. Provjerite pravilo nedolaska prije objašnjenja salda.",
+    "steps": [
+      "Otvorite povijest klijenta i odaberite mjesec.",
+      "Odvojite odrađene treninge od otkazivanja i nedolazaka.",
+      "Provjerite preostale treninge i zasebne evidencije uplata.",
+      "Koristite dijeljenje mjesečnog kalendara te provjerite mjesec i primatelja."
+    ],
+    "cautions": [
+      "Buduće ili otkazane termine ne računajte kao odrađene.",
+      "Sažetak nije račun ni potvrda plaćanja.",
+      "Ne dijelite podatke drugih klijenata."
+    ],
+    "faq": [
+      [
+        "Je li pregled jednak broju rezervacija?",
+        "Ne, razlikujte statuse."
+      ],
+      [
+        "Zamjenjuje li potvrdu uplate?",
+        "Ne, čuvajte odvojene potvrde."
+      ]
+    ]
+  },
+  {
+    "locale": "hr",
+    "slug": "group-session-booking",
+    "title": "Kako rezervirati trening za više klijenata u istom terminu",
+    "desc": "Vodite zasebne klijente, pakete i dolaske unutar zajedničkog vremena.",
+    "intro": "Mala grupa nema zajednički saldo; svaki klijent ima vlastitu povijest.",
+    "example": "U 7 sati dolaze tri klijenta svaki s aktivnim paketom. Svaki ima zaseban zapis i preostale treninge. Za besplatni grupni probni trening vrijedi isti tip za sve.",
+    "steps": [
+      "Izradite rezervaciju i odaberite očekivane sudionike.",
+      "Za plaćenu rezervaciju svaki mora imati aktivan paket s treningom. Aplikacija odabire aktivni paket svakoga; probni tip vrijedi za cijeli odabir.",
+      "Zabilježite stvarni dolazak svakog klijenta.",
+      "Provjerite njihove preostale treninge zasebno."
+    ],
+    "cautions": [
+      "Zajedničko vrijeme ne znači zajednički paket.",
+      "Ne označavajte odsutne kao prisutne.",
+      "Aplikacijom upravlja trener; nije platforma za samostalno rezerviranje klijenata."
+    ],
+    "faq": [
+      [
+        "Treba li jedan zajednički paket?",
+        "Ne, svaki ima svoj paket."
+      ],
+      [
+        "Mogu li kombinirati plaćene i probne u istom odabiru?",
+        "Odabir više klijenata koristi jedan tip rezervacije; razdvojite ih prema potrebi."
+      ]
+    ]
+  },
+  {
+    "locale": "hr",
+    "slug": "export-session-and-payment-records",
+    "title": "Kako izvesti evidenciju treninga i prodaju paketa",
+    "desc": "Izvezite dva CSV izvješća iz poslovnog prikaza i zasebno provjerite stvarne uplate.",
+    "intro": "Prodaja paketa i odrađeni treninzi odgovaraju na različita pitanja i mogu biti na različite datume.",
+    "example": "U travnju trener prima 400 € za paket dogovoren 30. ožujka i odrađuje šest treninga iz prijašnjih paketa. Uplate i treninzi imaju različito vrijeme.",
+    "steps": [
+      "Otvorite poslovni prikaz i odaberite jednako razdoblje za oba izvješća.",
+      "Izvezite prodaju paketa i usporedite datume, klijente, pakete, broj treninga i cijene s evidencijom uplata.",
+      "Izvezite zapise treninga i provjerite datume i statuse odrađenih treninga i nedolazaka.",
+      "Otvorite CSV lokalno te pri usklađivanju i dijeljenju zaštitite podatke klijenata."
+    ],
+    "cautions": [
+      "Rezervacije, potrošeni treninzi i primljeni novac nisu isto.",
+      "Provjerite raspon datuma.",
+      "Izvoz nije internetska naplata, automatska porezna prijava ni izrada računa."
+    ],
+    "faq": [
+      [
+        "Zašto se izvješća razlikuju?",
+        "Prodaja, uplata i trening mogu biti različitih dana."
+      ],
+      [
+        "Što provjeriti prije dijeljenja?",
+        "Uklonite nepotrebna imena, datume i podatke o uplatama."
+      ]
+    ]
+  }
+]

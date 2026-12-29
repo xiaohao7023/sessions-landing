@@ -1,0 +1,170 @@
+[
+  {
+    "locale": "id",
+    "slug": "record-partial-package-payments",
+    "title": "Cara mencatat pembayaran bertahap untuk paket sesi",
+    "desc": "Pisahkan harga total paket, pembayaran yang benar-benar diterima, sisa tagihan, dan jumlah sesi tersisa.",
+    "intro": "Sisa tagihan tidak sama dengan sisa sesi. Gunakan catatan keuangan pribadi di luar aplikasi dan lacak sesi dengan benar.",
+    "example": "Paket 10 sesi disepakati Rp600.000. Klien membayar Rp400.000 dan menyelesaikan tiga sesi. Masih ada tujuh sesi serta Rp200.000 yang belum dibayar.",
+    "steps": [
+      "Catat harga total dan jumlah sesi yang disepakati.",
+      "Catat setiap uang yang diterima dalam buku pembayaran terpisah.",
+      "Tandai sesi yang benar-benar selesai di Client Session Tracker.",
+      "Saat Rp200.000 diterima, perbarui catatan uang tanpa mengubah sisa sesi."
+    ],
+    "cautions": [
+      "Jangan menandai janji pembayaran sebagai penerimaan uang.",
+      "Aplikasi tidak menagih cicilan atau memproses pembayaran otomatis."
+    ],
+    "faq": [
+      [
+        "Apakah cicilan mengubah sisa sesi?",
+        "Tidak; catatan uang dan sesi terpisah."
+      ],
+      [
+        "Bagaimana jika klien membayar lebih?",
+        "Periksa perjanjian dan catat kelebihan terpisah, jangan otomatis menambah sesi."
+      ]
+    ]
+  },
+  {
+    "locale": "id",
+    "slug": "track-trial-sessions",
+    "title": "Cara mencatat sesi percobaan gratis tanpa menghitung pendapatan",
+    "desc": "Simpan riwayat sesi pengenalan yang gratis tanpa memasukkannya sebagai penjualan atau sesi paket berbayar.",
+    "intro": "Sesi gratis yang berlangsung adalah aktivitas nyata, tetapi bukan pendapatan.",
+    "example": "Klien mengikuti sesi percobaan 30 menit pada Selasa dengan biaya Rp0, lalu menyetujui paket delapan sesi pada Kamis. Simpan dua catatan terpisah.",
+    "steps": [
+      "Pilih klien, tanggal, dan jam.",
+      "Pilih opsi sesi percobaan gratis secara jelas.",
+      "Catat hasil yang benar-benar terjadi.",
+      "Buat paket berbayar setelah klien setuju."
+    ],
+    "cautions": [
+      "Jangan membuat kredit sesi berbayar palsu.",
+      "Kehadiran tidak sama dengan pembayaran."
+    ],
+    "faq": [
+      [
+        "Apakah sesi percobaan mengurangi paket berbayar?",
+        "Tidak jika dicatat sebagai percobaan gratis."
+      ],
+      [
+        "Bagaimana jika klien membeli nanti?",
+        "Buat paket baru terpisah dan simpan riwayat percobaan."
+      ]
+    ]
+  },
+  {
+    "locale": "id",
+    "slug": "log-a-completed-session",
+    "title": "Cara mencatat sesi yang sudah selesai tetapi terlupa",
+    "desc": "Catat sesi yang benar-benar berlangsung dengan tanggal dan paket yang benar, tanpa memotong kredit dua kali.",
+    "intro": "Periksa terlebih dahulu riwayat klien agar tidak menduplikasi sesi.",
+    "example": "Klien dengan delapan sesi berlatih kemarin pukul 18.00. Catatan belum ada; setelah dicatat sekali, tersisa tujuh sesi.",
+    "steps": [
+      "Periksa riwayat pada hari terkait.",
+      "Pilih klien, waktu sebenarnya, dan paket.",
+      "Pilih catat sebagai selesai, bukan pemesanan baru.",
+      "Periksa sisa sesi; jika keliru, gunakan batalkan dalam waktu singkat saat tersedia."
+    ],
+    "cautions": [
+      "Jangan mencatat sesi yang sama dua kali.",
+      "Jangan menandai sesi batal atau tidak terjadi sebagai selesai."
+    ],
+    "faq": [
+      [
+        "Bisa mencatat sesi yang tidak dijadwalkan?",
+        "Bisa setelah memastikan belum ada catatan."
+      ],
+      [
+        "Berapa kredit terpakai?",
+        "Satu sesi paket yang selesai memakai satu kredit."
+      ]
+    ]
+  },
+  {
+    "locale": "id",
+    "slug": "monthly-client-session-summary",
+    "title": "Cara meninjau dan membagikan ringkasan sesi bulanan klien",
+    "desc": "Periksa sesi selesai di kalender bulanan dan sisa paket, bukan seluruh pemesanan.",
+    "intro": "Ringkasan bulanan membantu menjelaskan sesi yang berlangsung dan jumlah sesi tersisa, bukan faktur.",
+    "example": "Pada Maret ada delapan pemesanan: enam selesai, satu batal, satu tidak hadir. Periksa setiap status dan aturan ketidakhadiran yang disepakati.",
+    "steps": [
+      "Buka detail klien dan pilih bulan.",
+      "Cocokkan sesi selesai dengan kehadiran sebenarnya.",
+      "Periksa kredit paket dan pembayaran terpisah.",
+      "Bagikan kalender bulanan setelah memeriksa bulan dan penerima."
+    ],
+    "cautions": [
+      "Jangan menghitung sesi masa depan atau batal sebagai selesai.",
+      "Jangan membagikan data klien lain."
+    ],
+    "faq": [
+      [
+        "Apakah jumlah pemesanan sama dengan latihan selesai?",
+        "Tidak; bedakan status sebenarnya."
+      ],
+      [
+        "Apakah ringkasan adalah bukti pembayaran?",
+        "Tidak, simpan bukti pembayaran terpisah."
+      ]
+    ]
+  },
+  {
+    "locale": "id",
+    "slug": "group-session-booking",
+    "title": "Cara menjadwalkan beberapa klien pada waktu yang sama",
+    "desc": "Gunakan waktu latihan bersama dengan paket, kehadiran, dan kredit masing-masing yang terpisah.",
+    "intro": "Kelompok kecil berbagi waktu, bukan saldo sesi.",
+    "example": "Tiga klien berlatih pukul tujuh pagi dan masing-masing mempunyai paket aktif. Setelah latihan, periksa tiga catatan individu.",
+    "steps": [
+      "Buat pemesanan baru dan pilih beberapa klien.",
+      "Untuk sesi berbayar, pastikan setiap klien mempunyai paket dengan kredit aktif.",
+      "Simpan dan periksa pemesanan individu.",
+      "Setelah latihan, catat status kehadiran sebenarnya masing-masing."
+    ],
+    "cautions": [
+      "Opsi percobaan gratis berlaku untuk seluruh pilihan kelompok; jangan mencampur percobaan dan berbayar dalam pilihan yang sama.",
+      "Pemesanan berulang otomatis tidak tersedia untuk pilihan banyak klien."
+    ],
+    "faq": [
+      [
+        "Apakah kredit paket dipakai bersama?",
+        "Tidak, setiap klien mempunyai paket sendiri."
+      ],
+      [
+        "Bagaimana dengan peserta percobaan gratis?",
+        "Catat percobaan secara terpisah jika alur pemesanan memungkinkan."
+      ]
+    ]
+  },
+  {
+    "locale": "id",
+    "slug": "export-session-and-payment-records",
+    "title": "Cara mengekspor penjualan paket dan catatan sesi ke CSV",
+    "desc": "Gunakan dua laporan pada bagian Business dan cocokkan dengan bukti penerimaan uang pribadi.",
+    "intro": "Pembayaran dan sesi yang diberikan dapat terjadi pada periode yang berbeda.",
+    "example": "Pada April Anda menerima Rp400.000 untuk paket lama dan menyelesaikan enam sesi paket lain. Keduanya berbeda.",
+    "steps": [
+      "Buka Business dan pilih rentang tanggal.",
+      "Ekspor penjualan paket dan periksa baris pembayaran yang tersedia.",
+      "Ekspor catatan sesi terpakai dan periksa status.",
+      "Cocokkan CSV dengan catatan pembayaran sendiri dan simpan secara privat."
+    ],
+    "cautions": [
+      "Ekspor bukan bukti bank atau dokumen pajak.",
+      "CSV mungkin mencantumkan nama klien."
+    ],
+    "faq": [
+      [
+        "Mengapa total laporan berbeda?",
+        "Pembayaran dan latihan bisa terjadi pada tanggal berbeda."
+      ],
+      [
+        "Apakah aplikasi menagih pembayaran atau membuat faktur otomatis?",
+        "Tidak, gunakan proses pembayaran dan pembukuan Anda sendiri."
+      ]
+    ]
+  }
+]

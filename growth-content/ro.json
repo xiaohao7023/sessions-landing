@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "ro",
+    "slug": "record-partial-package-payments",
+    "title": "Cum urmărești plățile parțiale pentru un pachet de ședințe",
+    "desc": "Separă prețul convenit, încasările, suma restantă și ședințele disponibile.",
+    "intro": "Un client poate avea ședințe rămase chiar dacă nu a achitat integral. Registrul plăților indică banii primiți, iar pachetul indică ședințele disponibile.",
+    "example": "Zece ședințe a 60 lei costă 600 lei. Clientul plătește 400 lei și participă la trei. Rămân șapte ședințe și 200 lei de încasat. Ultima plată nu schimbă numărul ședințelor.",
+    "steps": [
+      "Notează prețul și numărul convenit și creează pachetul în aplicație.",
+      "În registrul separat notează cei 400 lei primiți și data; verifică restanța cu calculatorul site-ului.",
+      "Înregistrează ședințele efectuate independent de plăți.",
+      "Când sosesc ceilalți 200 lei, completează registrul și verifică soldul înainte de distribuire."
+    ],
+    "cautions": [
+      "Nu marca plata convenită ca încasată înainte de primire.",
+      "Întârzierea plății, consumarea unei ședințe și anularea sunt evenimente distincte.",
+      "Aplicația urmărește pachete și ședințe, nu încasează rate automat; folosește registrul separat."
+    ],
+    "faq": [
+      [
+        "Plata parțială modifică ședințele rămase?",
+        "Nu, pentru pachetul convenit de zece ședințe evidențele sunt separate."
+      ],
+      [
+        "Ce fac la supraplată?",
+        "Verifică acordul. Calculatorul afișează surplusul separat; nu îl transforma automat în ședințe."
+      ]
+    ]
+  },
+  {
+    "locale": "ro",
+    "slug": "track-trial-sessions",
+    "title": "Cum înregistrezi ședințe de probă gratuite fără venituri",
+    "desc": "Păstrează vizita gratuită separat de vânzarea pachetelor.",
+    "intro": "O ședință introductivă are valoare în istoricul clientului, dar nu constituie o vânzare plătită.",
+    "example": "Marți clientul participă gratuit 30 de minute; joi acceptă opt ședințe plătite. Înregistrează-le separat.",
+    "steps": [
+      "Selectează potențialul client și programează o probă.",
+      "Înregistrează rezultatul efectiv după vizită, cu cost zero.",
+      "Păstrează participarea în istoric fără consum dintr-un pachet plătit fără legătură.",
+      "Creează pachetul numai după acceptarea ofertei și înregistrează plata primită efectiv."
+    ],
+    "cautions": [
+      "Participarea la probă nu dovedește o vânzare.",
+      "Nu transforma vizita gratuită în ședință plătită pentru venituri.",
+      "Verifică dacă vizita aparține deja unui pachet."
+    ],
+    "faq": [
+      [
+        "Proba poate rămâne în istoric?",
+        "Da, separat de venituri."
+      ],
+      [
+        "Creez pachetul înainte de acord?",
+        "Nu, doar după acceptare."
+      ]
+    ]
+  },
+  {
+    "locale": "ro",
+    "slug": "log-a-completed-session",
+    "title": "Cum înregistrezi ulterior o ședință efectuată pe care ai uitat-o",
+    "desc": "Adaugă ședința reală la data și pachetul corect o singură dată.",
+    "intro": "Dacă antrenamentul de ieri nu este în calendar, înregistrează-l ca efectuat, nu ca programare viitoare. Verifică întâi istoricul.",
+    "example": "Clientul are opt ședințe. Ieri la ora 18 s-a antrenat fără înregistrare. Dacă istoricul nu conține ședința, adaug-o o singură dată; rămân șapte.",
+    "steps": [
+      "Verifică ziua și istoricul inclusiv ședințele efectuate și absențele.",
+      "Selectează clientul, data și ora reale și pachetul corect.",
+      "Înregistrează ședința efectuată și verifică scăderea unei ședințe.",
+      "Verifică istoricul și soldul; dacă observi imediat o greșeală, folosește opțiunea temporară de anulare a acțiunii."
+    ],
+    "cautions": [
+      "Nu înregistra aceeași ședință de două ori.",
+      "Nu adăuga ședințe care nu au avut loc.",
+      "Dacă absența a consumat deja o ședință conform regulii, nu adăuga o finalizare duplicată."
+    ],
+    "faq": [
+      [
+        "Pot înregistra fără programare?",
+        "Da, după verificarea istoricului folosește data reală și înregistrarea ședinței efectuate."
+      ],
+      [
+        "Se consumă o ședință?",
+        "Da, din pachetul corect; verifică soldul."
+      ]
+    ]
+  },
+  {
+    "locale": "ro",
+    "slug": "monthly-client-session-summary",
+    "title": "Cum pregătești un rezumat lunar al ședințelor clientului",
+    "desc": "Verifică ședințele efectuate și pachetul rămas înainte de distribuire.",
+    "intro": "Rezumatul arată când s-a antrenat clientul, câte ședințe au fost consumate și ce rămâne. Nu este factură sau listă a tuturor programărilor.",
+    "example": "În martie clientul are opt programări: șase efectuate, una anulată și o absență. Verifică regula absenței înainte de explicarea soldului.",
+    "steps": [
+      "Deschide istoricul clientului și alege luna.",
+      "Separă ședințele efectuate de anulări și absențe.",
+      "Verifică soldul pachetului și evidența separată a plăților.",
+      "Folosește distribuirea calendarului lunar și verifică luna și destinatarul."
+    ],
+    "cautions": [
+      "Nu considera programările viitoare sau anulate ca efectuate.",
+      "Rezumatul nu este factură sau chitanță.",
+      "Nu distribui datele altor clienți."
+    ],
+    "faq": [
+      [
+        "Rezumatul este numărul programărilor?",
+        "Nu, separă stările reale."
+      ],
+      [
+        "Poate înlocui chitanța?",
+        "Nu, păstrează documentele plăților separat."
+      ]
+    ]
+  },
+  {
+    "locale": "ro",
+    "slug": "group-session-booking",
+    "title": "Cum programezi mai mulți clienți la aceeași oră",
+    "desc": "Menține clienții, pachetele și prezențele separate pentru o oră comună.",
+    "intro": "O grupă mică nu înseamnă un sold comun. Fiecare client are propriul istoric.",
+    "example": "La ora 7 vin trei clienți cu pachete active. Fiecare are propria înregistrare și sold. Pentru o probă gratuită de grup, tipul de probă se aplică tuturor.",
+    "steps": [
+      "Creează programarea și selectează participanții așteptați.",
+      "Pentru programarea plătită fiecare are nevoie de pachet activ cu ședințe. Aplicația selectează pachetul activ al fiecăruia; opțiunea de probă se aplică selecției întregi.",
+      "Înregistrează prezența reală pentru fiecare participant.",
+      "Verifică soldurile individuale."
+    ],
+    "cautions": [
+      "Ora comună nu înseamnă pachet comun.",
+      "Nu marca automat absenții drept prezenți.",
+      "Aplicația este gestionată de antrenor, nu este o platformă de rezervări individuale autonome."
+    ],
+    "faq": [
+      [
+        "Trebuie un pachet comun?",
+        "Nu, fiecare are propriul pachet."
+      ],
+      [
+        "Pot amesteca probe și ședințe plătite?",
+        "Selecția multiplă folosește un singur tip de programare; separă-le când este cazul."
+      ]
+    ]
+  },
+  {
+    "locale": "ro",
+    "slug": "export-session-and-payment-records",
+    "title": "Cum exporți istoricul ședințelor și vânzările de pachete",
+    "desc": "Exportă două rapoarte CSV din zona de activitate și verifică încasările separat.",
+    "intro": "Vânzările de pachete și ședințele efectuate răspund unor întrebări diferite și pot avea date diferite.",
+    "example": "În aprilie antrenorul primește 400 lei pentru pachetul convenit pe 30 martie și efectuează șase ședințe din pachete anterioare. Încasările și ședințele au momente diferite.",
+    "steps": [
+      "Deschide zona de activitate și selectează aceeași perioadă pentru cele două rapoarte.",
+      "Exportă vânzările de pachete; verifică data, clientul, pachetul, numărul și prețurile față de registrul de plăți.",
+      "Exportă înregistrările ședințelor și verifică datele și stările ședințelor efectuate și absențele.",
+      "Deschide fișierele CSV local și protejează informațiile clienților la reconciliere și distribuire."
+    ],
+    "cautions": [
+      "Nu trata programările, consumul și încasările ca valori identice.",
+      "Verifică intervalul datelor.",
+      "Exportul nu este procesare de plăți online, declarație fiscală automată sau generator de facturi."
+    ],
+    "faq": [
+      [
+        "De ce diferă rapoartele?",
+        "Vânzarea, plata și antrenamentul pot avea date diferite."
+      ],
+      [
+        "Ce verific înainte de distribuire?",
+        "Elimină numele, datele și informațiile de plată inutile."
+      ]
+    ]
+  }
+]

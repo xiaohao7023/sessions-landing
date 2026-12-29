@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "pl",
+    "slug": "record-partial-package-payments",
+    "title": "Jak rozliczać częściowe wpłaty za pakiet treningów",
+    "desc": "Oddziel umówioną cenę, wpłaty, należność i pozostałe treningi.",
+    "intro": "Klient może nadal mieć treningi w pakiecie, mimo że nie zapłacił całej kwoty. Ewidencja wpłat pokazuje otrzymane pieniądze, a pakiet liczbę pozostałych treningów.",
+    "example": "Pakiet 10 treningów po 60 zł kosztuje 600 zł. Klient wpłaca 400 zł i odbywa trzy treningi. Pozostaje siedem treningów i 200 zł do zapłaty. Ostatnia wpłata nie zmieni liczby treningów.",
+    "steps": [
+      "Zapisz uzgodnioną cenę i liczbę treningów, utwórz odpowiedni pakiet w aplikacji.",
+      "W osobnej ewidencji zanotuj faktyczne 400 zł wraz z datą i sprawdź należność kalkulatorem na stronie.",
+      "Zapisuj odbyte treningi w pakiecie niezależnie od wpłat.",
+      "Po otrzymaniu 200 zł uzupełnij ewidencję i sprawdź saldo przed wysłaniem zestawienia."
+    ],
+    "cautions": [
+      "Nie zaznaczaj należności jako otrzymanej przed wpłatą.",
+      "Opóźnienie płatności, wykorzystanie treningu i anulowanie to osobne zdarzenia.",
+      "Aplikacja zarządza pakietami i treningami, nie automatycznym pobieraniem rat; używaj oddzielnej ewidencji."
+    ],
+    "faq": [
+      [
+        "Czy częściowa wpłata zmienia saldo treningów?",
+        "Nie, przy uzgodnionym pakiecie dziesięciu treningów ewidencjonuj je niezależnie."
+      ],
+      [
+        "Co przy nadpłacie?",
+        "Sprawdź umowę; kalkulator wyświetla nadpłatę osobno, nie zamieniaj jej automatycznie w treningi."
+      ]
+    ]
+  },
+  {
+    "locale": "pl",
+    "slug": "track-trial-sessions",
+    "title": "Jak zapisać darmowy trening próbny bez wykazywania przychodu",
+    "desc": "Zapisz bezpłatną wizytę oddzielnie od sprzedaży pakietów.",
+    "intro": "Trening próbny jest wartościową częścią historii klienta, lecz nie jest płatnym treningiem ani sprzedażą.",
+    "example": "We wtorek klient odbywa bezpłatne 30 minut. W czwartek akceptuje pakiet ośmiu płatnych treningów. Zapisz próbę i pakiet osobno.",
+    "steps": [
+      "Wybierz potencjalnego klienta i zaplanuj trening próbny.",
+      "Po wizycie zapisz wynik bez naliczania opłaty.",
+      "Pozostaw wizytę w historii, bez zużywania niezwiązanego z nią pakietu.",
+      "Utwórz pakiet dopiero po akceptacji oferty i odnotuj rzeczywistą wpłatę."
+    ],
+    "cautions": [
+      "Obecność na próbie nie dowodzi sprzedaży.",
+      "Nie zamieniaj bezpłatnej wizyty na płatną tylko dla przychodu.",
+      "Sprawdź, czy wizyta nie należy do już posiadanego pakietu."
+    ],
+    "faq": [
+      [
+        "Czy próba pozostaje w historii?",
+        "Tak, osobno od przychodów."
+      ],
+      [
+        "Czy tworzyć pakiet przed zgodą?",
+        "Nie, dopiero po zaakceptowaniu oferty."
+      ]
+    ]
+  },
+  {
+    "locale": "pl",
+    "slug": "log-a-completed-session",
+    "title": "Jak uzupełnić zapomniany odbyty trening",
+    "desc": "Zapisz rzeczywisty trening z prawidłową datą i pakietem bez duplikatów.",
+    "intro": "Jeśli wczorajszy trening nie trafił do kalendarza, zapisz go jako odbyty, a nie nową przyszłą rezerwację. Najpierw sprawdź historię.",
+    "example": "Klient ma osiem treningów. Wczoraj o 18 odbył trening bez zapisu. Jeżeli w historii brak odpowiedniej wizyty, zapisz ją raz. Pozostanie siedem.",
+    "steps": [
+      "Sprawdź dzień oraz historię odbytych treningów i nieobecności.",
+      "Wybierz klienta, rzeczywistą datę, godzinę i właściwy pakiet.",
+      "Zapisz ukończony trening i sprawdź odjęcie jednego treningu.",
+      "Sprawdź historię i saldo; natychmiast zauważony błąd cofnij dostępną krótkotrwałą funkcją cofania."
+    ],
+    "cautions": [
+      "Nie zapisuj tego samego treningu podwójnie.",
+      "Nie dodawaj nieodbytych treningów wstecz.",
+      "Jeśli nieobecność zużyła trening zgodnie z zasadami, nie dodawaj odrębnego ukończenia."
+    ],
+    "faq": [
+      [
+        "Można uzupełnić trening bez rezerwacji?",
+        "Tak, po sprawdzeniu historii zapisz rzeczywiście odbyty trening."
+      ],
+      [
+        "Czy zużyje trening z pakietu?",
+        "Tak, jeden, jeśli wybrano właściwy pakiet."
+      ]
+    ]
+  },
+  {
+    "locale": "pl",
+    "slug": "monthly-client-session-summary",
+    "title": "Jak przygotować miesięczne zestawienie treningów klienta",
+    "desc": "Sprawdź odbyte treningi i pozostałe wejścia przed udostępnieniem zestawienia.",
+    "intro": "Zestawienie pokazuje faktyczne treningi, wykorzystanie i saldo. Nie jest fakturą ani listą wszystkich rezerwacji.",
+    "example": "W marcu klient ma osiem rezerwacji: sześć odbytych, jedną anulowaną i jedną nieobecność. Sprawdź zasady nieobecności przed określeniem salda.",
+    "steps": [
+      "Otwórz historię klienta i wybierz miesiąc.",
+      "Rozróżnij ukończenia, anulowania i nieobecności.",
+      "Sprawdź aktualne saldo oraz niezależną ewidencję wpłat.",
+      "Użyj udostępniania kalendarza miesięcznego; sprawdź miesiąc i odbiorcę."
+    ],
+    "cautions": [
+      "Nie licz przyszłych ani anulowanych treningów jako odbytych.",
+      "Zestawienie nie jest fakturą ani dowodem zapłaty.",
+      "Nie udostępniaj danych innych klientów."
+    ],
+    "faq": [
+      [
+        "Czy zestawienie to liczba rezerwacji?",
+        "Nie, rozróżnia statusy."
+      ],
+      [
+        "Czy zastąpi pokwitowanie?",
+        "Nie, zachowaj osobne potwierdzenia wpłat."
+      ]
+    ]
+  },
+  {
+    "locale": "pl",
+    "slug": "group-session-booking",
+    "title": "Jak rezerwować trening dla kilku klientów jednocześnie",
+    "desc": "Zachowaj osobne rezerwacje, pakiety i obecność przy wspólnej godzinie.",
+    "intro": "Trening małej grupy nie oznacza wspólnego salda. Każdy klient ma własną historię.",
+    "example": "O 7 przychodzi troje klientów, każde z aktywnym pakietem. Każda wizyta ma osobny zapis i saldo. Bezpłatna próba grupowa ma jeden typ próby dla całej grupy.",
+    "steps": [
+      "Utwórz rezerwację i wybierz oczekiwanych uczestników.",
+      "W płatnej rezerwacji każdy potrzebuje aktywnego pakietu z treningami. Aplikacja wybiera aktywny pakiet każdego; próba dotyczy całego wyboru.",
+      "Zapisz faktyczną obecność każdego klienta.",
+      "Sprawdź oddzielnie każde saldo."
+    ],
+    "cautions": [
+      "Wspólna godzina nie oznacza wspólnego pakietu.",
+      "Nie oznaczaj nieobecnych automatycznie jako obecnych.",
+      "Aplikacja jest zarządzana przez trenera, nie jest platformą samodzielnych rezerwacji."
+    ],
+    "faq": [
+      [
+        "Czy potrzebny jest wspólny pakiet?",
+        "Nie, każdy ma własny."
+      ],
+      [
+        "Można mieszać próbę i płatny trening?",
+        "Nie w jednym wyborze wieloosobowym; rozdziel rezerwacje."
+      ]
+    ]
+  },
+  {
+    "locale": "pl",
+    "slug": "export-session-and-payment-records",
+    "title": "Jak eksportować historię treningów i sprzedaż pakietów",
+    "desc": "Wyeksportuj dwa raporty CSV z widoku biznesowego i uzgodnij rzeczywiste wpłaty osobno.",
+    "intro": "Sprzedaż pakietów i faktyczne treningi mają różne daty i służą różnym celom.",
+    "example": "W kwietniu trener otrzymuje 400 zł za pakiet z 30 marca i prowadzi sześć treningów z wcześniejszych pakietów. Wpłaty i treningi różnią się terminami.",
+    "steps": [
+      "Otwórz widok biznesowy i wybierz ten sam okres dla porównywanych raportów.",
+      "Wyeksportuj sprzedaż pakietów; sprawdź daty, klientów, pakiety, liczbę i ceny z ewidencją wpłat.",
+      "Wyeksportuj historię treningów i sprawdź statusy odbytych treningów i nieobecności.",
+      "Otwórz CSV lokalnie i chroń dane klientów przy uzgadnianiu oraz udostępnianiu."
+    ],
+    "cautions": [
+      "Nie utożsamiaj rezerwacji, wykorzystania i wpłat.",
+      "Sprawdź zakres dat.",
+      "Eksport nie obsługuje płatności online, automatycznych rozliczeń podatkowych ani fakturowania."
+    ],
+    "faq": [
+      [
+        "Dlaczego raporty są różne?",
+        "Sprzedaż, zapłata i trening mogą wystąpić w różnych terminach."
+      ],
+      [
+        "Co sprawdzić przed udostępnieniem?",
+        "Usuń zbędne nazwiska, daty i informacje o wpłatach."
+      ]
+    ]
+  }
+]

@@ -6,13 +6,13 @@ from urllib.parse import urlparse
 ROOT=Path(__file__).resolve().parent
 BASE="https://sessions.haoapps.tech"
 TAG="{http://www.sitemaps.org/schemas/sitemap/0.9}"
-baseline=sys.argv[1] if len(sys.argv)>1 else "31183053422540462c6f4bdd54daf906a9df758a"
+baseline=sys.argv[1] if len(sys.argv)>1 else "400b04edd3828d486ab7335e223cc3109bca4afe"
 def urls(raw):
     out=[x.find(TAG+"loc").text for x in ET.fromstring(raw)]
     assert len(out)==len(set(out)),"duplicate sitemap URL"
     return set(out)
 def path_for(u): return ROOT/u.removeprefix(BASE).strip("/")/"index.html"
-def gitshow(path):return subprocess.check_output(["git","show",baseline+":"+path],cwd=ROOT)
+def gitshow(path):return subprocess.check_output(["git","show",baseline+":"+path],cwd=ROOT,stderr=subprocess.DEVNULL)
 old=urls(gitshow("sitemap.xml"))
 current=urls((ROOT/"sitemap.xml").read_bytes())
 assert old<=current,old-current

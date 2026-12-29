@@ -355,5 +355,305 @@
     ],
     "more": "/features/no-client-app/",
     "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Cómo decidir cuántas clases ofrecer en un paquete",
+    "desc": "Elige la cantidad de créditos según frecuencia y disponibilidad.",
+    "intro": "El tamaño de un paquete depende de las citas que el cliente pueda realizar y de tu capacidad para atenderle.",
+    "example": "Con dos sesiones semanales, ocho créditos pueden cubrir cuatro semanas. Con una por semana, ocho semanas.",
+    "steps": [
+      "Acuerda una frecuencia realista.",
+      "Calcula las sesiones del periodo previsto.",
+      "Confirma precio y condiciones con el cliente.",
+      "Registra los créditos acordados y revisa su uso."
+    ],
+    "cautions": [
+      "Es un ejemplo de planificación, no una recomendación de entrenamiento."
+    ],
+    "faq": [
+      [
+        "¿Siempre conviene vender diez sesiones?",
+        "No. Depende del acuerdo y la disponibilidad."
+      ],
+      [
+        "¿Puedo registrar paquetes de distintas cantidades?",
+        "Sí. Registra la cantidad acordada de cada cliente."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Cómo calcular el precio de una sesión dentro de un paquete",
+    "desc": "Calcula el precio por clase con tus propios importes.",
+    "intro": "El precio total puede dificultar una comparación. Divide el importe acordado por las sesiones que incluye.",
+    "example": "Un paquete de ocho sesiones cuesta 400 unidades de tu moneda. Son 50 por sesión antes de gastos.",
+    "steps": [
+      "Anota el importe total y el número de sesiones.",
+      "Divide el precio por la cantidad.",
+      "Compáralo con tus costes y precio de sesión suelta.",
+      "Registra el paquete y distingue su importe de los créditos restantes."
+    ],
+    "cautions": [
+      "Los importes son ejemplos, no precios recomendados ni asesoramiento fiscal."
+    ],
+    "faq": [
+      [
+        "¿El cálculo corresponde al beneficio?",
+        "No. También hay costes que considerar."
+      ],
+      [
+        "¿La aplicación cobra al cliente?",
+        "No. Utiliza tu medio de pago habitual."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Cómo revisar los créditos antes de hablar de renovación",
+    "desc": "Detecta paquetes con pocas sesiones disponibles sin cobrar automáticamente.",
+    "intro": "Revisar el saldo con antelación permite comentar las próximas sesiones sin sorprender al cliente.",
+    "example": "Quedan dos sesiones de un paquete de diez. Comprueba las citas próximas antes de preguntar por la continuidad.",
+    "steps": [
+      "Consulta los paquetes con pocos créditos.",
+      "Revisa qué sesiones se realizaron realmente.",
+      "Pregunta al cliente si quiere continuar.",
+      "Crea otro paquete solo tras acordarlo, conservando el historial."
+    ],
+    "cautions": [
+      "Un saldo bajo no autoriza cobros ni renovaciones automáticas."
+    ],
+    "faq": [
+      [
+        "¿La aplicación cobra la renovación?",
+        "No. Ayuda a revisar los créditos."
+      ],
+      [
+        "¿Se conserva el paquete anterior?",
+        "Sí. Conserva sus registros."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Cómo revisar la fecha de vencimiento de un paquete de clases",
+    "desc": "Distingue fecha acordada y créditos disponibles.",
+    "intro": "Un paquete puede llegar al final del periodo acordado con créditos sin usar. Revisa las condiciones antes de tomar una decisión.",
+    "example": "El paquete termina el 30 de junio con dos créditos. Comprueba el acuerdo y habla con el cliente.",
+    "steps": [
+      "Registra el inicio y la fecha final acordada, si existe.",
+      "Revisa ambos datos antes de reservar otra sesión.",
+      "Comenta cualquier cambio con el cliente.",
+      "Actualiza los datos acordados sin eliminar el historial."
+    ],
+    "cautions": [
+      "No supongas que vencer implica perder derechos o pagar una penalización; las reglas locales y acuerdos pueden variar."
+    ],
+    "faq": [
+      [
+        "¿Vencimiento equivale a cero créditos?",
+        "No. Son datos distintos."
+      ],
+      [
+        "¿La aplicación resuelve cuestiones legales?",
+        "No. Solo organiza registros."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Cómo registrar una clase de recuperación sin descontarla dos veces",
+    "desc": "Comprueba el estado de la cita original antes de registrar otra.",
+    "intro": "Cuando una clase cambia de fecha, el estado de la cita anterior debe quedar claro para no consumir el mismo crédito dos veces.",
+    "example": "Una cita del martes se cancela y el cliente asiste el jueves. Revisa la del martes antes de completar la del jueves.",
+    "steps": [
+      "Abre la cita original.",
+      "Registra el estado que corresponda a lo ocurrido y al acuerdo.",
+      "Reprograma o crea la recuperación en la fecha acordada.",
+      "Comprueba el historial y el saldo al finalizar."
+    ],
+    "cautions": [
+      "El estado de ausencia consume un crédito; úsalo solo cuando corresponda."
+    ],
+    "faq": [
+      [
+        "¿Una cita cancelada consume un crédito?",
+        "No, el estado cancelado no lo consume."
+      ],
+      [
+        "¿Cómo evito el doble registro?",
+        "Comprueba la cita inicial antes de registrar la nueva."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "Lista de revisión semanal para entrenadores independientes",
+    "desc": "Revisa calendario, créditos y registros de ventas en una rutina breve.",
+    "intro": "Una revisión frecuente ayuda a descubrir clases no registradas, saldos incorrectos y cambios de agenda.",
+    "example": "El viernes encuentras cuatro sesiones completadas, una que todavía figura como reservada y dos paquetes con pocos créditos.",
+    "steps": [
+      "Revisa el estado de las citas de la semana.",
+      "Registra sesiones olvidadas solo si no figuran en el historial.",
+      "Comprueba paquetes activos y créditos restantes.",
+      "Revisa por separado próximas citas y ventas registradas."
+    ],
+    "cautions": [
+      "La lista no sustituye una conciliación bancaria ni controles fiscales."
+    ],
+    "faq": [
+      [
+        "¿Cada cuánto debo hacer esta revisión?",
+        "Elige una rutina que se ajuste a tu trabajo."
+      ],
+      [
+        "¿Una reserva futura es un servicio ya entregado?",
+        "No. Revisa el estado real."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Cómo pasar del control de sesiones en una hoja de cálculo a una aplicación",
+    "desc": "Verifica los saldos antes de comenzar con nuevos registros.",
+    "intro": "Empieza por los créditos comprobados con tus clientes; no inventes sesiones antiguas si falta información.",
+    "example": "La hoja indica doce sesiones compradas y cinco utilizadas. El saldo confirmado es siete.",
+    "steps": [
+      "Haz una copia de seguridad de la hoja.",
+      "Comprueba cliente, paquete y saldo de cada uno.",
+      "Introduce registros fiables y conserva el historial anterior cuando sea necesario.",
+      "Compara ambos registros durante la primera semana antes de dejar el doble seguimiento."
+    ],
+    "cautions": [
+      "No presupongas una importación automática de Excel; no subas archivos reales a servicios no verificados."
+    ],
+    "faq": [
+      [
+        "¿Puedo borrar la hoja inmediatamente?",
+        "Conserva una copia hasta confirmar los nuevos registros."
+      ],
+      [
+        "¿Debo recrear todas las sesiones anteriores?",
+        "Solo si es necesario y tienes información fiable."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Cómo confirmar citas de entrenamiento sin crear una web de reservas",
+    "desc": "Convierte una conversación en una cita organizada en tu calendario.",
+    "intro": "Puedes confirmar citas por tu canal habitual sin pedir al cliente que aprenda otro sistema.",
+    "example": "El cliente pide el martes a las 16:00. Comprueba disponibilidad, duración y paquete antes de reservar.",
+    "steps": [
+      "Revisa tu disponibilidad.",
+      "Acuerda fecha, hora, duración y servicio.",
+      "Añade la cita al calendario que gestionas.",
+      "Si cambia, actualiza el registro y confirma directamente."
+    ],
+    "cautions": [
+      "Este flujo no ofrece un portal de autorreserva para clientes."
+    ],
+    "faq": [
+      [
+        "¿El cliente elige por sí mismo las horas en línea?",
+        "No mediante este flujo."
+      ],
+      [
+        "¿Puedo seguir usando mensajes?",
+        "Sí; confirma la cita por tu canal habitual."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Diferencia entre citas del calendario y créditos consumidos",
+    "desc": "Evita contar todos los eventos como clases impartidas.",
+    "intro": "El calendario indica qué se planificó; el registro de créditos refleja qué ocurrió realmente.",
+    "example": "Cinco citas incluyen tres completadas, una futura y una cancelada. Solo los estados que consumen créditos deben modificar el saldo.",
+    "steps": [
+      "Mantén un registro identificable por cliente.",
+      "Comprueba el estado tras cada cita.",
+      "Vincula la sesión al paquete adecuado o a una prueba.",
+      "Compara el saldo con el historial, no con el número total de eventos."
+    ],
+    "cautions": [
+      "Evita contar dos veces una cita reprogramada; un evento no demuestra un pago."
+    ],
+    "faq": [
+      [
+        "¿Cada evento consume un crédito?",
+        "No. Depende del estado real."
+      ],
+      [
+        "¿El paquete es lo mismo que el calendario?",
+        "No. Registra los créditos acordados y disponibles."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Cómo comparar sesiones sueltas y paquetes prepagados",
+    "desc": "Elige una estructura de créditos según la frecuencia de las citas.",
+    "intro": "Una clase suelta puede servir a quien necesita una sesión puntual; un paquete facilita organizar varias citas.",
+    "example": "Una persona acuerda una clase; otra acuerda ocho encuentros. Registra lo que realmente se haya contratado.",
+    "steps": [
+      "Define si el acuerdo corresponde a una sesión suelta o a un número fijo de créditos.",
+      "Acuerda duración, alcance e importe.",
+      "Registra la sesión pagada o el paquete mediante el flujo adecuado.",
+      "Revisa estados y créditos consumidos."
+    ],
+    "cautions": [
+      "No prometas suscripciones, cobros recurrentes ni pagos automáticos desde la aplicación."
+    ],
+    "faq": [
+      [
+        "¿Un paquete siempre es una suscripción?",
+        "No. Es un número acordado de créditos."
+      ],
+      [
+        "¿Puedo registrar una sesión suelta pagada?",
+        "Sí, utiliza el flujo de sesión pagada o paquete correspondiente."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Prueba Client Session Tracker"
   }
 ]

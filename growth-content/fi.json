@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "fi",
+    "slug": "record-partial-package-payments",
+    "title": "Kuinka seurata valmennuspaketin osamaksuja",
+    "desc": "Pidä sovittu hinta, saadut maksut, maksamaton saldo ja jäljellä olevat harjoituskerrat erillään.",
+    "intro": "Asiakkaalla voi olla harjoituskertoja jäljellä, vaikka osa hinnasta olisi maksamatta. Maksukirjanpito kertoo saadun rahan; paketin saldo kertoo jäljellä olevan valmennuksen.",
+    "example": "Asiakas ostaa 10 kertaa hintaan 60 € eli yhteensä 600 €. Hän maksaa maanantaina 400 € ja käy kolmesti. Jäljellä on seitsemän kertaa ja 200 € maksamatta. Loppumaksu ei muuta harjoituskertojen saldoa.",
+    "steps": [
+      "Kirjaa sovittu hinta ja määrä omiin muistiinpanoihisi ja luo vastaava paketti sovelluksessa.",
+      "Kirjaa erilliseen maksuluetteloon tosiasiallisesti saadut 400 € päivämäärineen. Tarkista erotus sivun laskurilla.",
+      "Merkitse toteutuneet harjoitukset pakettiin ja tarkista saldo erillään maksuista.",
+      "Kun 200 € saapuu, lisää maksu luetteloon ja täsmäytä ennen yhteenvedon jakamista."
+    ],
+    "cautions": [
+      "Älä kirjaa sovittua maksua saaduksi ennen sen saapumista.",
+      "Maksuviive, harjoituskerta ja peruutus ovat eri tapahtumia.",
+      "Verkkolaskuri ja erillinen maksuluettelo tukevat osamaksuja; sovellus seuraa paketteja ja harjoituksia eikä peri maksuja automaattisesti."
+    ],
+    "faq": [
+      [
+        "Muuttuuko harjoituskertojen saldo osamaksusta?",
+        "Ei, sovittu kymmenen kerran paketti ja tosiasialliset maksut kirjataan erikseen."
+      ],
+      [
+        "Entä ylimaksu?",
+        "Tarkista sopimus. Laskuri näyttää ylimaksun erikseen; älä muuta sitä harjoituskerroiksi ilman sopimusta."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "track-trial-sessions",
+    "title": "Maksuttoman kokeilukerran kirjaaminen",
+    "desc": "Kirjaa maksuton tutustumiskerta erilleen pakettimyynnistä ja maksuista.",
+    "intro": "Tutustumiskerta on tärkeä osa asiakashistoriaa, mutta se ei ole maksettu valmennus tai myynti.",
+    "example": "Asiakas käy tiistaina 30 minuutin ilmaiskokeilussa. Torstaina hän hyväksyy kahdeksan kerran maksullisen paketin. Kirjaa kokeilu ja paketti erikseen.",
+    "steps": [
+      "Valitse potentiaalinen asiakas ja varaa kokeilukerta.",
+      "Kirjaa toteutunut lopputulos ja jätä hinnaksi nolla.",
+      "Säilytä osallistuminen historiassa käyttämättä erillisen maksullisen paketin käyntikertaa.",
+      "Luo maksullinen paketti vasta asiakkaan hyväksyttyä tarjouksen ja kirjaa vain todella saatu maksu."
+    ],
+    "cautions": [
+      "Kokeiluun osallistuminen ei tarkoita maksullista myyntiä.",
+      "Älä muuta kokeilua maksulliseksi tulon kasvattamiseksi.",
+      "Tarkista, kuuluuko käynti jo olemassa olevaan pakettiin."
+    ],
+    "faq": [
+      [
+        "Voinko säilyttää kokeilun historiassa?",
+        "Kyllä, erillään tuloista."
+      ],
+      [
+        "Luonko maksullisen paketin etukäteen?",
+        "Ei ennen kuin asiakas hyväksyy sen."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "log-a-completed-session",
+    "title": "Unohdetun toteutuneen harjoituskerran kirjaaminen",
+    "desc": "Lisää aidosti toteutunut käynti oikealle päivälle ja paketille vain kerran.",
+    "intro": "Jos eilinen valmennus jäi merkitsemättä kalenteriin, lisää se toteutuneena käyntinä. Tarkista ensin asiakkaan historia.",
+    "example": "Kahdeksan kerran paketin harjoitus toteutui eilen klo 18, mutta sitä ei kirjattu. Historiassa ei ole vastaavaa käyntiä. Kun kirjaat harjoituksen kerran, jäljelle jää seitsemän.",
+    "steps": [
+      "Avaa asiakkaan tiedot ja tarkista myös mahdolliset poissaolo- ja toteutuneet merkinnät.",
+      "Valitse asiakas, todellinen päivä ja kellonaika sekä oikea paketti.",
+      "Kirjaa toteutunut harjoitus ja varmista, että yksi kuuluva kerta vähennettiin.",
+      "Tarkista historia ja saldo. Jos huomasit virheen heti, käytä tarjolla olevaa lyhytaikaista kumoustoimintoa ja tarkista uudelleen."
+    ],
+    "cautions": [
+      "Älä kirjaa samaa käyntiä kahdesti.",
+      "Älä lisää toteutumattomia harjoituksia jälkikäteen.",
+      "Jos poissaolo kuluttaa käyntikerran sovitun säännön mukaan, älä kirjaa lisäksi toteutunutta käyntiä."
+    ],
+    "faq": [
+      [
+        "Voiko varaamattoman harjoituksen kirjata?",
+        "Kyllä: tarkista historia, valitse toteutuneen harjoituksen kirjaus ja todellinen päivä."
+      ],
+      [
+        "Kuluuko yksi käynti?",
+        "Pakettiin kuuluva toteutunut harjoitus kuluttaa yhden käynnin; tarkista paketti ja saldo."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "monthly-client-session-summary",
+    "title": "Kuukausittainen asiakaskohtainen harjoitusyhteenveto",
+    "desc": "Tarkista toteutuneet käynnit ja jäljellä oleva paketti ennen yhteenvedon jakamista.",
+    "intro": "Hyvä yhteenveto kertoo, milloin asiakas harjoitteli, montako käyntiä kului ja mitä jäi. Se ei ole lasku tai pelkkä varauslista.",
+    "example": "Maaliskuussa asiakas varasi kahdeksan kertaa: kuusi toteutui, yksi peruuntui ja yksi jäi saapumatta. Tarkista poissaolosääntö ennen saldon selittämistä.",
+    "steps": [
+      "Tarkista asiakkaan historia ja valittu kuukausi.",
+      "Erota toteutuneet harjoitukset, peruutukset ja poissaolot.",
+      "Tarkista paketin saldo ja erilliset maksutiedot.",
+      "Käytä kuukausikalenterin jakotoimintoa tarvittaessa ja tarkista vastaanottaja sekä kuukausi."
+    ],
+    "cautions": [
+      "Älä laske tulevia tai peruttuja varauksia toteutuneiksi.",
+      "Yhteenveto ei ole lasku tai verokuitti.",
+      "Älä jaa muiden asiakkaiden tietoja."
+    ],
+    "faq": [
+      [
+        "Onko yhteenveto sama kuin varausten määrä?",
+        "Ei, erottele toteutuneet ja muut tilat."
+      ],
+      [
+        "Käykö se maksukuitiksi?",
+        "Ei, pidä maksutositteet erikseen."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "group-session-booking",
+    "title": "Usean asiakkaan varaaminen samalle ajalle",
+    "desc": "Sama valmennusaika, mutta erilliset asiakkaat, paketit ja läsnäolot.",
+    "intro": "Pienryhmässä jokaisella asiakkaalla on oma historia ja käyntisaldo. Yhteinen valmennus ei tee niistä yhteistä pakettia.",
+    "example": "Kolme asiakasta saapuu klo 7, jokaisella oma aktiivinen paketti. Jokaisella on oma varaus ja toteutunut käynti. Jos kyse on ilmaisesta ryhmäkokeilusta, valitse kokeilu koko ryhmälle.",
+    "steps": [
+      "Luo varaus ja valitse odotettavat osallistujat.",
+      "Maksullisessa varauksessa jokaisella tulee olla aktiivinen paketti, jossa on käyntejä. Sovellus valitsee kunkin aktiivisen paketin. Kokeilu koskee koko valintaa.",
+      "Kirjaa jokaisen todellinen läsnäolo omaan varaukseensa.",
+      "Tarkista kunkin saldo erikseen."
+    ],
+    "cautions": [
+      "Yhteinen aika ei tarkoita yhteistä käyntisaldoa.",
+      "Älä merkitse poissaolijoita automaattisesti osallistuneiksi.",
+      "Sovellus on valmentajan työkalu, ei asiakkaiden itsepalveluvaraus tai markkinapaikka."
+    ],
+    "faq": [
+      [
+        "Tarvitaanko yhteinen paketti?",
+        "Ei, jokaisella oma paketti."
+      ],
+      [
+        "Voiko maksulliset ja ilmaiset yhdistää?",
+        "Moniasiakasvaraus käyttää yhtä varaustyyppiä; tee tarvittaessa erilliset varaukset."
+      ]
+    ]
+  },
+  {
+    "locale": "fi",
+    "slug": "export-session-and-payment-records",
+    "title": "Harjoitushistorian ja pakettimaksujen CSV-vienti",
+    "desc": "Vie liiketoimintanäkymästä kaksi eri CSV-raporttia ja täsmäytä maksutositteet erikseen.",
+    "intro": "Pakettimyynti ja toteutuneet harjoitukset kuvaavat eri asioita. Vertaa niitä tosiasiallisiin maksuihin.",
+    "example": "Huhtikuussa valmentaja saa 400 € maaliskuun 30. päivänä sovitusta paketista ja pitää kuusi aiempien pakettien harjoitusta. Rahat ja käynnit voivat kohdistua eri päiville.",
+    "steps": [
+      "Avaa liiketoimintanäkymä ja valitse sama ajanjakso vertailtaville raporteille.",
+      "Vie pakettimyynti CSV-muodossa ja tarkista päivät, asiakas, paketti, käynnit ja hinnat omasta maksuluettelosta.",
+      "Vie harjoituskirjaukset ja tarkista toteutuneet käynnit ja poissaolot päivineen.",
+      "Avaa CSV-tiedostot paikallisesti täsmäytystä varten ja suojaa asiakastiedot."
+    ],
+    "cautions": [
+      "Älä rinnasta varauksia, käytettyjä käyntejä ja saatuja maksuja.",
+      "Tarkista ajanjakso.",
+      "Vienti ei käsittele verkkomaksuja, laadi laskua tai takaa verovaatimusten täyttymistä."
+    ],
+    "faq": [
+      [
+        "Miksi raportit voivat erota?",
+        "Myynti, maksu ja harjoitus voivat tapahtua eri päivinä."
+      ],
+      [
+        "Mitä tarkistan ennen jakamista?",
+        "Poista tarpeettomat nimet, päivät ja maksutiedot."
+      ]
+    ]
+  }
+]

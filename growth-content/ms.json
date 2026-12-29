@@ -1,0 +1,170 @@
+[
+  {
+    "locale": "ms",
+    "slug": "record-partial-package-payments",
+    "title": "Cara merekod bayaran ansuran pakej sesi",
+    "desc": "Asingkan harga pakej, jumlah wang diterima, baki bayaran dan bilangan sesi yang masih tinggal.",
+    "intro": "Baki bayaran bukan baki sesi. Gunakan rekod pembayaran peribadi yang berasingan dan aplikasi untuk menjejaki sesi.",
+    "example": "Pakej 10 sesi dipersetujui pada RM600. Pelanggan membayar RM400 dan menyelesaikan tiga sesi. Tujuh sesi serta RM200 masih berbaki.",
+    "steps": [
+      "Catat jumlah harga dan bilangan sesi yang dipersetujui.",
+      "Catat setiap bayaran dalam rekod peribadi hanya apabila diterima.",
+      "Rekod sesi yang telah selesai dalam Client Session Tracker.",
+      "Apabila RM200 diterima, kemas kini rekod pembayaran tanpa mengubah baki sesi."
+    ],
+    "cautions": [
+      "Jangan anggap janji bayaran sebagai wang diterima.",
+      "Aplikasi tidak mengutip ansuran atau memproses bayaran secara automatik."
+    ],
+    "faq": [
+      [
+        "Adakah ansuran mengubah baki sesi?",
+        "Tidak, kedua-duanya rekod yang berasingan."
+      ],
+      [
+        "Jika pelanggan terlebih bayar?",
+        "Semak persetujuan dan rekod lebihan secara berasingan, bukan sesi tambahan automatik."
+      ]
+    ]
+  },
+  {
+    "locale": "ms",
+    "slug": "track-trial-sessions",
+    "title": "Cara merekod sesi percubaan percuma tanpa mengira hasil",
+    "desc": "Simpan sejarah sesi percubaan percuma tanpa menganggapnya jualan pakej atau hasil yang diterima.",
+    "intro": "Sesi perkenalan yang berlangsung ialah aktiviti sebenar tetapi bukan jualan.",
+    "example": "Pelanggan menghadiri sesi percubaan 30 minit pada Selasa tanpa bayaran, kemudian membeli pakej lapan sesi pada Khamis. Simpan dua rekod berasingan.",
+    "steps": [
+      "Pilih pelanggan, tarikh dan masa.",
+      "Pilih sesi percubaan percuma secara jelas.",
+      "Rekod hasil sebenar selepas sesi.",
+      "Cipta pakej berbayar hanya apabila dipersetujui."
+    ],
+    "cautions": [
+      "Jangan cipta kredit berbayar yang tidak wujud.",
+      "Kehadiran percubaan bukan bayaran."
+    ],
+    "faq": [
+      [
+        "Adakah percubaan mengurangkan pakej berbayar?",
+        "Tidak jika ditandakan sebagai percubaan percuma."
+      ],
+      [
+        "Bagaimana jika pelanggan membeli kemudian?",
+        "Cipta pakej berasingan dan kekalkan rekod percubaan."
+      ]
+    ]
+  },
+  {
+    "locale": "ms",
+    "slug": "log-a-completed-session",
+    "title": "Cara merekod sesi yang telah selesai tetapi terlupa",
+    "desc": "Masukkan sesi yang benar-benar berlaku menggunakan tarikh sebenar dan pakej yang betul tanpa menolak kredit dua kali.",
+    "intro": "Semak dahulu sejarah pelanggan untuk mengelakkan rekod berganda.",
+    "example": "Pelanggan dengan pakej lapan sesi berlatih semalam pukul enam petang. Tiada rekod; selepas direkod sekali, tujuh sesi masih ada.",
+    "steps": [
+      "Semak sejarah pelanggan pada tarikh berkenaan.",
+      "Pilih pelanggan, masa sebenar dan pakej yang betul.",
+      "Pilih rekod sebagai selesai, bukan tempahan baharu.",
+      "Semak baki sesi; jika tersilap, gunakan pilihan buat asal selama tersedia."
+    ],
+    "cautions": [
+      "Jangan merekod sesi yang sama dua kali.",
+      "Jangan tandakan sesi batal sebagai selesai."
+    ],
+    "faq": [
+      [
+        "Bolehkah saya merekod sesi yang tidak ditempah?",
+        "Boleh selepas memastikan tiada rekod sedia ada."
+      ],
+      [
+        "Berapa kredit digunakan?",
+        "Satu sesi pakej yang selesai menggunakan satu kredit."
+      ]
+    ]
+  },
+  {
+    "locale": "ms",
+    "slug": "monthly-client-session-summary",
+    "title": "Cara menyemak dan berkongsi ringkasan sesi bulanan pelanggan",
+    "desc": "Semak sesi selesai dalam kalendar bulanan dan baki pakej, berasingan daripada tempahan akan datang.",
+    "intro": "Ringkasan membantu menjelaskan latihan sebenar dan baki sesi; ia bukan invois.",
+    "example": "Pada Mac ada lapan tempahan: enam selesai, satu batal dan satu tidak hadir. Semak status serta aturan ketidakhadiran yang dipersetujui.",
+    "steps": [
+      "Buka butiran pelanggan dan pilih bulan.",
+      "Padankan sesi selesai dengan kehadiran sebenar.",
+      "Semak baki pakej dan rekod pembayaran secara berasingan.",
+      "Kongsi kalendar bulanan selepas menyemak bulan dan penerima."
+    ],
+    "cautions": [
+      "Jangan kira tempahan batal atau akan datang sebagai sesi selesai.",
+      "Jangan kongsi butiran pelanggan lain."
+    ],
+    "faq": [
+      [
+        "Bolehkah saya menggunakan jumlah tempahan?",
+        "Tidak, bezakan sesi yang selesai dan status lain."
+      ],
+      [
+        "Adakah ia resit bayaran?",
+        "Tidak, simpan resit secara berasingan."
+      ]
+    ]
+  },
+  {
+    "locale": "ms",
+    "slug": "group-session-booking",
+    "title": "Cara menempah beberapa pelanggan pada masa yang sama",
+    "desc": "Rancang masa latihan bersama dengan pakej dan kehadiran setiap pelanggan yang berasingan.",
+    "intro": "Kumpulan kecil berkongsi masa, bukan baki sesi.",
+    "example": "Tiga pelanggan berlatih pukul tujuh pagi, setiap seorang mempunyai pakej aktif. Selepas latihan, semak rekod individu.",
+    "steps": [
+      "Cipta tempahan baharu dan pilih beberapa pelanggan.",
+      "Untuk sesi berbayar, pastikan setiap pelanggan mempunyai kredit pakej yang sah.",
+      "Simpan dan semak setiap rekod tempahan.",
+      "Selepas latihan, catat status kehadiran sebenar setiap orang."
+    ],
+    "cautions": [
+      "Pilihan percubaan percuma terpakai kepada seluruh kumpulan; jangan campurkan jenis berbayar dan percubaan dalam pelbagai pilihan yang sama.",
+      "Ulangan automatik tidak tersedia apabila memilih beberapa pelanggan."
+    ],
+    "faq": [
+      [
+        "Adakah kredit dikongsi?",
+        "Tidak, setiap pelanggan mempunyai pakej sendiri."
+      ],
+      [
+        "Bagaimana dengan peserta percubaan?",
+        "Rekod percubaan secara berasingan apabila aliran tempahan membenarkannya."
+      ]
+    ]
+  },
+  {
+    "locale": "ms",
+    "slug": "export-session-and-payment-records",
+    "title": "Cara mengeksport jualan pakej dan rekod sesi dalam CSV",
+    "desc": "Gunakan dua laporan berasingan di bahagian Business dan bandingkan dengan bukti pembayaran sendiri.",
+    "intro": "Wang yang diterima dan latihan yang selesai mungkin berlaku pada tempoh berlainan.",
+    "example": "Pada April, RM400 diterima untuk pakej lama dan enam sesi pakej lain selesai. Itu dua ukuran yang berbeza.",
+    "steps": [
+      "Buka Business dan pilih tempoh.",
+      "Eksport jualan pakej dan semak rekod bayaran yang tersedia.",
+      "Eksport rekod sesi yang telah digunakan dan semak status.",
+      "Bandingkan CSV dengan rekod pembayaran sendiri dan simpan secara sulit."
+    ],
+    "cautions": [
+      "Eksport bukan bukti perbankan atau dokumen cukai.",
+      "Fail mungkin mengandungi nama pelanggan."
+    ],
+    "faq": [
+      [
+        "Mengapa jumlah laporan berbeza?",
+        "Bayaran dan sesi boleh berlaku pada tarikh yang berbeza."
+      ],
+      [
+        "Adakah aplikasi menerima bayaran atau mengeluarkan invois automatik?",
+        "Tidak, gunakan proses pembayaran dan perakaunan sendiri."
+      ]
+    ]
+  }
+]

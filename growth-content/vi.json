@@ -1,0 +1,170 @@
+[
+  {
+    "locale": "vi",
+    "slug": "record-partial-package-payments",
+    "title": "Cách ghi nhận thanh toán từng phần cho gói buổi tập",
+    "desc": "Tách tổng giá đã thỏa thuận, tiền thực nhận, số tiền còn thiếu và số buổi tập còn lại.",
+    "intro": "Số tiền còn phải trả không phải số buổi còn lại. Hãy dùng sổ thu riêng tư bên ngoài ứng dụng, còn ứng dụng theo dõi các buổi tập.",
+    "example": "Gói 10 buổi có giá 6.000.000 đồng. Khách đã trả 4.000.000 đồng và tập ba buổi. Còn bảy buổi cùng 2.000.000 đồng chưa thanh toán.",
+    "steps": [
+      "Ghi tổng giá và số buổi đã thỏa thuận.",
+      "Ghi từng khoản vào sổ thu riêng khi đã nhận tiền thật.",
+      "Dùng Client Session Tracker ghi các buổi hoàn thành.",
+      "Khi nhận thêm 2.000.000 đồng, cập nhật sổ thu mà không thay đổi số buổi còn lại."
+    ],
+    "cautions": [
+      "Đừng coi lời hứa trả tiền là khoản đã thu.",
+      "Ứng dụng không thu tiền trả góp hoặc tự động xử lý thanh toán."
+    ],
+    "faq": [
+      [
+        "Trả từng phần có thay đổi số buổi còn lại không?",
+        "Không, đây là hai loại ghi nhận riêng biệt."
+      ],
+      [
+        "Nếu khách trả thừa thì sao?",
+        "Kiểm tra thỏa thuận, ghi phần thừa riêng, không tự động tăng số buổi."
+      ]
+    ]
+  },
+  {
+    "locale": "vi",
+    "slug": "track-trial-sessions",
+    "title": "Cách ghi buổi tập thử miễn phí mà không tính doanh thu",
+    "desc": "Lưu lịch sử buổi tập thử miễn phí, không coi đó là bán gói hoặc khoản đã thu.",
+    "intro": "Buổi làm quen đã diễn ra là hoạt động thật, nhưng không phải giao dịch bán hàng.",
+    "example": "Khách tham gia buổi thử 30 phút vào thứ Ba với giá 0 đồng, rồi mua tám buổi vào thứ Năm. Giữ hai bản ghi riêng.",
+    "steps": [
+      "Chọn khách, ngày và giờ.",
+      "Chọn rõ loại buổi tập thử miễn phí.",
+      "Sau buổi tập, ghi trạng thái thực tế.",
+      "Tạo gói trả phí khi khách đã đồng ý."
+    ],
+    "cautions": [
+      "Không tạo lượt tập trả phí giả.",
+      "Tham gia buổi thử không đồng nghĩa đã trả tiền."
+    ],
+    "faq": [
+      [
+        "Buổi thử có trừ lượt trả phí không?",
+        "Không nếu ghi rõ là buổi thử miễn phí."
+      ],
+      [
+        "Khách mua sau đó thì sao?",
+        "Tạo gói riêng và giữ lịch sử buổi thử."
+      ]
+    ]
+  },
+  {
+    "locale": "vi",
+    "slug": "log-a-completed-session",
+    "title": "Cách ghi bổ sung buổi tập đã hoàn thành nhưng quên lưu",
+    "desc": "Ghi buổi tập có thật theo đúng ngày và gói, không trừ lượt hai lần.",
+    "intro": "Kiểm tra lịch sử của khách trước khi tạo bản ghi mới để tránh trùng.",
+    "example": "Khách có gói tám buổi, đã tập hôm qua lúc 18 giờ nhưng chưa ghi. Xác nhận không trùng và ghi đúng một lần thì còn bảy buổi.",
+    "steps": [
+      "Kiểm tra lịch sử vào ngày liên quan.",
+      "Chọn khách, thời điểm thực tế và gói đúng.",
+      "Chọn ghi đã hoàn thành, không phải đặt lịch mới.",
+      "Kiểm tra lượt còn lại; nếu ghi nhầm, dùng hoàn tác trong thời gian ngắn khi còn khả dụng."
+    ],
+    "cautions": [
+      "Không ghi cùng một buổi hai lần.",
+      "Không đánh dấu buổi bị hủy hoặc không diễn ra là hoàn thành."
+    ],
+    "faq": [
+      [
+        "Có thể ghi một buổi chưa từng đặt lịch không?",
+        "Có, sau khi xác nhận chưa có bản ghi."
+      ],
+      [
+        "Trừ bao nhiêu lượt?",
+        "Một buổi hoàn thành thuộc gói sử dụng một lượt."
+      ]
+    ]
+  },
+  {
+    "locale": "vi",
+    "slug": "monthly-client-session-summary",
+    "title": "Cách kiểm tra và chia sẻ tổng kết buổi tập hằng tháng của khách",
+    "desc": "Xem buổi hoàn thành trong lịch tháng và số lượt còn lại, tách khỏi các lịch hẹn tương lai.",
+    "intro": "Tổng kết tháng cho biết các buổi thực tế và số lượt còn lại, không phải hóa đơn.",
+    "example": "Tháng Ba có tám lịch: sáu hoàn thành, một hủy, một vắng mặt. Kiểm tra từng trạng thái và quy tắc vắng mặt đã thỏa thuận.",
+    "steps": [
+      "Mở chi tiết khách và chọn tháng.",
+      "Đối chiếu buổi hoàn thành với việc có mặt thật.",
+      "Kiểm tra số lượt gói và ghi chép thanh toán riêng.",
+      "Trước khi chia sẻ lịch tháng, kiểm tra tháng và người nhận."
+    ],
+    "cautions": [
+      "Không tính lịch tương lai hoặc bị hủy là hoàn thành.",
+      "Không chia sẻ dữ liệu khách khác."
+    ],
+    "faq": [
+      [
+        "Tổng lịch hẹn có phải số buổi đã tập không?",
+        "Không, cần phân biệt các trạng thái."
+      ],
+      [
+        "Tổng kết là biên nhận thanh toán à?",
+        "Không, giữ chứng từ thanh toán riêng."
+      ]
+    ]
+  },
+  {
+    "locale": "vi",
+    "slug": "group-session-booking",
+    "title": "Cách đặt lịch nhiều khách cùng một thời điểm",
+    "desc": "Sắp xếp giờ tập chung nhưng giữ gói, việc tham dự và lượt còn lại của mỗi người riêng biệt.",
+    "intro": "Nhóm nhỏ chia sẻ thời gian tập, không chia sẻ số lượt của cùng một gói.",
+    "example": "Ba khách tập lúc 7 giờ sáng, mỗi người có một gói còn hiệu lực. Sau buổi tập kiểm tra ba bản ghi riêng.",
+    "steps": [
+      "Tạo lịch mới và chọn nhiều khách.",
+      "Đối với buổi trả phí, xác nhận mỗi khách có gói với lượt hợp lệ.",
+      "Lưu và kiểm tra các lịch cá nhân.",
+      "Sau buổi tập ghi trạng thái thực tế của mỗi người."
+    ],
+    "cautions": [
+      "Loại thử miễn phí áp dụng cho cả nhóm đã chọn; không trộn trả phí và thử miễn phí trong cùng lựa chọn nhiều khách.",
+      "Không có lặp lại tự động khi chọn nhiều khách."
+    ],
+    "faq": [
+      [
+        "Các khách dùng chung số lượt không?",
+        "Không, mỗi người có gói riêng."
+      ],
+      [
+        "Nếu có người tập thử miễn phí?",
+        "Ghi thử riêng khi luồng đặt lịch cho phép."
+      ]
+    ]
+  },
+  {
+    "locale": "vi",
+    "slug": "export-session-and-payment-records",
+    "title": "Cách xuất doanh số gói tập và bản ghi buổi tập ra CSV",
+    "desc": "Dùng hai báo cáo riêng trong Business và đối chiếu với chứng từ nhận tiền của bạn.",
+    "intro": "Tiền nhận và dịch vụ đã thực hiện có thể thuộc các kỳ khác nhau.",
+    "example": "Tháng Tư, bạn nhận 4.000.000 đồng cho gói trước đó và hoàn thành sáu buổi của các gói khác. Đây là hai số liệu khác nhau.",
+    "steps": [
+      "Mở Business và chọn khoảng thời gian.",
+      "Xuất doanh số gói và kiểm tra dòng thanh toán hiện có.",
+      "Xuất bản ghi buổi tập đã sử dụng và kiểm tra trạng thái.",
+      "Đối chiếu CSV với sổ thu riêng và bảo mật tệp."
+    ],
+    "cautions": [
+      "Tệp xuất không phải chứng từ ngân hàng hoặc chứng từ thuế.",
+      "CSV có thể chứa tên khách hàng."
+    ],
+    "faq": [
+      [
+        "Vì sao tổng hai báo cáo khác nhau?",
+        "Thanh toán và buổi tập có thể vào ngày khác nhau."
+      ],
+      [
+        "Ứng dụng có thu tiền hoặc lập hóa đơn tự động không?",
+        "Không, dùng quy trình thanh toán và kế toán của riêng bạn."
+      ]
+    ]
+  }
+]

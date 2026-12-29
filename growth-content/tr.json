@@ -1,0 +1,170 @@
+[
+  {
+    "locale": "tr",
+    "slug": "record-partial-package-payments",
+    "title": "Seans paketi için kısmi ödemeler nasıl takip edilir?",
+    "desc": "Paketin toplam fiyatını, tahsil edilen tutarı, kalan ödemeyi ve kalan seansları ayrı takip edin.",
+    "intro": "Kalan ödeme ile kalan seans aynı şey değildir. Ödemeleri özel bir defterde, seansları uygulamada izleyin.",
+    "example": "10 seans için toplam 6.000 TL üzerinde anlaştınız. Müşteri 4.000 TL ödedi ve üç seansı tamamladı. Yedi seans ve 2.000 TL bakiye kaldı.",
+    "steps": [
+      "Anlaşılan fiyatı ve seans sayısını kaydedin.",
+      "Her ödemeyi yalnızca gerçekten geldiğinde ayrı finans kaydına işleyin.",
+      "Tamamlanan seansları uygulamadaki paketten takip edin.",
+      "Kalan 2.000 TL geldiğinde finans kaydını güncelleyin; seans sayısını değiştirmeyin."
+    ],
+    "cautions": [
+      "Ödeme sözünü tahsilat olarak işaretlemeyin.",
+      "Uygulama taksit tahsil etmez veya otomatik ödeme işlemez."
+    ],
+    "faq": [
+      [
+        "Kısmi ödeme kalan seansları değiştirir mi?",
+        "Hayır. Bunlar ayrı kayıtlardır."
+      ],
+      [
+        "Fazladan ödeme olursa ne yapmalıyım?",
+        "Anlaşmayı ve kaydı kontrol edin; fazla tutarı otomatik olarak seansa dönüştürmeyin."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "track-trial-sessions",
+    "title": "Ücretsiz deneme seanslarını gelir saymadan kaydedin",
+    "desc": "Deneme seansını müşteri geçmişinde saklayın, ancak ücretli paket veya ödeme olarak değerlendirmeyin.",
+    "intro": "Gerçekleşen ücretsiz tanışma seansı bir etkinliktir, satış değildir.",
+    "example": "Müşteri salı günü 30 dakikalık ücretsiz denemeye geldi; perşembe sekiz seanslık paket aldı. İki kayıt ayrı kalır.",
+    "steps": [
+      "Müşteri, tarih ve saat seçin.",
+      "Ücretsiz deneme seçeneğini açıkça işaretleyin.",
+      "Görüşmeden sonra gerçek durumu kaydedin.",
+      "Ücretli paketi ancak anlaşma sağlandıktan sonra oluşturun."
+    ],
+    "cautions": [
+      "Sahte ücretli seans kredisi oluşturmayın.",
+      "Denemeye katılım ödeme alındığı anlamına gelmez."
+    ],
+    "faq": [
+      [
+        "Deneme ücretli haktan düşer mi?",
+        "Ücretsiz deneme olarak kaydedilmişse hayır."
+      ],
+      [
+        "Müşteri sonra paket alırsa?",
+        "Yeni paketi ayrı oluşturun ve ilk görüşmeyi geçmişte tutun."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "log-a-completed-session",
+    "title": "Kaydetmeyi unuttuğunuz tamamlanmış seansı ekleyin",
+    "desc": "Gerçek tarih ve doğru paketle tek bir tamamlanmış seans kaydedin; aynı hakkı iki kez düşmeyin.",
+    "intro": "Önce geçmişi inceleyin; seans zaten tamamlanmışsa yeni kayıt oluşturmayın.",
+    "example": "Sekiz seanslık paketi olan müşteriniz dün 18.00’de antrenman yaptı ama kaydedilmedi. Geçmişi kontrol edip bir kez kaydedince yedi hak kalır.",
+    "steps": [
+      "Müşteri geçmişinde aynı tarihe bakın.",
+      "Müşteri, gerçek tarih, saat ve doğru paketi seçin.",
+      "Tamamlandı olarak kaydetme seçeneğini kullanın.",
+      "Kalan hakkı doğrulayın; hata yaptıysanız kısa süre sunulan geri alma işlemini kullanın."
+    ],
+    "cautions": [
+      "Aynı seansı iki kere kaydetmeyin.",
+      "İptal edilmiş veya yapılmamış seansı tamamlandı saymayın."
+    ],
+    "faq": [
+      [
+        "Önceden rezervasyon yapılmamış seansı kaydedebilir miyim?",
+        "Evet, önce mevcut kayıt bulunmadığını doğrulayın."
+      ],
+      [
+        "Kaç hak düşer?",
+        "Tamamlanan paket seansı bir hak tüketir."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "monthly-client-session-summary",
+    "title": "Müşterinin aylık seans özetini kontrol edip paylaşın",
+    "desc": "Aylık takvimde gerçek tamamlanmaları ve kalan paket haklarını ayırın.",
+    "intro": "Aylık özet gerçekleşen antrenmanları gösterir, fatura değildir.",
+    "example": "Mart ayında sekiz rezervasyondan altısı tamamlandı, biri iptal edildi, biri gelmeme durumunda kaldı. Her durumu ve kararlaştırılan gelmeme kuralını kontrol edin.",
+    "steps": [
+      "Müşterinin ayrıntılarını açıp ayı seçin.",
+      "Tamamlanan seansları gerçek katılımla karşılaştırın.",
+      "Paket bakiyesini ve ödeme kayıtlarını ayrı inceleyin.",
+      "Aylık takvimi paylaşmadan önce ayı ve alıcıyı kontrol edin."
+    ],
+    "cautions": [
+      "Gelecek ya da iptal edilmiş randevuları tamamlandı saymayın.",
+      "Başka müşterilerin bilgilerini göndermeyin."
+    ],
+    "faq": [
+      [
+        "Tüm rezervasyonları toplayabilir miyim?",
+        "Hayır; fiilen tamamlanan ve diğer durumlar ayrı değerlendirilmelidir."
+      ],
+      [
+        "Özet ödeme makbuzu mu?",
+        "Hayır, ödeme belgelerini ayrı tutun."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "group-session-booking",
+    "title": "Birden fazla müşteriyi aynı saate planlayın",
+    "desc": "Ortak antrenman saatinde her müşterinin paketi ve katılımı ayrı kalsın.",
+    "intro": "Küçük grup aynı saati paylaşır, seans hakkını paylaşmaz.",
+    "example": "Üç müşteri saat 7’de antrenmana gelir, her birinin aktif paketi vardır. Sonrasında üç ayrı kayıt ve kalan hak kontrol edilir.",
+    "steps": [
+      "Yeni rezervasyon oluşturup birden fazla müşteri seçin.",
+      "Ücretli grup rezervasyonunda her müşterinin geçerli paketi ve kalan hakkı olduğundan emin olun.",
+      "Rezervasyonu kaydedip kişisel kayıtları kontrol edin.",
+      "Seans sonrası her müşterinin gerçek durumunu işaretleyin."
+    ],
+    "cautions": [
+      "Ücretsiz deneme seçeneği seçilen grubun tamamı için geçerlidir; aynı çoklu rezervasyonda ücretli ve denemeyi karıştırmayın.",
+      "Çoklu seçimde otomatik tekrar kullanılmaz."
+    ],
+    "faq": [
+      [
+        "Haklar ortak mı?",
+        "Hayır, her müşteri ayrı paketini kullanır."
+      ],
+      [
+        "Ücretsiz deneme katılımcısını nasıl kaydederim?",
+        "Rezervasyon akışı izin verdiğinde ayrı deneme kaydı oluşturun."
+      ]
+    ]
+  },
+  {
+    "locale": "tr",
+    "slug": "export-session-and-payment-records",
+    "title": "Paket satışlarını ve seans kayıtlarını CSV olarak dışa aktarın",
+    "desc": "İşletme görünümündeki iki ayrı raporu, kendi ödeme kayıtlarınızla birlikte inceleyin.",
+    "intro": "Ödeme tarihi ve seansın gerçekleştiği tarih aynı olmak zorunda değildir.",
+    "example": "Nisan ayında eski paket için 4.000 TL alındı ve başka paketlerden altı seans tamamlandı. Bunlar iki ayrı ölçüdür.",
+    "steps": [
+      "İşletme bölümünü açıp dönemi seçin.",
+      "Paket satışlarını dışa aktarın; mevcut ödeme satırlarını ve tarihleri inceleyin.",
+      "Tüketilmiş seans kayıtlarını dışa aktarın ve durumları kontrol edin.",
+      "CSV dosyalarını kendi ödeme belgelerinizle karşılaştırıp gizli tutun."
+    ],
+    "cautions": [
+      "CSV banka dekontu veya vergi belgesi değildir.",
+      "Dosyalar müşteri adlarını içerebilir."
+    ],
+    "faq": [
+      [
+        "Toplamlar neden farklı?",
+        "Ödeme ve antrenman farklı tarihlerde gerçekleşebilir."
+      ],
+      [
+        "Uygulama ödeme alır ya da otomatik fatura keser mi?",
+        "Hayır, kendi ödeme ve muhasebe sürecinizi kullanın."
+      ]
+    ]
+  }
+]

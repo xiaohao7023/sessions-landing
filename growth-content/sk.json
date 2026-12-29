@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "sk",
+    "slug": "record-partial-package-payments",
+    "title": "Ako evidovať čiastočné platby za tréningový balík",
+    "desc": "Oddeľte dohodnutú cenu, prijaté platby, nedoplatok a zostávajúce tréningy.",
+    "intro": "Klient môže mať tréningy, aj keď ešte nezaplatil celú sumu. Evidencia platieb ukazuje prijaté peniaze; balík ukazuje zostávajúce tréningy.",
+    "example": "Desať tréningov po 60 € stojí 600 €. Klient zaplatí 400 € a absolvuje tri. Zostáva sedem tréningov a nedoplatok 200 €. Doplatok počet tréningov nezmení.",
+    "steps": [
+      "Zapíšte dohodnutú cenu a počet tréningov a vytvorte príslušný balík v aplikácii.",
+      "V samostatnej evidencii zapíšte prijatých 400 € s dátumom; nedoplatok overte kalkulačkou.",
+      "Evidujte absolvované tréningy nezávisle od platieb.",
+      "Po prijatí 200 € doplňte evidenciu a pred zdieľaním skontrolujte saldo."
+    ],
+    "cautions": [
+      "Neoznačujte dohodnutú platbu za prijatú skôr, než príde.",
+      "Omeškanie platby, využitie tréningu a zrušenie sú rôzne udalosti.",
+      "Aplikácia sleduje balíky a tréningy, nie automatické splátky; používajte samostatnú evidenciu."
+    ],
+    "faq": [
+      [
+        "Zmení platba počet tréningov?",
+        "Nie, pri dohodnutom desaťtréningovom balíku sú platby a tréningy oddelené."
+      ],
+      [
+        "Čo pri preplatku?",
+        "Overte dohodu. Kalkulačka ukáže preplatok osobitne; nezmeňte ho automaticky na tréningy."
+      ]
+    ]
+  },
+  {
+    "locale": "sk",
+    "slug": "track-trial-sessions",
+    "title": "Ako evidovať bezplatné skúšobné tréningy",
+    "desc": "Zaznamenajte bezplatnú návštevu oddelene od predaja balíka.",
+    "intro": "Skúšobný tréning patrí do histórie klienta, nie je však platenou službou ani predajom.",
+    "example": "Klient absolvuje v utorok bezplatných 30 minút a vo štvrtok prijme platený balík ôsmich tréningov. Zaznamenajte ich oddelene.",
+    "steps": [
+      "Vyberte potenciálneho klienta a naplánujte skúšobný tréning.",
+      "Po návšteve zaznamenajte skutočný výsledok s nulovou cenou.",
+      "Ponechajte účasť v histórii bez odpočítania nesúvisiaceho plateného tréningu.",
+      "Platený balík vytvorte až po prijatí ponuky a zapíšte iba skutočne prijatú platbu."
+    ],
+    "cautions": [
+      "Účasť na skúške nie je predaj.",
+      "Nemeňte bezplatnú návštevu na platenú kvôli príjmu.",
+      "Overte, či návšteva nepatrí do existujúceho balíka."
+    ],
+    "faq": [
+      [
+        "Zostane skúška v histórii?",
+        "Áno, oddelene od príjmov."
+      ],
+      [
+        "Vytvoriť balík pred súhlasom?",
+        "Nie, až po prijatí ponuky."
+      ]
+    ]
+  },
+  {
+    "locale": "sk",
+    "slug": "log-a-completed-session",
+    "title": "Ako dodatočne zaznamenať zabudnutý absolvovaný tréning",
+    "desc": "Zapíšte skutočný tréning so správnym dátumom a balíkom iba raz.",
+    "intro": "Ak včerajší tréning nie je v kalendári, zaznamenajte ho ako absolvovaný, nie ako budúcu rezerváciu. Najprv skontrolujte históriu.",
+    "example": "Klient má osem tréningov. Včera o 18 absolvoval tréning bez zápisu. Ak ho história neobsahuje, zapíšte ho raz. Zostane sedem.",
+    "steps": [
+      "Skontrolujte deň a históriu absolvovaných tréningov i absencií.",
+      "Vyberte klienta, skutočný dátum a čas a správny balík.",
+      "Zaznamenajte absolvovaný tréning a overte odpočítanie jedného tréningu.",
+      "Skontrolujte históriu a saldo; pri okamžite zistenej chybe použite dostupné krátkodobé vrátenie akcie."
+    ],
+    "cautions": [
+      "Nezapisujte tréning dvakrát.",
+      "Nepridávajte tréningy, ktoré sa nekonali.",
+      "Ak absencia podľa pravidiel už spotrebovala tréning, nepridávajte samostatné dokončenie."
+    ],
+    "faq": [
+      [
+        "Dá sa zapísať tréning bez rezervácie?",
+        "Áno, po kontrole histórie použite skutočný dátum a zápis absolvovaného tréningu."
+      ],
+      [
+        "Spotrebuje jeden tréning?",
+        "Áno, pri správnom balíku overte saldo."
+      ]
+    ]
+  },
+  {
+    "locale": "sk",
+    "slug": "monthly-client-session-summary",
+    "title": "Ako pripraviť mesačný prehľad tréningov klienta",
+    "desc": "Skontrolujte absolvované tréningy a zostávajúci balík pred zdieľaním.",
+    "intro": "Prehľad odpovedá na to, kedy klient trénoval, koľko tréningov využil a čo zostáva. Nie je faktúrou ani zoznamom všetkých rezervácií.",
+    "example": "V marci má klient osem rezervácií: šesť absolvovaných, jednu zrušenú a jednu absenciu. Pred vysvetlením salda skontrolujte pravidlá absencií.",
+    "steps": [
+      "Otvorte históriu klienta a vyberte mesiac.",
+      "Oddeľte absolvované tréningy, zrušenia a absencie.",
+      "Skontrolujte zostatok balíka a samostatné platobné záznamy.",
+      "Použite zdieľanie mesačného kalendára, overte mesiac a príjemcu."
+    ],
+    "cautions": [
+      "Budúce ani zrušené rezervácie nepočítajte ako absolvované.",
+      "Prehľad nie je faktúra ani doklad o platbe.",
+      "Nezdieľajte údaje iných klientov."
+    ],
+    "faq": [
+      [
+        "Je to počet rezervácií?",
+        "Nie, rozlišujte stavy."
+      ],
+      [
+        "Nahradí potvrdenie platby?",
+        "Nie, platby evidujte zvlášť."
+      ]
+    ]
+  },
+  {
+    "locale": "sk",
+    "slug": "group-session-booking",
+    "title": "Ako rezervovať tréning pre viacerých klientov naraz",
+    "desc": "Zachovajte samostatných klientov, balíky a účasť pri spoločnom čase.",
+    "intro": "Malá skupina nemá spoločný zostatok. Každý klient má vlastnú históriu.",
+    "example": "O 7 prídu traja klienti s aktívnymi balíkmi. Každý má vlastný záznam a zostatok. Bezplatná skupinová skúška používa jeden typ pre celú skupinu.",
+    "steps": [
+      "Vytvorte rezerváciu a vyberte očakávaných účastníkov.",
+      "Pri platenej rezervácii má každý aktívny balík s tréningmi; aplikácia vyberie aktívny balík každého. Skúška platí pre celý výber.",
+      "Zaznamenajte skutočnú účasť každého klienta.",
+      "Skontrolujte jednotlivé zostatky."
+    ],
+    "cautions": [
+      "Spoločný čas neznamená spoločný balík.",
+      "Neoznačujte neprítomných za účastníkov.",
+      "Aplikáciu spravuje tréner; nie je to samoobslužný rezervačný portál."
+    ],
+    "faq": [
+      [
+        "Potrebujú spoločný balík?",
+        "Nie, každý má svoj."
+      ],
+      [
+        "Možno spojiť skúšku s plateným tréningom?",
+        "Výber viacerých klientov používa jeden typ; podľa potreby rezervácie rozdeľte."
+      ]
+    ]
+  },
+  {
+    "locale": "sk",
+    "slug": "export-session-and-payment-records",
+    "title": "Ako exportovať tréningy a predaj balíkov",
+    "desc": "Exportujte dva CSV prehľady z obchodného zobrazenia a platby porovnajte samostatne.",
+    "intro": "Predaj balíkov a absolvované tréningy odpovedajú na rôzne otázky a nemusia mať rovnaký dátum.",
+    "example": "V apríli tréner prijme 400 € na balík dohodnutý 30. marca a vedie šesť tréningov zo starších balíkov. Platby a tréningy sa časovo líšia.",
+    "steps": [
+      "Otvorte obchodné zobrazenie a zvoľte rovnaké obdobie oboch prehľadov.",
+      "Exportujte predaj balíkov, skontrolujte dátum, klienta, balík, počet tréningov a ceny s evidenciou platieb.",
+      "Exportujte tréningové záznamy a overte absolvované tréningy a absencie.",
+      "Otvorte CSV lokálne a pri porovnávaní a zdieľaní chráňte údaje klientov."
+    ],
+    "cautions": [
+      "Rezervácie, čerpanie a prijaté platby nie sú totožné.",
+      "Overte rozsah dátumov.",
+      "Export nie je online platobná služba, automatické daňové priznanie ani fakturácia."
+    ],
+    "faq": [
+      [
+        "Prečo sa reporty líšia?",
+        "Predaj, platba a tréning môžu nastať v odlišné dni."
+      ],
+      [
+        "Čo skontrolovať pred zdieľaním?",
+        "Odstráňte nepotrebné mená, dátumy a platby."
+      ]
+    ]
+  }
+]
