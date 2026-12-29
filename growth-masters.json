@@ -1,0 +1,560 @@
+[
+  {
+    "locale": "en",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Keep track of prepaid session credits",
+    "desc": "Know which sessions have been consumed and which remain.",
+    "intro": "A calendar alone cannot tell you how many sessions a client has paid for. Give each client a separate package and use the attendance status to reconcile credits.",
+    "example": "A client buys ten sessions, completes three and has one charged no-show: six remain.",
+    "steps": [
+      "Create the client and a package with the agreed number of sessions.",
+      "Book appointments against the correct package.",
+      "Mark actual attendance or the appropriate no-show status after the appointment.",
+      "Compare remaining credits against the client's agreement."
+    ],
+    "cautions": [
+      "Only mark no-show if justified by your agreed policy; cancelled bookings do not consume a session."
+    ],
+    "faq": [
+      [
+        "Does a future booking count as done?",
+        "No; check the actual session status."
+      ],
+      [
+        "Can I combine several clients' balances?",
+        "Keep each client's package separate."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Plan a weekly coaching calendar",
+    "desc": "Review booked sessions and gaps before committing to another appointment.",
+    "intro": "Independent trainers often need to see transport gaps, other commitments and several clients in one week. Use a weekly overview rather than relying on memory.",
+    "example": "Monday has sessions at 09:00 and 10:30. If each lasts 60 minutes, the gap is 30 minutes, not another full session.",
+    "steps": [
+      "Review the weekly calendar before offering times.",
+      "Allow buffers for travel, setup and breaks.",
+      "Confirm client and correct package before adding a new booking.",
+      "Check the week again after rescheduling."
+    ],
+    "cautions": [
+      "A displayed gap does not prove you are available; account for commitments outside the app."
+    ],
+    "faq": [
+      [
+        "Does the app obtain bookings from clients itself?",
+        "It is a coach-managed schedule, not a client self-booking portal."
+      ],
+      [
+        "Can I review daily and weekly plans?",
+        "Yes; use the calendar's views."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Plan recurring appointments against package credits",
+    "desc": "Schedule repeat sessions without promising more appointments than the package provides.",
+    "intro": "A standing time reduces repetitive booking, but the series is bounded by the selected package's remaining credits.",
+    "example": "Eight remaining sessions on Monday and Thursday fill four weeks if no adjustments are made.",
+    "steps": [
+      "Choose the client and an eligible package.",
+      "Select repeat days or interval in the recurring booking flow.",
+      "Review the generated appointments and the available credit count.",
+      "Adjust individual appointments as real attendance or changes occur."
+    ],
+    "cautions": [
+      "Recurring series has a limit of 30 instances and is not offered for multiple-client selection."
+    ],
+    "faq": [
+      [
+        "Do all future appointments immediately consume credits?",
+        "No; the actual appointment status determines usage."
+      ],
+      [
+        "Can I repeat a whole mixed client group?",
+        "No; use individual supported series."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Manage client records without a spreadsheet",
+    "desc": "Keep client details, package and lesson history together.",
+    "intro": "A separate sheet, messages and calendar can hide what happened to which client. A contact's package and attendance record should have one home.",
+    "example": "Two clients both buy five lessons; one attends two, the other attends one. Their remaining balances are three and four respectively.",
+    "steps": [
+      "Add each client separately with only necessary details.",
+      "Create the agreed package for that client.",
+      "Book and record sessions against that client.",
+      "Review their history before discussing continuation."
+    ],
+    "cautions": [
+      "Do not enter unnecessary sensitive or medical data; review what you share."
+    ],
+    "faq": [
+      [
+        "Does the client need the app?",
+        "The coach manages records; the client does not need to install the app."
+      ],
+      [
+        "Can I see past sessions for a client?",
+        "Yes, review the client's history."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Review a coaching business for a chosen period",
+    "desc": "Distinguish recorded package sales, completed sessions and clients needing attention.",
+    "intro": "At month-end you need to know what happened, not merely count calendar appointments. Sales and coaching activity may fall in different periods.",
+    "example": "A package sold in February is used in March. February's sale and March's sessions belong to different reviews.",
+    "steps": [
+      "Open the Business view.",
+      "Choose the date range you want to review.",
+      "Compare recorded package sales, consumed/completed sessions and active packages as separately labelled metrics.",
+      "Export the relevant report if needed."
+    ],
+    "cautions": [
+      "Records are not bank reconciliation, invoices or tax statements."
+    ],
+    "faq": [
+      [
+        "Can I treat completed sessions as revenue?",
+        "No; compare the recorded sales for the selected time period."
+      ],
+      [
+        "Can I export records?",
+        "Use the available package-sales or session-record export."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Run private coaching without a client portal",
+    "desc": "Organize your own schedule while keeping conversations in your usual channels.",
+    "intro": "Independent coaches sometimes want a simple operational record rather than requiring clients to learn another application.",
+    "example": "A tutor receives an appointment request by message, confirms it, and adds it to their own calendar.",
+    "steps": [
+      "Confirm the time directly with your client using your normal communication channel.",
+      "Create the client once and record their package, if used.",
+      "Add the agreed appointment in Client Session Tracker.",
+      "Send any required update privately and check attendance afterward."
+    ],
+    "cautions": [
+      "Do not promise automatic client messages or booking links."
+    ],
+    "faq": [
+      [
+        "Does the client need to sign up?",
+        "No, the coach maintains the schedule."
+      ],
+      [
+        "Will the app send a booking website link?",
+        "This workflow is managed by the coach, not an online booking portal."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "first-package-setup",
+    "source_path": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "title": "Choose the number of sessions in a coaching package",
+    "desc": "Compare packages by actual delivery capacity and client cadence.",
+    "intro": "A package size is a business decision rather than a universal rule. Consider the client's availability and your own capacity.",
+    "example": "A client who trains twice weekly would typically use eight sessions over four weeks, if attendance is regular. A weekly client would need about eight weeks.",
+    "steps": [
+      "Agree on a realistic cadence.",
+      "Estimate the expected number of sessions over that period.",
+      "Confirm price and terms independently with your client.",
+      "Create the package with the agreed credit count and review use over time."
+    ],
+    "cautions": [
+      "Avoid presenting example frequencies as medical or training prescriptions; explain that actual attendance varies."
+    ],
+    "faq": [
+      [
+        "Is ten sessions always better than eight?",
+        "No; choose a package suited to the arrangement."
+      ],
+      [
+        "Can the app track multiple package sizes?",
+        "Yes, create each client's actual package."
+      ]
+    ],
+    "more": "/blog/how-many-sessions-should-you-sell-in-a-personal-training-package/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "price-per-session",
+    "source_path": "/blog/how-to-price-a-personal-training-package/",
+    "title": "Calculate the price of a session inside a package",
+    "desc": "Work out the per-session amount without guessing local market rates.",
+    "intro": "Package totals can obscure the effective price of one session. Start with basic arithmetic and your actual agreed terms.",
+    "example": "A package of eight sessions costs 400 in your currency. The effective price is 50 per session before any unrelated costs.",
+    "steps": [
+      "Enter the total agreed price and number of sessions.",
+      "Divide price by session count.",
+      "Compare with your standalone session rate and actual business costs.",
+      "Keep the agreed price and the remaining credit count in separate records."
+    ],
+    "cautions": [
+      "These are example amounts, not market price advice or tax guidance."
+    ],
+    "faq": [
+      [
+        "Does this calculate profit?",
+        "No; profit also depends on expenses and other obligations."
+      ],
+      [
+        "Does the app collect the package price?",
+        "No; use your existing payment method."
+      ]
+    ],
+    "more": "/blog/how-to-price-a-personal-training-package/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "package-renewal-check",
+    "source_path": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "title": "Check remaining credits before discussing renewal",
+    "desc": "Use a low-credit check to avoid a surprise at the next session.",
+    "intro": "A timely check of the package is helpful, but do not pressure clients to renew or assume a renewal is agreed.",
+    "example": "At two sessions left in a ten-session package, check whether upcoming bookings fit the agreed credits.",
+    "steps": [
+      "Review packages with low remaining credits.",
+      "Confirm which appointments have actually been completed.",
+      "Ask the client whether they want to continue; record a new package only after agreement.",
+      "Keep prior package history separate from the renewal."
+    ],
+    "cautions": [
+      "A low balance is not authorization to charge or auto-renew."
+    ],
+    "faq": [
+      [
+        "Does the app automatically collect renewal payments?",
+        "No; it helps track credits and renewal attention."
+      ],
+      [
+        "Can I keep the old package record?",
+        "Yes; preserve history rather than resetting it."
+      ]
+    ],
+    "more": "/blog/when-to-ask-a-client-to-renew-their-package/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "expiry-review",
+    "source_path": "/blog/personal-training-package-expiry-dates/",
+    "title": "Review a package's agreed expiration date",
+    "desc": "Track an agreed date separately from remaining session credits.",
+    "intro": "A client may have credits left when the agreed package period ends. Review the date rather than making assumptions about contractual rights.",
+    "example": "A package ends June 30 with two credits remaining. Check the agreed terms and speak with the client before making any change.",
+    "steps": [
+      "Record the agreed start and optional end date.",
+      "Review expiration and remaining credits before future bookings.",
+      "Discuss changes individually if needed.",
+      "Record the resulting agreed information and preserve historical sessions."
+    ],
+    "cautions": [
+      "Do not assume expiry cancels a client's rights or creates a fee; local rules and agreements differ."
+    ],
+    "faq": [
+      [
+        "Is expiration the same as zero credits?",
+        "No; a package can still have credits at its recorded end date."
+      ],
+      [
+        "Can the app resolve a legal dispute?",
+        "No; it records information, not legal advice."
+      ]
+    ],
+    "more": "/blog/personal-training-package-expiry-dates/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "makeup-session-counting",
+    "source_path": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "title": "Record a replacement session without double-counting credits",
+    "desc": "Keep the old appointment and its actual status clear before adding a makeup session.",
+    "intro": "When a missed or cancelled session is moved, do not accidentally consume the same credit twice.",
+    "example": "Tuesday's appointment is cancelled, and the client attends Thursday instead. Confirm the Tuesday status and then log Thursday.",
+    "steps": [
+      "Review the original appointment and its actual status.",
+      "Use the appropriate available status under your agreement.",
+      "Create or reschedule the replacement for the agreed time.",
+      "Verify package usage and the session history after completion."
+    ],
+    "cautions": [
+      "Do not promise a refund or no-show exception: record what was actually agreed."
+    ],
+    "faq": [
+      [
+        "Does a cancelled booking consume a credit?",
+        "The app's cancelled status does not consume a session."
+      ],
+      [
+        "Does a no-show use one credit?",
+        "The no-show status consumes one; only apply it when appropriate."
+      ]
+    ],
+    "more": "/blog/how-to-handle-makeup-sessions-without-losing-count/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "weekly-admin-review",
+    "source_path": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "title": "A weekly checklist for an independent coach",
+    "desc": "Review calendar accuracy, credits and business records in one short routine.",
+    "intro": "A short weekly review can catch forgotten sessions, package discrepancies and scheduling gaps.",
+    "example": "Friday review: four booked sessions are complete, one is still incorrectly scheduled, one is cancelled, and two packages are low.",
+    "steps": [
+      "Review the past week's appointment statuses.",
+      "Correct forgotten completed sessions only if not already logged.",
+      "Check active packages and low credit balances.",
+      "Review upcoming appointments and recorded sales separately."
+    ],
+    "cautions": [
+      "A checklist helps you review records, not certify accounting or health records."
+    ],
+    "faq": [
+      [
+        "How often should I do this?",
+        "Choose a schedule that suits your business."
+      ],
+      [
+        "Does a future booking count as delivery?",
+        "No; confirm the session status."
+      ]
+    ],
+    "more": "/blog/the-20-minute-weekly-admin-audit-for-solo-trainers/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "spreadsheet-transition",
+    "source_path": "/docs/moving-from-excel/",
+    "title": "Move session tracking from a spreadsheet with less confusion",
+    "desc": "Reconcile existing balances before starting a new app record.",
+    "intro": "Start from balances you have already confirmed with clients rather than trying to recreate every old appointment at once.",
+    "example": "A spreadsheet says a client bought twelve sessions and used five. Their verified balance is seven.",
+    "steps": [
+      "Back up your existing spreadsheet before making changes.",
+      "Verify each client's identity, active package and remaining sessions.",
+      "Enter only accurate records in the app, keeping old history as an archive if it cannot be imported.",
+      "Compare the first week against the spreadsheet, then decide when to stop duplicate tracking."
+    ],
+    "cautions": [
+      "Do not claim automatic Excel import or migration unless supported. Never upload real client files to an unverified service."
+    ],
+    "faq": [
+      [
+        "Can I delete my spreadsheet immediately?",
+        "Keep a backup until you verify the new records."
+      ],
+      [
+        "Do I need to enter every old appointment?",
+        "Only if needed and accurate; preserve your original record."
+      ]
+    ],
+    "more": "/docs/moving-from-excel/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "personal-trainer-session-log",
+    "source_path": "/templates/personal-trainer-session-log/",
+    "title": "Create a personal trainer session log",
+    "desc": "Use a consistent record of clients, dates, session status and credits.",
+    "intro": "A practical session log should show who attended, when and whether a credit was used. It need not capture unnecessary health information.",
+    "example": "A sample entry is 5 March, Client A, completed, one credit used, six remaining.",
+    "steps": [
+      "Choose columns for client reference, date/time, status, package reference and credit usage.",
+      "Write entries after sessions or update changed appointments consistently.",
+      "Review the balance against the agreed package.",
+      "Switch to the app if you prefer a coach-managed schedule and package record."
+    ],
+    "cautions": [
+      "Keep sample names fictional; protect customer files."
+    ],
+    "faq": [
+      [
+        "Can a spreadsheet track session credits?",
+        "Yes, if you maintain it accurately."
+      ],
+      [
+        "Is this a financial receipt?",
+        "No; this template is a session log."
+      ]
+    ],
+    "more": "/templates/personal-trainer-session-log/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "tutoring-session-log",
+    "source_path": "/templates/tutoring-session-log/",
+    "title": "Create a prepaid tutoring lesson log",
+    "desc": "Track one-to-one lessons with an accurate subject and credit record.",
+    "intro": "Tutors may sell lesson packages just like coaches. The log can show dates and remaining lessons without collecting unnecessary details about a learner.",
+    "example": "A learner has six lessons and completes two, leaving four. The tutor records subject and date, not confidential learning details.",
+    "steps": [
+      "Agree the number of lessons.",
+      "Record date, subject or lesson type, and actual attendance.",
+      "Track used and remaining lessons per learner or family member.",
+      "Review the next appointment and share only relevant details."
+    ],
+    "cautions": [
+      "Do not collect unnecessary children's personal data; share records only with an authorized recipient."
+    ],
+    "faq": [
+      [
+        "Can the app serve tutors?",
+        "Yes; it is designed for session-based professionals, including tutors."
+      ],
+      [
+        "Can one lesson be logged for different learners?",
+        "Each person's record should be managed separately."
+      ]
+    ],
+    "more": "/templates/tutoring-session-log/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "booking-without-website",
+    "source_path": "/blog/booking-clients-without-a-booking-website/",
+    "title": "Confirm coaching appointments without creating a booking website",
+    "desc": "Convert an agreed time into a reliable internal appointment record.",
+    "intro": "You may arrange times by conversation or messages without paying for a separate booking website. Confirm the details before committing.",
+    "example": "A client asks for Tuesday at 16:00. Check your calendar and confirm duration and applicable package before adding the booking.",
+    "steps": [
+      "Check your availability.",
+      "Agree the exact date, time, duration and service.",
+      "Enter the booking in your coach-managed calendar.",
+      "If changed, update the existing record and confirm the change directly."
+    ],
+    "cautions": [
+      "The app does not provide a customer self-booking website in this workflow."
+    ],
+    "faq": [
+      [
+        "Can clients choose available slots online?",
+        "Not through this coach-managed workflow."
+      ],
+      [
+        "Can I still use my preferred messaging app?",
+        "Yes; confirm times in your normal communication channel."
+      ]
+    ],
+    "more": "/blog/booking-clients-without-a-booking-website/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "calendar-vs-credit-ledger",
+    "source_path": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "title": "Separate appointment times from package credit usage",
+    "desc": "Avoid using a calendar event count as proof of delivered sessions.",
+    "intro": "Calendars tell you when something was planned. A credit ledger tells you how many sessions have been consumed. Both matter.",
+    "example": "Five calendar entries include three completed, one future and one cancelled appointment. Only the relevant consumed statuses belong in the credit record.",
+    "steps": [
+      "Keep one identifiable appointment per client.",
+      "Check status after the appointment.",
+      "Link the session to the appropriate package or trial.",
+      "Compare credit usage to actual session history rather than counting all events."
+    ],
+    "cautions": [
+      "Do not double-count rescheduled appointments or use calendar entries as payment records."
+    ],
+    "faq": [
+      [
+        "Do all calendar events use a credit?",
+        "No; the actual session status matters."
+      ],
+      [
+        "How does a paid package differ from the calendar?",
+        "It records the agreed total and remaining credits."
+      ]
+    ],
+    "more": "/blog/google-calendar-vs-a-trainer-calendar-where-counts-break/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  },
+  {
+    "locale": "en",
+    "slug": "session-pack-options",
+    "source_path": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "title": "Compare single sessions and prepaid session packages",
+    "desc": "Choose a credit structure that fits how you deliver appointments.",
+    "intro": "One-off sessions suit occasional customers; prepaid packs can simplify a repeated series. Compare realistic usage instead of choosing based solely on an upfront price.",
+    "example": "A customer who books once may use one paid session. Another who expects regular coaching agrees to a pack of eight.",
+    "steps": [
+      "Clarify whether the arrangement is a one-off session or a defined number of credits.",
+      "Agree the scope, duration and amount with the client.",
+      "Record the actual package or paid session in the app.",
+      "Review appointment status and remaining credits rather than assuming a subscription will recur."
+    ],
+    "cautions": [
+      "Do not promise automated memberships, recurring billing or payment processing."
+    ],
+    "faq": [
+      [
+        "Is a session pack a subscription?",
+        "Not necessarily; a pack is a fixed number of credits."
+      ],
+      [
+        "Can I track a single paid session?",
+        "Use the supported paid-session/package workflow."
+      ]
+    ],
+    "more": "/blog/session-package-ideas-10-packs-memberships-or-pay-per-session/",
+    "cta": "Try Client Session Tracker",
+    "localization_only": true
+  }
+]

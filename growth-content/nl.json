@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "nl",
+    "slug": "record-partial-package-payments",
+    "title": "Deelbetalingen voor een lespakket bijhouden",
+    "desc": "Houd de afgesproken prijs, ontvangen bedragen, openstaand saldo en lestegoed apart.",
+    "intro": "Een klant kan lessen tegoed hebben en toch een deel niet hebben betaald. Een betalingsregister verschilt van het aantal resterende lessen.",
+    "example": "Tien lessen voor €600; €400 ontvangen, drie lessen gevolgd. Zeven lessen over, €200 openstaand. De laatste betaling verandert het lestegoed niet.",
+    "steps": [
+      "Noteer de afgesproken prijs en het aantal lessen",
+      "Maak het pakket in Client Session Tracker aan. Registreer werkelijk ontvangen geld met datum in een apart register",
+      "Registreer afgeronde lessen en controleer het eigen lestegoed",
+      "Voeg de laatste €200 pas toe na ontvangst"
+    ],
+    "cautions": [
+      "Een toegezegde betaling is geen ontvangen bedrag",
+      "Houd achterstand, credits en annuleringen apart",
+      "De app beheert lessen en pakketten en verwerkt geen gespreide betalingen"
+    ],
+    "faq": [
+      [
+        "Verandert een deelbetaling het lestegoed?",
+        "Niet bij de afgesproken tien credits in dit voorbeeld."
+      ],
+      [
+        "Wat bij overbetaling?",
+        "Registreer het teveel afzonderlijk; voeg niet zomaar lessen toe."
+      ]
+    ]
+  },
+  {
+    "locale": "nl",
+    "slug": "track-trial-sessions",
+    "title": "Gratis proeflessen registreren zonder omzet te tellen",
+    "desc": "Houd proeflessen en betaalde pakketverkopen gescheiden.",
+    "intro": "Een gratis kennismaking is nuttige klantgeschiedenis, maar geen verkoop. Noteer de afspraak en uitkomst zonder een betaling te verzinnen.",
+    "example": "Dinsdag een gratis kennismaking van 30 minuten. Koopt de klant donderdag acht lessen, maak het pakket afzonderlijk aan en noteer alleen werkelijk ontvangen betaling.",
+    "steps": [
+      "Maak of selecteer de potentiële klant en plan een proefles",
+      "Registreer na afloop de echte uitkomst en laat de kosten op nul",
+      "Verbruik geen credit van een niet betrokken betaald pakket",
+      "Maak na instemming het betaalde pakket aan"
+    ],
+    "cautions": [
+      "Een proefles is geen betaalde verkoop",
+      "Zet een gratis proefles niet om in omzet",
+      "Controleer bij bestaande klanten of het echt een afzonderlijke proefles is"
+    ],
+    "faq": [
+      [
+        "Mag de proefles in het dossier?",
+        "Ja, los van de omzet."
+      ],
+      [
+        "Vooraf een betaald pakket maken?",
+        "Nee, pas na instemming."
+      ]
+    ]
+  },
+  {
+    "locale": "nl",
+    "slug": "log-a-completed-session",
+    "title": "Een vergeten, afgeronde trainingsles alsnog registreren",
+    "desc": "Registreer een uitgevoerde les op de werkelijke datum en voorkom duplicaten.",
+    "intro": "Als de afspraak van gisteren niet in de kalender staat, hoeft u geen toekomstige boeking te maken. Controleer eerst het klantdossier.",
+    "example": "Een klant heeft acht lessen tegoed. Gisteren om 18.00 uur gaf u les. Als er geen voltooid record staat, registreert u de echte les eenmaal: zeven lessen over.",
+    "steps": [
+      "Controleer in het dossier de datum en eerdere records, ook no-shows",
+      "Kies de klant, datum, tijd en het juiste pakket",
+      "Registreer als voltooid en controleer dat één credit wordt afgetrokken. Rond een bestaande boeking af als die al bestaat",
+      "Controleer het saldo. Gebruik bij een directe vergissing de kort zichtbare optie Ongedaan maken"
+    ],
+    "cautions": [
+      "Registreer geen lessen die niet plaatsvonden",
+      "Een annulering of no-show is geen voltooide les",
+      "Trek niet tweemaal af als een no-show al een credit kostte"
+    ],
+    "faq": [
+      [
+        "Kan een niet geplande les worden ingevoerd?",
+        "Ja, na controle van de geschiedenis."
+      ],
+      [
+        "Kost deze een credit?",
+        "Een voltooide pakketles verbruikt één credit."
+      ]
+    ]
+  },
+  {
+    "locale": "nl",
+    "slug": "monthly-client-session-summary",
+    "title": "Een maandelijks lesoverzicht per klant controleren en delen",
+    "desc": "Maak een maandoverzicht uit voltooide lessen en resterende credits.",
+    "intro": "Het overzicht laat zien wanneer de klant trainde, hoeveel credits zijn gebruikt en hoeveel er overblijven. Het is geen factuur of lijst van alle afspraken.",
+    "example": "In maart acht afspraken: zes afgerond, één geannuleerd, één no-show. Controleer de no-showregel; zes afgerond betekent niet altijd zes gebruikte credits.",
+    "steps": [
+      "Open het dossier of de kalender en kies de maand",
+      "Controleer aanwezigheid en onderscheid de verschillende statussen",
+      "Controleer credits en betalingen apart",
+      "Gebruik Delen in de maandkalender indien nodig en controleer maand, ontvanger en benodigde gegevens"
+    ],
+    "cautions": [
+      "Tel toekomstige of geannuleerde afspraken niet als voltooid",
+      "Een overzicht is geen betalingsbewijs",
+      "Deel geen gegevens van andere klanten"
+    ],
+    "faq": [
+      [
+        "Is het overzicht het totaal aan boekingen?",
+        "Nee, onderscheid de statussen."
+      ],
+      [
+        "Is het een betalingsbewijs?",
+        "Nee, bewaar betaalgegevens apart."
+      ]
+    ]
+  },
+  {
+    "locale": "nl",
+    "slug": "group-session-booking",
+    "title": "Meerdere klanten op hetzelfde tijdstip boeken",
+    "desc": "Plan een gezamenlijk tijdstip met individuele aanwezigheids- en pakketgegevens.",
+    "intro": "Bij een groepstraining blijven aanwezigheid en credits persoonlijk. Maak geen gedeeld tegoed van verschillende dossiers.",
+    "example": "Drie klanten trainen om 7.00 uur, elk met een actief pakket. Registreer individuele boekingen en saldi. Bij een gratis groepsproefles kiest u proefles voor de gehele selectie.",
+    "steps": [
+      "Maak een boeking en selecteer de verwachte deelnemers",
+      "Bij een betaalde groepsboeking heeft elke klant een pakket met credits. De app selecteert per klant het actieve pakket; proefles geldt voor de hele selectie",
+      "Registreer na afloop de werkelijke aanwezigheid per klant",
+      "Controleer resterende credits per pakket"
+    ],
+    "cautions": [
+      "Een gedeeld tijdstip betekent geen gedeeld pakket",
+      "Markeer afwezigen niet als voltooid",
+      "De coach beheert boekingen; geen zelfboekingssysteem of cursusplatform"
+    ],
+    "faq": [
+      [
+        "Eén pakket voor drie klanten?",
+        "Nee, behoud individuele pakketten."
+      ],
+      [
+        "Betaalde en gratis proefklanten mengen?",
+        "Eén boekingstype per selectie, dus plan een proefles apart indien nodig."
+      ]
+    ]
+  },
+  {
+    "locale": "nl",
+    "slug": "export-session-and-payment-records",
+    "title": "Lesgegevens en pakketverkopen naar CSV exporteren",
+    "desc": "Exporteer twee CSV-overzichten vanuit Business en vergelijk ze met werkelijk ontvangen betalingen.",
+    "intro": "Pakketverkopen en gegeven lessen beantwoorden verschillende vragen. Gebruik dezelfde periode en vergelijk ontvangen geld met uw eigen register.",
+    "example": "In april ontvangt u €400 voor een op 30 maart afgesproken pakket en geeft zes lessen uit eerdere pakketten. Deze gebeurtenissen kunnen op verschillende data vallen.",
+    "steps": [
+      "Open Business en selecteer de periode",
+      "Exporteer pakketverkopen en controleer datum, klant, pakket, aantal, totaalprijs, prijs per les en type",
+      "Exporteer lesgegevens en controleer datum, voltooiing en no-showstatus",
+      "Bekijk beide CSV-bestanden lokaal en deel alleen benodigde details"
+    ],
+    "cautions": [
+      "Boekingen, gebruikte credits en ontvangen geld verschillen",
+      "Controleer de periode",
+      "CSV is voor administratie, niet voor betalingsverwerking, aangiften of automatische facturen"
+    ],
+    "faq": [
+      [
+        "Waarom verschillen de CSV-bestanden?",
+        "Verkoop, betaling en lesuitvoering kunnen op andere data vallen."
+      ],
+      [
+        "Wat controleer ik voor delen?",
+        "Verwijder overbodige klantnamen, data en betaalinformatie."
+      ]
+    ]
+  }
+]

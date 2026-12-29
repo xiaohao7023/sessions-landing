@@ -58,5 +58,117 @@
         "Non, si vous terminez le rendez-vous existant au lieu d’en créer un deuxième."
       ]
     ]
+  },
+  {
+    "locale": "fr",
+    "slug": "track-trial-sessions",
+    "title": "Enregistrer les séances d’essai gratuites sans compter de recette",
+    "desc": "Gardez la trace d’une séance découverte sans l’assimiler à une séance payante ou à un règlement.",
+    "intro": "Une séance gratuite qui a eu lieu appartient à l’historique; elle ne constitue pas une vente de forfait.",
+    "example": "Un client effectue une séance découverte de 30 minutes mardi (0 €), puis choisit un forfait de huit séances jeudi. Conservez les deux opérations distinctes.",
+    "steps": [
+      "Sélectionnez le client, la date et l’heure.",
+      "Choisissez explicitement l’option séance d’essai gratuite.",
+      "Indiquez le résultat réel après la séance.",
+      "Créez un forfait payant seulement après l’accord du client."
+    ],
+    "cautions": [
+      "Ne créez pas de crédit payant fictif.",
+      "Une présence à un essai ne signifie pas un encaissement."
+    ],
+    "faq": [
+      [
+        "Dois-je déduire une séance payante ?",
+        "Non pour un essai explicitement gratuit."
+      ],
+      [
+        "Et si le client achète un forfait plus tard ?",
+        "Créez le nouveau forfait séparément et conservez la visite initiale."
+      ]
+    ]
+  },
+  {
+    "locale": "fr",
+    "slug": "monthly-client-session-summary",
+    "title": "Vérifier et partager le récapitulatif mensuel des séances d’un client",
+    "desc": "Contrôlez les séances terminées dans le calendrier mensuel et distinguez les crédits restants des simples réservations.",
+    "intro": "Un récapitulatif utile indique les séances effectivement réalisées et aide à expliquer le solde du forfait, sans être une facture.",
+    "example": "En mars, huit créneaux sont réservés : six réalisés, un annulé et une absence. Vérifiez chacun des statuts et la règle applicable aux absences.",
+    "steps": [
+      "Ouvrez la fiche du client et choisissez le mois.",
+      "Comparez les séances terminées à la présence réelle.",
+      "Vérifiez le solde du forfait et les éventuels paiements séparément.",
+      "Utilisez le partage du calendrier mensuel après avoir vérifié le mois et le destinataire."
+    ],
+    "cautions": [
+      "Ne comptez pas les réservations futures ou annulées comme réalisées.",
+      "Ne transmettez pas les données d’autres clients."
+    ],
+    "faq": [
+      [
+        "Le nombre de réservations suffit-il ?",
+        "Non, vérifiez les séances réalisées et les autres statuts séparément."
+      ],
+      [
+        "Le récapitulatif sert-il de reçu ?",
+        "Non, les justificatifs de paiement restent distincts."
+      ]
+    ]
+  },
+  {
+    "locale": "fr",
+    "slug": "group-session-booking",
+    "title": "Réserver plusieurs clients au même créneau",
+    "desc": "Organisez un créneau partagé tout en conservant des crédits, présences et historiques propres à chaque client.",
+    "intro": "Un cours en petit groupe partage une heure, mais pas un forfait de séances.",
+    "example": "Trois clients viennent à 7 h, chacun avec son forfait actif. Après le cours, vérifiez les trois enregistrements et crédits restants.",
+    "steps": [
+      "Lors d’une nouvelle réservation, sélectionnez plusieurs clients.",
+      "Pour un créneau payant, vérifiez que chacun possède un forfait valide avec crédits.",
+      "Enregistrez la réservation et vérifiez les entrées individuelles.",
+      "Après la séance, renseignez les statuts réels de chaque client."
+    ],
+    "cautions": [
+      "Le choix essai gratuit s’applique à toute la sélection; ne mélangez pas payant et essai dans la même réservation multiple.",
+      "Les répétitions automatiques ne sont pas disponibles pour une sélection multiple."
+    ],
+    "faq": [
+      [
+        "Les clients partagent-ils les crédits ?",
+        "Non, chacun conserve son forfait."
+      ],
+      [
+        "Puis-je ajouter un essai à un créneau payant ?",
+        "Enregistrez l’essai séparément lorsque le flux de réservation le permet."
+      ]
+    ]
+  },
+  {
+    "locale": "fr",
+    "slug": "export-session-and-payment-records",
+    "title": "Exporter les ventes de forfaits et les séances en CSV",
+    "desc": "Utilisez les deux exports de l’espace Business pour distinguer les informations de ventes et les séances consommées.",
+    "intro": "L’encaissement et le service rendu ne correspondent pas forcément à la même période. Rapprochez les données avec vos justificatifs.",
+    "example": "En avril, vous recevez 400 € pour un forfait précédent et réalisez six séances d’anciens forfaits. Ce sont deux mesures distinctes.",
+    "steps": [
+      "Dans l’espace Business, sélectionnez la période.",
+      "Exportez les ventes de forfaits et vérifiez les lignes de paiement disponibles.",
+      "Exportez les enregistrements des séances consommées et vérifiez les statuts pertinents.",
+      "Comparez les CSV avec vos propres justificatifs et conservez-les en privé."
+    ],
+    "cautions": [
+      "Les exports ne remplacent pas un justificatif bancaire ou fiscal.",
+      "Les fichiers peuvent contenir les noms de clients."
+    ],
+    "faq": [
+      [
+        "Pourquoi les totaux diffèrent-ils ?",
+        "Une séance et son paiement peuvent se produire à des dates différentes."
+      ],
+      [
+        "L’application peut-elle encaisser ou facturer automatiquement ?",
+        "Non. Utilisez votre propre processus de paiement et de comptabilité."
+      ]
+    ]
   }
 ]

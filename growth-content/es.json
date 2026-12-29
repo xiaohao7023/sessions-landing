@@ -175,5 +175,185 @@
     ],
     "more": "/features/business-view/",
     "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Cómo controlar los créditos de un paquete de sesiones",
+    "desc": "Comprueba las clases utilizadas y las que todavía quedan.",
+    "intro": "Un calendario muestra citas, pero no indica por sí solo los créditos que ha consumido cada cliente. Revisa el paquete y el estado de las sesiones.",
+    "example": "Un paquete incluye diez clases. Tres se completan y una ausencia se registra como consumida. Quedan seis créditos.",
+    "steps": [
+      "Crea el cliente y el paquete acordado.",
+      "Reserva las citas con el paquete correcto.",
+      "Después de cada cita, registra su estado real.",
+      "Confirma los créditos restantes antes de reservar de nuevo."
+    ],
+    "cautions": [
+      "Registra una ausencia con descuento solo cuando corresponda al acuerdo; una cita cancelada no consume créditos."
+    ],
+    "faq": [
+      [
+        "¿Las citas futuras ya cuentan como clases realizadas?",
+        "No. Comprueba su estado."
+      ],
+      [
+        "¿Puedo combinar los créditos de varios clientes?",
+        "No. Mantén los paquetes separados."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Cómo organizar la agenda semanal de un entrenador personal",
+    "desc": "Revisa sesiones reservadas y huecos antes de confirmar otro horario.",
+    "intro": "La semana de un profesional incluye desplazamientos, preparación y descansos. Revisa cuánto dura cada cita.",
+    "example": "Una clase empieza a las 9:00 y dura una hora. La siguiente empieza a las 10:30: solo quedan 30 minutos de margen.",
+    "steps": [
+      "Revisa la vista semanal antes de ofrecer una hora.",
+      "Deja tiempo para traslados y preparación.",
+      "Confirma cliente, paquete y duración antes de guardar.",
+      "Vuelve a revisar la semana tras un cambio."
+    ],
+    "cautions": [
+      "Un hueco en la agenda no garantiza disponibilidad para una sesión completa."
+    ],
+    "faq": [
+      [
+        "¿Los clientes se reservan las clases solos?",
+        "No. El profesional gestiona esta agenda."
+      ],
+      [
+        "¿Hay vista diaria y semanal?",
+        "Sí, usa las opciones del calendario."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Cómo planificar sesiones recurrentes sin superar los créditos",
+    "desc": "Programa las citas repetidas según el paquete del cliente.",
+    "intro": "Un horario fijo evita repetir el mismo trabajo administrativo; la serie debe respetar los créditos disponibles.",
+    "example": "Ocho créditos para lunes y jueves cubren cuatro semanas si no hay modificaciones.",
+    "steps": [
+      "Selecciona el cliente y un paquete con créditos.",
+      "Indica días o intervalo de repetición.",
+      "Revisa fechas y cantidad de citas generadas.",
+      "Actualiza cada cita conforme a lo que realmente ocurra."
+    ],
+    "cautions": [
+      "La serie admite hasta 30 citas. La selección de varios clientes no dispone de esta repetición."
+    ],
+    "faq": [
+      [
+        "¿Todas las citas futuras descuentan créditos de inmediato?",
+        "No; el estado real de cada sesión determina el consumo."
+      ],
+      [
+        "¿Puedo repetir todo un grupo?",
+        "No en este flujo; utiliza series individuales."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Cómo organizar fichas de clientes sin depender de varias hojas de cálculo",
+    "desc": "Consulta datos del cliente, paquetes e historial de clases juntos.",
+    "intro": "Cuando las citas y los paquetes están repartidos en mensajes y hojas de cálculo, es fácil perder el historial de una persona.",
+    "example": "Dos clientes compran cinco clases cada uno. Uno completa dos y el otro una: quedan tres y cuatro créditos, respectivamente.",
+    "steps": [
+      "Añade cada cliente con los datos necesarios.",
+      "Registra su paquete acordado.",
+      "Reserva y registra las sesiones en la ficha correcta.",
+      "Revisa el historial antes de comentar una renovación."
+    ],
+    "cautions": [
+      "No incluyas datos personales innecesarios; comprueba la información antes de compartir."
+    ],
+    "faq": [
+      [
+        "¿El cliente necesita instalar la aplicación?",
+        "No; el profesional gestiona los registros."
+      ],
+      [
+        "¿Puedo ver sesiones anteriores?",
+        "Sí, en el historial del cliente."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Cómo revisar el mes de tu negocio de entrenamiento",
+    "desc": "Distingue ventas registradas, sesiones y paquetes que necesitan atención.",
+    "intro": "No basta con contar las citas del calendario. Las ventas y las sesiones impartidas pueden pertenecer a periodos distintos.",
+    "example": "Un paquete se vende en febrero y se utiliza en marzo. La venta corresponde a un periodo; las clases a otro.",
+    "steps": [
+      "Abre la sección de negocio.",
+      "Selecciona el intervalo que quieres revisar.",
+      "Compara ventas de paquetes, registros de sesiones y paquetes activos como métricas distintas.",
+      "Exporta los registros necesarios para una revisión."
+    ],
+    "cautions": [
+      "Los informes no sustituyen justificantes bancarios ni documentos fiscales."
+    ],
+    "faq": [
+      [
+        "¿Las clases completadas equivalen a dinero recibido?",
+        "No. Consulta por separado los registros de ventas."
+      ],
+      [
+        "¿Es posible exportar datos?",
+        "Sí; elige la exportación de ventas o de registros de sesiones."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Prueba Client Session Tracker"
+  },
+  {
+    "locale": "es",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Cómo organizar clases particulares sin un portal para clientes",
+    "desc": "Gestiona tus propios horarios sin exigir que tus clientes instalen otra aplicación.",
+    "intro": "Muchos profesionales coordinan citas por mensajes o conversaciones. Una agenda interna ayuda a mantener horarios y créditos ordenados.",
+    "example": "Un profesor recibe una petición de clase para las 14:00. Confirma el horario y lo añade a su propia agenda.",
+    "steps": [
+      "Confirma la cita directamente con tu cliente.",
+      "Crea su ficha y, cuando corresponda, el paquete.",
+      "Registra la reserva en Client Session Tracker.",
+      "Si cambia, actualiza la cita y confirma el cambio por tu canal habitual."
+    ],
+    "cautions": [
+      "No prometas mensajes automáticos, enlaces de reserva ni cobros desde la aplicación."
+    ],
+    "faq": [
+      [
+        "¿El cliente necesita registrarse?",
+        "No; el profesional mantiene la agenda."
+      ],
+      [
+        "¿La aplicación envía un portal de reservas?",
+        "No en este flujo."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Prueba Client Session Tracker"
   }
 ]

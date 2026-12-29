@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "sv",
+    "slug": "record-partial-package-payments",
+    "title": "Så håller du koll på delbetalningar för träningspaket",
+    "desc": "Skilj på avtalat pris, mottagna betalningar, återstående belopp och pass kvar.",
+    "intro": "En klient kan ha pass kvar men ännu inte ha betalat hela paketet. Ett separat betalningsregister svarar på en annan fråga än antalet pass kvar.",
+    "example": "Tio pass för 6 000 kr. Du får 4 000 kr på måndagen, klienten tränar tre gånger. Sju pass återstår och 2 000 kr är obetalda. När slutbetalningen kommer ändras inte antalet pass.",
+    "steps": [
+      "Anteckna avtalat belopp och antal pass och skapa paketet i Client Session Tracker",
+      "Registrera faktiskt mottagna 4 000 kr med datum och betalningsanteckning i ett separat register",
+      "Registrera genomförda pass och kontrollera paketets saldo för sig",
+      "Lägg till de sista 2 000 kronorna när betalningen har kommit"
+    ],
+    "cautions": [
+      "Markera inte utlovad betalning som mottagen",
+      "Håll betalningar och passkrediter isär",
+      "Appen administrerar paket och pass, den tar inte emot delbetalningar automatiskt"
+    ],
+    "faq": [
+      [
+        "Ändras antalet pass av en delbetalning?",
+        "Inte i exemplet med tio avtalade pass."
+      ],
+      [
+        "Vad händer vid överbetalning?",
+        "Kontrollera avtalet och notera överskottet separat, lägg inte till pass automatiskt."
+      ]
+    ]
+  },
+  {
+    "locale": "sv",
+    "slug": "track-trial-sessions",
+    "title": "Registrera gratis prova-på-pass utan att räkna dem som intäkt",
+    "desc": "Skilj verkliga prova-på-pass från betalda paketförsäljningar.",
+    "intro": "Ett kostnadsfritt introduktionspass hör till kundhistoriken men är ingen betald försäljning. Registrera det som faktiskt hände utan att skapa en påhittad betalning.",
+    "example": "På tisdagen utförs ett 30 min kostnadsfritt pass. Om kunden på torsdagen beställer åtta betalda pass registreras paketet separat och bara verkligt mottagen betalning tas upp.",
+    "steps": [
+      "Skapa eller välj den potentiella kunden och boka en provträning",
+      "Anteckna faktiskt utfall efter passet, behåll kostnaden noll",
+      "Behåll närvaron separat utan att dra från orelaterat paket",
+      "Skapa det betalda paketet först när kunden accepterat det"
+    ],
+    "cautions": [
+      "Genomförd provträning är inte en försäljning",
+      "Ändra inte gratispass till betalda för att höja intäkten",
+      "Kontrollera om befintlig kund verkligen har ett separat provpass"
+    ],
+    "faq": [
+      [
+        "Får ett provpass finnas i kundens historik?",
+        "Ja, skilt från intäkter."
+      ],
+      [
+        "Ska jag skapa ett betalt paket på förhand?",
+        "Nej, först när kunden har godkänt."
+      ]
+    ]
+  },
+  {
+    "locale": "sv",
+    "slug": "log-a-completed-session",
+    "title": "Registrera ett genomfört träningspass i efterhand",
+    "desc": "Registrera det verkliga datumet och rätt paket utan att skapa en dubblering.",
+    "intro": "Om gårdagens pass inte kom in i kalendern behöver du inte skapa en ny framtida bokning. Kontrollera först om passet redan finns i kundhistoriken.",
+    "example": "En klient har ett paket med åtta pass kvar. Ni tränade i går kl. 18 men inget genomfört pass finns registrerat. Registrera det verkliga passet en gång; sju återstår.",
+    "steps": [
+      "Kontrollera kundens datum och historik, även uteblivna besök",
+      "Välj rätt klient, faktiskt datum, tid och paket",
+      "Registrera passet som genomfört och kontrollera att ett pass dras. Slutför en befintlig bokning om den redan finns",
+      "Kontrollera historiken och saldot. Använd Ångra direkt vid fel medan alternativet visas"
+    ],
+    "cautions": [
+      "Registrera inte pass som aldrig genomfördes",
+      "Inställda tider och uteblivna besök är inte genomförda pass",
+      "Gör inte ett nytt avdrag om ett uteblivet besök redan dragits"
+    ],
+    "faq": [
+      [
+        "Kan jag registrera ett pass som inte bokades?",
+        "Ja, efter att historiken granskats."
+      ],
+      [
+        "Dras ett pass från paketet?",
+        "Ett slutfört paketpass drar ett pass."
+      ]
+    ]
+  },
+  {
+    "locale": "sv",
+    "slug": "monthly-client-session-summary",
+    "title": "Granska och dela en månadsöversikt per klient",
+    "desc": "Sammanställ genomförda pass och återstående paketkrediter för månaden.",
+    "intro": "En månadsöversikt visar faktisk träning, förbrukade pass och vad som återstår. Den är inte en faktura eller alla bokade tider.",
+    "example": "I mars bokades åtta pass: sex genomförda, ett inställt, ett uteblivet. Granska regeln för uteblivna besök; sex genomförda behöver inte betyda sex använda pass.",
+    "steps": [
+      "Öppna klientens historik eller kalender och välj månaden",
+      "Stäm av närvaro och skilj mellan genomfört, inställt och uteblivet",
+      "Kontrollera paketets återstående pass separat från betalningar",
+      "Dela vid behov via månadskalendern. Kontrollera månad, mottagare och vilka uppgifter som behövs"
+    ],
+    "cautions": [
+      "Räkna inte framtida eller inställda pass som utförda",
+      "Översikten är inte ett betalningskvitto",
+      "Skicka inte andra klienters information"
+    ],
+    "faq": [
+      [
+        "Är översikten det totala antalet bokningar?",
+        "Nej, skilj på bokningsstatusar."
+      ],
+      [
+        "Kan den användas som kvitto?",
+        "Nej, behåll betalningsuppgifter separat."
+      ]
+    ]
+  },
+  {
+    "locale": "sv",
+    "slug": "group-session-booking",
+    "title": "Boka flera klienter på samma tid",
+    "desc": "Planera ett gemensamt tillfälle med individuella paket och närvaroposter.",
+    "intro": "Vid ett mindre gruppass har alla fortfarande egen närvaro och egna passkrediter. Slå inte ihop kundernas saldo.",
+    "example": "Tre klienter tränar kl. 7 med varsitt aktivt paket. Varje klient får en separat bokning och eget saldo. Om hela gruppen har ett gratis provpass väljer du provpass för hela urvalet.",
+    "steps": [
+      "Skapa bokning och välj faktiska deltagare",
+      "Betald flerklientsbokning kräver aktiva paket med pass för varje person. Provpass gäller hela urvalet",
+      "Registrera den faktiska närvaron per klient efter passet",
+      "Granska varje klients återstående paketpass"
+    ],
+    "cautions": [
+      "En gemensam tid innebär inte gemensamt paket",
+      "Frånvaro och inställda bokningar ska inte markeras som genomförda",
+      "Appen används av coachen, den är inte en självbokningsplattform"
+    ],
+    "faq": [
+      [
+        "Ska tre klienter placeras i samma paket?",
+        "Nej, behåll egna paket och närvaroposter."
+      ],
+      [
+        "Kan betalande och provkunder blandas?",
+        "Urvalet har en bokningstyp. Boka provpass separat vid behov."
+      ]
+    ]
+  },
+  {
+    "locale": "sv",
+    "slug": "export-session-and-payment-records",
+    "title": "Exportera passhistorik och paketförsäljningar som CSV",
+    "desc": "Exportera två CSV-rapporter från Business och jämför med verkliga betalningar.",
+    "intro": "Paketförsäljning och genomfört arbete är skilda uppgifter. Använd samma period och stäm av mottagna betalningar med en egen lista.",
+    "example": "I april får en tränare 4 000 kr för ett paket avtalat 30 mars och genomför sex pass ur tidigare paket. Försäljning, betalning och utförande kan ha olika datum.",
+    "steps": [
+      "Öppna Business och välj period",
+      "Exportera paketförsäljningar med datum, klient, paket, antal, totalpris, pris per pass och typ. Stäm av med betalningslistan",
+      "Exportera passposter separat och granska datum, genomförd och utebliven status",
+      "Kontrollera CSV-filerna lokalt och dela bara nödvändiga uppgifter"
+    ],
+    "cautions": [
+      "Bokningar, använda krediter och mottagna pengar är olika saker",
+      "Kontrollera perioden",
+      "CSV är underlag, inte en betaltjänst eller automatisk faktura/deklaration"
+    ],
+    "faq": [
+      [
+        "Varför kan de två rapporterna skilja sig?",
+        "Försäljning, betalning och utfört pass kan ha olika datum."
+      ],
+      [
+        "Vad kontrollerar jag före delning?",
+        "Ta bort klientnamn, datum och betalningsuppgifter som inte behövs."
+      ]
+    ]
+  }
+]

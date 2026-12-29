@@ -28,7 +28,15 @@ def hub(loc):
 def title(d): return escape(d['title'])
 def render(root, base, store, head, footer):
     root=Path(root)
+    labels=json.loads((root/"growth-labels.json").read_text(encoding="utf-8"))
+    LABELS.update(labels["labels"]);NATIVE.update(labels["native"])
+    LOCALE_TAG.update({code:{"zh-hans":"zh-Hans","zh-hant":"zh-Hant"}.get(code,code) for code in labels["native"]})
+    masters={r["slug"]:r for r in json.loads((root/"growth-masters.json").read_text(encoding="utf-8"))}
+    # A translated description without the underlying spreadsheet tool is not
+    # equivalent to an interactive source template. Do not publish it as such.
+    excluded={"personal-trainer-session-log","tutoring-session-log"}
     docs=[]
+    seen=set()
     for file in sorted((root/'growth-content').glob('*.json')):
         rows=json.loads(file.read_text(encoding='utf-8'))
         assert isinstance(rows,list)
@@ -36,6 +44,13 @@ def render(root, base, store, head, footer):
             if d.get('locale')=='pt-BR': d['locale']='pt'
             assert d['locale'] in LABELS
             assert all(d.get(k) for k in ['slug','title','desc','intro','example','steps','cautions','faq'])
+            if d.get("source_path"):
+                assert d["locale"]!="en" and d["slug"] in masters
+                assert d["source_path"]==masters[d["slug"]]["source_path"]
+                assert d["slug"] not in excluded
+            pair=(d["locale"],d["slug"])
+            assert pair not in seen,pair
+            seen.add(pair)
             docs.append(d)
     byslug=defaultdict(list); byloc=defaultdict(list)
     for d in docs:
@@ -61,7 +76,7 @@ def render(root, base, store, head, footer):
         return '\n'.join(vals)
     def setup(loc, title_, desc, path, langs, path_for, body):
         labels=LABELS[loc]
-        direction='rtl' if loc=='ar' else 'ltr'
+        direction='rtl' if loc in ('ar','he') else 'ltr'
         localehead=head(escape(title_),escape(desc,quote=True),path,hreflang=alternates(langs,path_for))
         localehead=localehead.replace('<html lang="en">',f'<html lang="{LOCALE_TAG[loc]}" dir="{direction}">')
         kind = "WebApplication" if "/tools/" in path else ("CollectionPage" if path.endswith("/guides/") else "Article")
@@ -87,7 +102,8 @@ def render(root, base, store, head, footer):
         section=f'<section><div class="wrap narrow prose growth-prose"><h2>{l[2]}</h2><div class="growth-example">{escape(d["example"])}</div><h2>{l[3]}</h2><ol class="steps">'+''.join(f'<li>{escape(v)}</li>' for v in d['steps'])+f'</ol><h2>{l[4]}</h2><ul>'+''.join(f'<li>{escape(v)}</li>' for v in d['cautions'])+f'</ul><h2>{l[5]}</h2><div class="growth-faq">'+''.join(f'<details><summary>{escape(q)}</summary><p>{escape(a)}</p></details>' for q,a in d['faq'])+'</div></div></section>'
         other=[x for x in byloc[loc] if x['slug']!=slug][:3]
         cards=''.join(related_card(route(loc,x['slug']),x['title'],x['desc']) for x in other)
-        target,old_title=old_related[slug]
+        target,old_title=old_related.get(slug,(d.get("source_path"),masters.get(slug,{}).get("title","English")))
+        assert target
         cards+=related_card(target,old_title,'English' if loc != 'en' else '')
         if slug=='record-partial-package-payments' and loc in ('en','pt'):
             cards+=related_card(route(loc,'package-payment-balance-calculator','tools'), TOOL_TEXT[loc]['payment'][0],TOOL_TEXT[loc]['payment'][1])
@@ -96,8 +112,28 @@ def render(root, base, store, head, footer):
         rel=f'<section class="alt"><div class="wrap narrow"><h2>{l[6]}</h2><div class="grid c2">{cards}</div></div></section>'
         if not cards: rel=''
         body=hero(loc,d['title'],d['intro'])+section+rel+cta(loc)
-        languages=[x['locale'] for x in byslug[slug]]
-        write(path,setup(loc,d['title']+' | Client Session Tracker',d['desc'],path,languages,lambda x:route(x,slug),body))
+        languages=[x["locale"] for x in byslug[slug]]
+        original=d.get("source_path")
+        if original: languages=["en"]+languages
+        def path_for(x): return original if original and x=="en" else route(x,slug)
+        write(path,setup(loc,d["title"]+" | Client Session Tracker",d["desc"],path,languages,path_for,body))
+    # Attach reciprocal metadata to the original English route without rewriting
+    # its article, template, links or design. Managed block is idempotent.
+    import re
+    start="<!-- growth-language-alternates:start -->"
+    end="<!-- growth-language-alternates:end -->"
+    for slug,rows in byslug.items():
+        original=rows[0].get("source_path")
+        if not original: continue
+        assert all(x.get("source_path")==original for x in rows)
+        f=root/original.strip("/")/"index.html"
+        html=f.read_text(encoding="utf-8")
+        clean=re.sub(re.escape(start)+r".*?"+re.escape(end)+r"\n", "", html, flags=re.S)
+        assert f'<link rel="canonical" href="{base}{original}">' in clean,original
+        assert not re.search(r'rel="alternate"[^>]*hreflang=',clean),original
+        locs=["en"]+[x["locale"] for x in rows]
+        block=alternates(locs,lambda x:original if x=="en" else route(x,slug))
+        f.write_text(clean.replace("</head>",start+"\n"+block+"\n"+end+"\n</head>",1),encoding="utf-8")
     for loc,rows in byloc.items():
         l=LABELS[loc]
         cards=''.join(related_card(route(loc,d['slug']),d['title'],d['desc']) for d in rows)

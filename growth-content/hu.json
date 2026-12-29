@@ -57,5 +57,117 @@
     ],
     "more": "/blog/how-to-track-personal-training-sessions-left/",
     "cta": "Próbáld ki a Client Session Trackert"
+  },
+  {
+    "locale": "hu",
+    "slug": "track-trial-sessions",
+    "title": "Ingyenes próbaedzések rögzítése bevétel nélkül",
+    "desc": "Őrizd meg a próbaedzés adatait, de ne kezeld fizetett bérletként vagy beérkezett bevételként.",
+    "intro": "A megtartott ingyenes alkalom a vendég előzményeihez tartozik, nem az értékesítéshez.",
+    "example": "Kedden egy vendég 30 perces, 0 Ft-os próbaedzésen vesz részt, csütörtökön pedig nyolcalkalmas bérletet választ. Két külön bejegyzés készüljön.",
+    "steps": [
+      "Válaszd ki a vendéget, a dátumot és az időpontot.",
+      "Jelöld kifejezetten ingyenes próbaedzésnek.",
+      "Az alkalom után rögzítsd a tényleges állapotot.",
+      "Fizetett bérletet csak a megállapodás után hozz létre."
+    ],
+    "cautions": [
+      "Ne hozz létre fiktív fizetett kreditet.",
+      "A próbaedzésen való részvétel nem fizetés."
+    ],
+    "faq": [
+      [
+        "Levon egy fizetett alkalmat a bérletből?",
+        "Nem, ha az időpont ingyenes próbaedzésként szerepel."
+      ],
+      [
+        "Mi történik későbbi vásárláskor?",
+        "Hozz létre külön bérletet, a próbaedzés maradjon az előzményekben."
+      ]
+    ]
+  },
+  {
+    "locale": "hu",
+    "slug": "monthly-client-session-summary",
+    "title": "Havi edzésösszesítő ellenőrzése és megosztása",
+    "desc": "Nézd át a megtartott edzéseket a havi naptárban, és ellenőrizd a fennmaradó alkalmakat a jövőbeli foglalásoktól elkülönítve.",
+    "intro": "A havi összesítő az elvégzett edzéseket mutatja meg, nem az összes foglalást, és nem számla.",
+    "example": "Márciusban nyolc foglalás volt: hat megtartott edzés, egy lemondás és egy távolmaradás. Ellenőrizd az egyes állapotokat és a megállapodás szerinti hiányzási szabályt.",
+    "steps": [
+      "Nyisd meg a vendég adatlapját és válaszd ki a hónapot.",
+      "Vesd össze a megtartott edzéseket a tényleges jelenléttel.",
+      "Ellenőrizd a bérlet maradékát a fizetésektől külön.",
+      "A havi naptár megosztása előtt ellenőrizd a hónapot és a címzettet."
+    ],
+    "cautions": [
+      "A jövőbeli és lemondott foglalás nem megtartott edzés.",
+      "Ne adj ki más vendégre vonatkozó adatot."
+    ],
+    "faq": [
+      [
+        "Elég megszámolni az összes foglalást?",
+        "Nem, különítsd el a ténylegesen megtartott és az egyéb állapotú alkalmakat."
+      ],
+      [
+        "Ez fizetési bizonylat?",
+        "Nem, a pénzügyi bizonylatokat külön kezeld."
+      ]
+    ]
+  },
+  {
+    "locale": "hu",
+    "slug": "group-session-booking",
+    "title": "Több vendég lefoglalása ugyanarra az időpontra",
+    "desc": "Szervezz közös edzésidőt, miközben minden vendég saját bérlete és jelenléti adata külön marad.",
+    "intro": "A kiscsoport ugyanakkor edz, de nem közös egyenlegből fogyaszt alkalmakat.",
+    "example": "Három vendég 7 órakor edz, mindegyiknek van érvényes bérlete. Utána külön ellenőrzöd a bejegyzéseket és a maradék alkalmakat.",
+    "steps": [
+      "Új foglaláskor válassz ki több vendéget.",
+      "Fizetett csoport esetén ellenőrizd minden vendég érvényes, felhasználható alkalmait.",
+      "Mentsd a foglalást és ellenőrizd az egyéni bejegyzéseket.",
+      "Edzés után rögzítsd az egyes vendégek valós állapotát."
+    ],
+    "cautions": [
+      "Az ingyenes próbaedzés választása a teljes kijelölésre érvényes, fizetett és ingyenes résztvevőket ne keverj egy többszereplős foglalásban.",
+      "Több vendég kijelölésekor automatikus ismétlés nem érhető el."
+    ],
+    "faq": [
+      [
+        "Közös a bérletmaradék?",
+        "Nem, minden vendégnek saját egyenlege van."
+      ],
+      [
+        "Hogyan rögzítsek próbaedzésre érkezőt?",
+        "Külön próbaedzésként, ha a foglalási folyamat ezt lehetővé teszi."
+      ]
+    ]
+  },
+  {
+    "locale": "hu",
+    "slug": "export-session-and-payment-records",
+    "title": "Bérleteladások és edzésnapló exportálása CSV-be",
+    "desc": "Az üzleti nézetben használj két külön riportot, és ellenőrizd a saját pénzügyi bizonylataidat is.",
+    "intro": "A pénz beérkezése és az edzések megtartása nem feltétlenül ugyanarra az időszakra esik.",
+    "example": "Áprilisban 40 000 Ft érkezik egy korábbi bérletért, és hat edzés zajlik más bérletekből. Két külön mutatóról van szó.",
+    "steps": [
+      "Nyisd meg az üzleti nézetet, és válaszd ki az időszakot.",
+      "Exportáld a bérletértékesítést és ellenőrizd a rendelkezésre álló fizetési sorokat.",
+      "Exportáld a felhasznált edzésalkalmak adatait, ellenőrizve a tényleges állapotokat.",
+      "Hasonlítsd össze a CSV-fájlokat a saját bizonylataiddal, és kezeld őket bizalmasan."
+    ],
+    "cautions": [
+      "Az export nem banki vagy adózási bizonylat.",
+      "A CSV vendégneveket is tartalmazhat."
+    ],
+    "faq": [
+      [
+        "Miért térhetnek el az összesítések?",
+        "A fizetés és az edzés különböző napokra eshet."
+      ],
+      [
+        "Beszedhet az app fizetéseket vagy kiállíthat automatikusan számlát?",
+        "Nem, használd a saját fizetési és könyvelési folyamatodat."
+      ]
+    ]
   }
 ]

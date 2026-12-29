@@ -58,5 +58,117 @@
         "Nein, wenn du den vorhandenen geplanten Termin abschließt und keinen zweiten Eintrag anlegst."
       ]
     ]
+  },
+  {
+    "locale": "de",
+    "slug": "track-trial-sessions",
+    "title": "Kostenlose Probetrainings ohne Umsatz erfassen",
+    "desc": "Ein kostenloses Kennenlernen gehört zur Trainingshistorie, aber nicht zum Umsatz oder einem bezahlten Stundenpaket.",
+    "intro": "Dokumentiere das tatsächliche Probetraining separat. Erst wenn der Kunde ein Paket vereinbart, beginnt dessen eigene Abrechnung.",
+    "example": "Ein 30-minütiges Probetraining am Dienstag kostet 0 €. Der Kunde kauft am Donnerstag acht Einheiten. Beide Termine bleiben getrennte Vorgänge.",
+    "steps": [
+      "Wähle Kunde, Datum und Uhrzeit.",
+      "Wähle ausdrücklich die Option kostenloses Probetraining.",
+      "Erfasse den tatsächlichen Abschluss oder die tatsächliche Absage.",
+      "Lege ein bezahltes Paket erst nach der Vereinbarung an."
+    ],
+    "cautions": [
+      "Kein fiktives bezahltes Guthaben für einen kostenlosen Termin.",
+      "Eine Teilnahme ist kein Zahlungsnachweis."
+    ],
+    "faq": [
+      [
+        "Wird dafür ein Paketguthaben abgezogen?",
+        "Ein ausdrücklich kostenloses Probetraining ist kein bezahlter Paketverbrauch."
+      ],
+      [
+        "Was passiert beim späteren Paketkauf?",
+        "Lege das neue Paket getrennt an; das Probetraining bleibt in der Historie."
+      ]
+    ]
+  },
+  {
+    "locale": "de",
+    "slug": "monthly-client-session-summary",
+    "title": "Monatliche Trainingsübersicht eines Kunden prüfen und teilen",
+    "desc": "Prüfe absolvierte Einheiten im Monatskalender und erkläre den Paketstand, ohne künftige Termine als absolviert zu zählen.",
+    "intro": "Eine Monatsübersicht beantwortet, wann trainiert wurde und wie viele Einheiten tatsächlich verbraucht wurden. Sie ist keine Rechnung.",
+    "example": "Im März wurden acht Einheiten gebucht, sechs absolviert, eine abgesagt und eine nicht wahrgenommen. Prüfe den jeweiligen Status und die vereinbarte Regel für Nichterscheinen.",
+    "steps": [
+      "Öffne die Detailansicht des Kunden und wähle den Monat.",
+      "Vergleiche die abgeschlossenen Einheiten mit der tatsächlichen Anwesenheit.",
+      "Prüfe das verbleibende Paketguthaben separat.",
+      "Nutze die Teilen-Funktion des Monatskalenders und prüfe Empfänger und Monat vor dem Versand."
+    ],
+    "cautions": [
+      "Keine zukünftigen oder abgesagten Termine als absolviert zählen.",
+      "Keine Daten anderer Kunden weitergeben."
+    ],
+    "faq": [
+      [
+        "Sind Buchungen dasselbe wie absolvierte Einheiten?",
+        "Nein. Die Übersicht muss zwischen erledigten, abgesagten und anderen Terminen unterscheiden."
+      ],
+      [
+        "Ist die Übersicht eine Rechnung?",
+        "Nein, sie dokumentiert Training; Zahlungsbelege bleiben separat."
+      ]
+    ]
+  },
+  {
+    "locale": "de",
+    "slug": "group-session-booking",
+    "title": "Mehrere Kunden für denselben Trainingstermin buchen",
+    "desc": "Organisiere einen gemeinsamen Trainingstermin mit getrennten Kundenguthaben und Anwesenheitsdaten.",
+    "intro": "Eine Kleingruppe teilt sich eine Uhrzeit, nicht ein Stundenpaket. Jeder Teilnehmer behält seinen eigenen Datensatz.",
+    "example": "Drei Kunden trainieren um 7 Uhr, jeder mit gültigem Paket. Nach dem Termin prüfst du die jeweiligen Abschlüsse und Reststunden.",
+    "steps": [
+      "Wähle beim neuen Termin mehrere Kunden.",
+      "Prüfe, dass bei einem bezahlten Gruppentermin jeder ein gültiges Paket mit Guthaben hat.",
+      "Speichere den gemeinsamen Termin und prüfe die einzelnen Buchungen.",
+      "Erfasse anschließend den tatsächlichen Status jedes Kunden."
+    ],
+    "cautions": [
+      "Die Option kostenloses Probetraining gilt für die gesamte Auswahl; keine Mischung aus bezahlt und kostenlos in dieser Gruppe.",
+      "Wiederholungen sind bei Mehrfachauswahl nicht verfügbar."
+    ],
+    "faq": [
+      [
+        "Gibt es ein gemeinsames Guthaben?",
+        "Nein, jeder Kunde behält sein Paket."
+      ],
+      [
+        "Kann ich kostenlose Probeteilnehmer dazumischen?",
+        "Nutze die entsprechende getrennte Probetrainingsbuchung, soweit der Terminablauf das erlaubt."
+      ]
+    ]
+  },
+  {
+    "locale": "de",
+    "slug": "export-session-and-payment-records",
+    "title": "Paketverkäufe und Trainingseinheiten als CSV exportieren",
+    "desc": "Wähle in Business einen Zeitraum und unterscheide Paketverkaufsdaten von verbrauchten Trainingseinheiten.",
+    "intro": "Zahlungen und erbrachte Leistungen können auf verschiedene Tage fallen. Nutze die beiden CSV-Berichte für unterschiedliche Fragen.",
+    "example": "Im April erhältst du 400 € für ein älteres Paket und absolvierst sechs Einheiten früherer Kundenpakete. Beide Zahlen bilden unterschiedliche Vorgänge ab.",
+    "steps": [
+      "Öffne die Business-Ansicht und wähle den Zeitraum.",
+      "Exportiere Paketverkäufe und prüfe die enthaltenen Zahlungszeilen, Datum und Paket.",
+      "Exportiere Trainingsaufzeichnungen für verbrauchte Einheiten und prüfe den Status.",
+      "Vergleiche mit deinen eigenen Zahlungsbelegen und bewahre die Dateien vertraulich auf."
+    ],
+    "cautions": [
+      "Verkaufsdaten nicht als Bankbeleg oder Steuerdokument behandeln.",
+      "CSV-Dateien können Kundennamen enthalten."
+    ],
+    "faq": [
+      [
+        "Warum fallen Summen auseinander?",
+        "Zahlungen und Training können in unterschiedlichen Monaten stattfinden."
+      ],
+      [
+        "Kann die App Zahlungen einziehen oder Steuerbelege ausstellen?",
+        "Nein. Nutze deine eigenen Zahlungs- und Buchhaltungsabläufe."
+      ]
+    ]
   }
 ]

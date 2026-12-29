@@ -58,5 +58,117 @@
         "No, se completi l’appuntamento esistente invece di crearne un altro."
       ]
     ]
+  },
+  {
+    "locale": "it",
+    "slug": "track-trial-sessions",
+    "title": "Registrare lezioni di prova gratuite senza conteggiare ricavi",
+    "desc": "Conserva la lezione introduttiva nella cronologia senza trasformarla in una vendita o in un credito a pagamento.",
+    "intro": "Una prova gratuita svolta è un’attività reale, ma non un incasso.",
+    "example": "Un nuovo cliente partecipa martedì a una prova di 30 minuti a 0 €. Giovedì acquista otto lezioni: i due eventi restano separati.",
+    "steps": [
+      "Seleziona cliente, data e orario.",
+      "Scegli esplicitamente la lezione di prova gratuita.",
+      "Registra l’esito effettivo dopo la lezione.",
+      "Crea il pacchetto a pagamento solo dopo l’accordo."
+    ],
+    "cautions": [
+      "Non creare un credito pagato fittizio.",
+      "Una prova frequentata non equivale a un pagamento."
+    ],
+    "faq": [
+      [
+        "La prova scala una lezione pagata?",
+        "No, se è registrata come prova gratuita."
+      ],
+      [
+        "E se il cliente acquista più tardi?",
+        "Crea un pacchetto separato e mantieni lo storico della prova."
+      ]
+    ]
+  },
+  {
+    "locale": "it",
+    "slug": "monthly-client-session-summary",
+    "title": "Controllare e condividere il riepilogo mensile di un cliente",
+    "desc": "Rivedi le lezioni effettivamente svolte nel calendario mensile e controlla il credito residuo del pacchetto.",
+    "intro": "Le prenotazioni e le lezioni svolte non coincidono sempre. Un riepilogo aiuta a spiegare l’attività, non è una fattura.",
+    "example": "A marzo: otto prenotazioni, sei lezioni svolte, una cancellata e una mancata presenza. Controlla ogni stato e la regola concordata per le assenze.",
+    "steps": [
+      "Apri la scheda del cliente e scegli il mese.",
+      "Confronta le lezioni completate con la presenza reale.",
+      "Verifica il credito residuo separatamente dai pagamenti.",
+      "Condividi il calendario mensile solo dopo aver controllato mese e destinatario."
+    ],
+    "cautions": [
+      "Non conteggiare appuntamenti futuri o cancellati come svolti.",
+      "Non condividere informazioni di altri clienti."
+    ],
+    "faq": [
+      [
+        "Posso usare il totale delle prenotazioni?",
+        "No, distinguere completamento, cancellazione e assenza."
+      ],
+      [
+        "È una ricevuta di pagamento?",
+        "No, mantieni separata la documentazione finanziaria."
+      ]
+    ]
+  },
+  {
+    "locale": "it",
+    "slug": "group-session-booking",
+    "title": "Prenotare più clienti nello stesso orario",
+    "desc": "Organizza una lezione condivisa mantenendo pacchetti e presenze separati per ogni partecipante.",
+    "intro": "Nel piccolo gruppo i clienti condividono l’orario, non il credito delle lezioni.",
+    "example": "Tre clienti si allenano alle 7:00, ognuno con un pacchetto valido. Dopo l’allenamento controlla le tre registrazioni e i saldi.",
+    "steps": [
+      "Crea una nuova prenotazione e seleziona più clienti.",
+      "Per il gruppo a pagamento, verifica che ciascuno abbia un pacchetto con credito valido.",
+      "Salva e controlla le prenotazioni individuali.",
+      "Al termine registra lo stato effettivo di ciascun cliente."
+    ],
+    "cautions": [
+      "La prova gratuita vale per tutta la selezione; non mescolare prove e lezioni pagate nella stessa prenotazione multipla.",
+      "Le ripetizioni automatiche non sono disponibili per più clienti selezionati."
+    ],
+    "faq": [
+      [
+        "I crediti sono condivisi?",
+        "No, ogni partecipante conserva il proprio pacchetto."
+      ],
+      [
+        "Posso aggiungere una prova gratuita?",
+        "Registrala separatamente, quando il flusso lo consente."
+      ]
+    ]
+  },
+  {
+    "locale": "it",
+    "slug": "export-session-and-payment-records",
+    "title": "Esportare vendite dei pacchetti e registri delle lezioni in CSV",
+    "desc": "Dalla sezione Business esporta due report distinti e confrontali con le tue ricevute.",
+    "intro": "Il denaro ricevuto e le lezioni effettuate possono riferirsi a periodi diversi.",
+    "example": "In aprile ricevi 400 € per un pacchetto precedente e svolgi sei lezioni di vecchi pacchetti: sono due informazioni differenti.",
+    "steps": [
+      "Apri Business e seleziona l’intervallo.",
+      "Esporta le vendite dei pacchetti e controlla le righe disponibili.",
+      "Esporta i registri delle lezioni consumate e verifica gli stati.",
+      "Confronta i CSV con i tuoi documenti di pagamento e conserva i dati riservati."
+    ],
+    "cautions": [
+      "I report non sostituiscono ricevute bancarie o fiscali.",
+      "I file possono contenere nomi di clienti."
+    ],
+    "faq": [
+      [
+        "Perché i totali possono essere diversi?",
+        "Pagamenti e lezioni avvengono in date differenti."
+      ],
+      [
+        "L’app incassa o emette fatture automaticamente?",
+        "No, usa il tuo sistema di pagamento e contabilità."
+      ]
+    ]
   }
 ]

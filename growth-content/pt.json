@@ -176,5 +176,185 @@
     ],
     "more": "/features/business-view/",
     "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "session-pack-tracker",
+    "source_path": "/session-pack-tracker/",
+    "title": "Como controlar os créditos de um pacote de aulas",
+    "desc": "Saiba quantas aulas foram usadas e quantas ainda faltam.",
+    "intro": "Uma agenda mostra horários, mas não é suficiente para contar créditos. Faça o controle por aluno e pelo status de cada aula.",
+    "example": "Um pacote tem 10 aulas. Três foram concluídas e uma falta foi registrada como descontada. Restam seis créditos.",
+    "steps": [
+      "Crie o cadastro do aluno e o pacote combinado.",
+      "Agende as aulas usando o pacote correto.",
+      "Após cada horário, registre a situação real da aula.",
+      "Confira as aulas restantes antes de marcar outra."
+    ],
+    "cautions": [
+      "Registre falta com desconto apenas se estiver de acordo com os termos combinados; aulas canceladas não descontam crédito."
+    ],
+    "faq": [
+      [
+        "Uma reserva futura já conta como aula realizada?",
+        "Não. Confira o status real da aula."
+      ],
+      [
+        "Posso somar os créditos de alunos diferentes?",
+        "Não. Mantenha cada pacote separado."
+      ]
+    ],
+    "more": "/session-pack-tracker/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "planner-week-calendar",
+    "source_path": "/features/week-calendar/",
+    "title": "Como organizar a agenda semanal de um personal trainer",
+    "desc": "Veja as aulas reservadas e os intervalos antes de confirmar novos horários.",
+    "intro": "Uma visão semanal ajuda a organizar clientes, deslocamentos e pausas. Confira a duração de cada compromisso.",
+    "example": "Se a primeira aula começa às 9h e dura 60 minutos e a segunda começa às 10h30, há apenas 30 minutos de intervalo.",
+    "steps": [
+      "Confira a agenda semanal antes de oferecer horários.",
+      "Reserve espaço para deslocamento e preparação.",
+      "Confirme aluno, pacote, horário e duração.",
+      "Após alterar uma reserva, confira novamente o calendário."
+    ],
+    "cautions": [
+      "Um espaço vazio na agenda não garante que você esteja livre para uma aula inteira."
+    ],
+    "faq": [
+      [
+        "O aluno agenda sozinho pelo app?",
+        "Não. Esta é uma agenda administrada pelo profissional."
+      ],
+      [
+        "Posso alternar entre dia e semana?",
+        "Sim, use as opções de visualização do calendário."
+      ]
+    ],
+    "more": "/features/week-calendar/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "recurring-session-planning",
+    "source_path": "/features/recurring-sessions/",
+    "title": "Como montar uma agenda de aulas recorrentes com créditos",
+    "desc": "Planeje horários fixos sem ultrapassar os créditos disponíveis.",
+    "intro": "Agendar horários repetidos poupa trabalho, mas a série precisa respeitar o pacote selecionado.",
+    "example": "Com oito créditos e aulas segunda e quinta, a série cobre quatro semanas se não houver mudanças.",
+    "steps": [
+      "Escolha o aluno e um pacote com créditos disponíveis.",
+      "Selecione os dias ou intervalo de repetição.",
+      "Confira as próximas datas e a quantidade gerada.",
+      "Ajuste os registros individuais conforme as aulas acontecem."
+    ],
+    "cautions": [
+      "A série tem limite de 30 ocorrências. A seleção de vários alunos não oferece essa repetição."
+    ],
+    "faq": [
+      [
+        "Todas as reservas futuras já descontam créditos?",
+        "Não. O desconto depende do status de cada aula."
+      ],
+      [
+        "Posso repetir um grupo inteiro de alunos?",
+        "Não nesse fluxo; use séries individuais."
+      ]
+    ],
+    "more": "/features/recurring-sessions/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "client-records",
+    "source_path": "/trainer-client-management-app/",
+    "title": "Como organizar fichas de alunos sem planilhas espalhadas",
+    "desc": "Reúna cadastro, pacote e histórico de aulas em um só lugar.",
+    "intro": "Quando informações ficam em várias conversas, planilhas e agendas, é fácil perder o histórico correto do aluno.",
+    "example": "Dois alunos compram cinco aulas. Um conclui duas e o outro uma; os saldos são três e quatro, respectivamente.",
+    "steps": [
+      "Cadastre cada aluno com os dados necessários.",
+      "Registre o pacote contratado para a pessoa correta.",
+      "Agende e registre as aulas no respectivo cadastro.",
+      "Confira o histórico antes de conversar sobre renovação."
+    ],
+    "cautions": [
+      "Evite informações pessoais desnecessárias e revise o conteúdo antes de compartilhar."
+    ],
+    "faq": [
+      [
+        "O aluno também precisa instalar o app?",
+        "Não. O profissional administra os registros."
+      ],
+      [
+        "Consigo revisar aulas anteriores?",
+        "Sim, no histórico do aluno."
+      ]
+    ],
+    "more": "/trainer-client-management-app/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "business-dashboard-review",
+    "source_path": "/features/business-view/",
+    "title": "Como revisar os resultados mensais do seu trabalho como personal trainer",
+    "desc": "Separe vendas registradas, aulas e pacotes que precisam de atenção.",
+    "intro": "O número de compromissos na agenda não mostra quanto serviço foi entregue. Vendas e aulas podem acontecer em meses diferentes.",
+    "example": "Um pacote vendido em fevereiro é usado em março. Confira a venda em fevereiro e as aulas em março.",
+    "steps": [
+      "Abra a área de negócios.",
+      "Escolha o período que deseja analisar.",
+      "Confira vendas de pacotes, aulas registradas e pacotes ativos como indicadores separados.",
+      "Exporte os registros necessários quando quiser revisar."
+    ],
+    "cautions": [
+      "O relatório não substitui comprovante bancário ou documento fiscal."
+    ],
+    "faq": [
+      [
+        "Posso tratar aulas concluídas como dinheiro recebido?",
+        "Não. Confira os registros de vendas separadamente."
+      ],
+      [
+        "Posso exportar os dados?",
+        "Use as opções de exportação de vendas e registros de aulas."
+      ]
+    ],
+    "more": "/features/business-view/",
+    "cta": "Experimente o Client Session Tracker"
+  },
+  {
+    "locale": "pt",
+    "slug": "coach-only-workflow",
+    "source_path": "/features/no-client-app/",
+    "title": "Como gerenciar aulas particulares sem portal para alunos",
+    "desc": "Organize seus horários sem exigir que os clientes instalem outro aplicativo.",
+    "intro": "Você pode confirmar os horários pelo canal de comunicação habitual e manter a agenda e os créditos em uma ferramenta própria.",
+    "example": "Uma professora recebe uma mensagem pedindo aula às 14h. Ela confirma e registra o horário na própria agenda.",
+    "steps": [
+      "Confirme o horário diretamente com o aluno.",
+      "Cadastre a pessoa e o pacote contratado, quando houver.",
+      "Registre a reserva no Client Session Tracker.",
+      "Se houver mudança, comunique pelo canal habitual e atualize o registro."
+    ],
+    "cautions": [
+      "Não prometa mensagens automáticas, site de agendamento ou cobrança pelo app."
+    ],
+    "faq": [
+      [
+        "O aluno precisa criar uma conta?",
+        "Não, a agenda é administrada pelo profissional."
+      ],
+      [
+        "O app envia um portal de reserva ao aluno?",
+        "Não nesse fluxo."
+      ]
+    ],
+    "more": "/features/no-client-app/",
+    "cta": "Experimente o Client Session Tracker"
   }
 ]

@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "no",
+    "slug": "record-partial-package-payments",
+    "title": "Slik følger du opp delbetalinger for treningspakker",
+    "desc": "Hold avtalt pris, mottatte beløp, restbeløp og gjenværende timer atskilt.",
+    "intro": "En kunde kan ha timer igjen, men fortsatt skylde penger. Betalingsoversikten svarer på et annet spørsmål enn antall timer igjen.",
+    "example": "Ti timer for 6 000 kr. Kunden betaler 4 000 kr. og gjennomfører tre timer. Sju timer gjenstår og 2 000 kr. er ubetalt. Restbetalingen endrer ikke antall timer.",
+    "steps": [
+      "Noter avtalt pris og antall timer og opprett pakken i Client Session Tracker",
+      "Før mottatt beløp med dato og merknad i en egen betalingsoversikt",
+      "Registrer gjennomførte timer og kontroller pakkesaldoen for seg",
+      "Før de siste 2 000 kr. først når betalingen kommer"
+    ],
+    "cautions": [
+      "Ikke merk en lovet betaling som mottatt",
+      "Skill mellom ubetalt beløp, timer og avbestilling",
+      "Appen styrer pakker og timer, ikke automatisk innkreving eller delbetaling"
+    ],
+    "faq": [
+      [
+        "Endrer delbetaling antall timer?",
+        "Ikke i eksemplet med ti avtalte timer."
+      ],
+      [
+        "Hva ved overbetaling?",
+        "Sjekk avtalen og før overskytende beløp separat, ikke som ekstra timer."
+      ]
+    ]
+  },
+  {
+    "locale": "no",
+    "slug": "track-trial-sessions",
+    "title": "Registrer gratis prøvetimer uten å telle dem som inntekt",
+    "desc": "Skill faktisk prøvetime fra betalte pakkesalg.",
+    "intro": "En gratis introduksjon er nyttig kundehistorikk, men ikke et betalt salg. Registrer hva som faktisk skjedde, ikke en oppdiktet betaling.",
+    "example": "Tirsdag gjennomfører kunden en gratis introduksjon på 30 minutter. Avtales åtte betalte timer torsdag, opprettes pakken separat, og bare reell betaling registreres.",
+    "steps": [
+      "Opprett eller velg kunden og bestill en prøvetime",
+      "Noter faktisk resultat etter timen og behold prisen null",
+      "Behold oppmøtet uten å trekke fra en annen betalt pakke",
+      "Opprett betalt pakke først når kunden har godtatt den"
+    ],
+    "cautions": [
+      "En prøvetime er ikke et betalt salg",
+      "Ikke gjør en gratis prøvetime om til inntekt",
+      "Sjekk om en eksisterende kunde faktisk har en egen prøvetime"
+    ],
+    "faq": [
+      [
+        "Kan prøvetimen ligge i historikken?",
+        "Ja, atskilt fra inntekter."
+      ],
+      [
+        "Skal pakke opprettes på forhånd?",
+        "Nei, først når kunden har godtatt tilbudet."
+      ]
+    ]
+  },
+  {
+    "locale": "no",
+    "slug": "log-a-completed-session",
+    "title": "Slik registrerer du en glemt, gjennomført treningstime",
+    "desc": "Registrer timen med faktisk dato og riktig pakke uten duplikater.",
+    "intro": "Hvis gårsdagens trening ikke ligger i kalenderen, trenger du ikke opprette en ny framtidig booking. Sjekk kundehistorikken først.",
+    "example": "Kunden har åtte timer igjen. Dere trente i går kl. 18, uten registrering. Finnes ingen fullført booking for samme økt, registrer den faktiske timen én gang slik at sju gjenstår.",
+    "steps": [
+      "Kontroller historikken på datoen, også eventuell uteblivelse",
+      "Velg riktig kunde, faktisk dato, tid og pakke",
+      "Registrer timen som gjennomført og bekreft at én time trekkes. Fullfør en eksisterende booking dersom den finnes",
+      "Kontroller saldo og historikk. Bruk Angre umiddelbart ved feil mens valget er synlig"
+    ],
+    "cautions": [
+      "Registrer ikke økter som aldri fant sted",
+      "Avbestilling og uteblivelse er ikke gjennomført trening",
+      "Ikke trekk på nytt dersom en uteblivelse allerede kostet en time"
+    ],
+    "faq": [
+      [
+        "Kan en time uten booking føres?",
+        "Ja, etter kontroll av historikken."
+      ],
+      [
+        "Trekkes én time?",
+        "En fullført pakketime trekker én time."
+      ]
+    ]
+  },
+  {
+    "locale": "no",
+    "slug": "monthly-client-session-summary",
+    "title": "Kontroller og del en månedlig treningsoversikt per kunde",
+    "desc": "Oppsummer gjennomførte treningstimer og resterende pakkekreditter.",
+    "intro": "En månedsoversikt viser når kunden trente, hvor mange timer som ble brukt og hva som gjenstår. Den er ikke en faktura eller liste over alle reservasjoner.",
+    "example": "I mars var åtte timer booket: seks gjennomført, én avbestilt og én uteblitt. Kontroller regelen for uteblivelse; seks gjennomførte betyr ikke nødvendigvis seks brukte timer.",
+    "steps": [
+      "Åpne kundens historikk eller kalender og velg måneden",
+      "Avstem fremmøte og skill ulike bookingstatus",
+      "Kontroller pakkesaldo og betalinger hver for seg",
+      "Del ved behov fra månedskalenderen etter å ha sjekket måned, mottaker og hvilke opplysninger som er nødvendige"
+    ],
+    "cautions": [
+      "Ikke tell framtidige og avbestilte timer som gjennomført",
+      "Oversikten er ikke en kvittering",
+      "Ikke send andre kunders opplysninger"
+    ],
+    "faq": [
+      [
+        "Er oversikten alle bookinger?",
+        "Nei, skill mellom faktiske status."
+      ],
+      [
+        "Kan oversikten brukes som kvittering?",
+        "Nei, behold betalingsdokumentasjon særskilt."
+      ]
+    ]
+  },
+  {
+    "locale": "no",
+    "slug": "group-session-booking",
+    "title": "Book flere kunder til samme tidspunkt",
+    "desc": "Planlegg et felles treningstidspunkt med individuelle pakker og oppmøter.",
+    "intro": "På en gruppetime har hver kunde fortsatt egne timer og egen historikk. Slå ikke sammen tre kunders restsaldo.",
+    "example": "Tre kunder trener kl. 7, alle med hver sin aktive pakke. Registrer separate bookinger og saldoer. Hvis gruppen har gratis prøvetime, velges prøve for hele utvalget.",
+    "steps": [
+      "Opprett bookingen og velg de forventede deltakerne",
+      "Betalt flerkundebooking krever en pakke med timer per kunde. Appen velger hver kundes aktive pakke. Prøvetime gjelder hele utvalget",
+      "Registrer faktisk oppmøte i hver enkelt booking",
+      "Kontroller gjenstående timer per kunde"
+    ],
+    "cautions": [
+      "Et felles tidspunkt betyr ikke en felles pakke",
+      "Uteblivelse og avbestillinger registreres etter faktisk status",
+      "Coachen styrer booking, ikke selvbooking eller en markedsplass"
+    ],
+    "faq": [
+      [
+        "Trenger tre kunder én pakke?",
+        "Nei, behold egne pakker."
+      ],
+      [
+        "Kan betalende og prøvekunder blandes?",
+        "Én bookingtype per utvalg. Book prøvetime separat når det er nødvendig."
+      ]
+    ]
+  },
+  {
+    "locale": "no",
+    "slug": "export-session-and-payment-records",
+    "title": "Eksporter treningshistorikk og pakkesalg til CSV",
+    "desc": "Eksporter to Business-rapporter og avstem med faktiske betalinger.",
+    "intro": "Pakkesalg og gjennomførte timer er ulike opplysninger. Velg samme periode og avstem mottatte penger mot egen betalingsliste.",
+    "example": "I april mottar en trener 4 000 kr. for en pakke avtalt 30. mars, og gjennomfører seks timer fra eldre pakker. Salg, betaling og trening kan ha ulike datoer.",
+    "steps": [
+      "Åpne Business og velg periode",
+      "Eksporter pakkesalg og kontroller dato, kunde, pakke, antall, totalpris, pris per time og type",
+      "Eksporter treningshistorikk og se faktiske datoer og gjennomført- eller uteblivelsesstatus",
+      "Gjennomgå begge CSV-filene lokalt og del kun nødvendig informasjon"
+    ],
+    "cautions": [
+      "Bookinger, brukte timer og mottatte penger er ulike størrelser",
+      "Kontroller perioden",
+      "CSV er dokumentasjon, ikke betalingsbehandling, skattemelding eller fakturagenerering"
+    ],
+    "faq": [
+      [
+        "Hvorfor kan rapportene avvike?",
+        "Salg, betaling og trening kan skje på ulike datoer."
+      ],
+      [
+        "Hva bør sjekkes før deling?",
+        "Fjern unødvendige kundenavn, datoer og betalingsopplysninger."
+      ]
+    ]
+  }
+]

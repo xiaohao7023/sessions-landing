@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수업 및 패키지 판매 기록을 CSV로 내보내기 | Client Session Tracker</title>
+<meta name="description" content="Business 화면의 두 CSV를 실제 입금 기록과 대조합니다.">
+<link rel="canonical" href="https://sessions.haoapps.tech/ko/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ar" href="https://sessions.haoapps.tech/ar/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="da" href="https://sessions.haoapps.tech/da/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="de" href="https://sessions.haoapps.tech/de/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="en" href="https://sessions.haoapps.tech/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="es" href="https://sessions.haoapps.tech/es/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="fr" href="https://sessions.haoapps.tech/fr/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="hu" href="https://sessions.haoapps.tech/hu/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="it" href="https://sessions.haoapps.tech/it/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ja" href="https://sessions.haoapps.tech/ja/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ko" href="https://sessions.haoapps.tech/ko/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="nl" href="https://sessions.haoapps.tech/nl/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="no" href="https://sessions.haoapps.tech/no/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="pt-BR" href="https://sessions.haoapps.tech/pt/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="ru" href="https://sessions.haoapps.tech/ru/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="sv" href="https://sessions.haoapps.tech/sv/guides/export-session-and-payment-records/">
+<link rel="alternate" hreflang="x-default" href="https://sessions.haoapps.tech/guides/export-session-and-payment-records/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="수업 및 패키지 판매 기록을 CSV로 내보내기 | Client Session Tracker">
+<meta property="og:description" content="Business 화면의 두 CSV를 실제 입금 기록과 대조합니다.">
+<meta property="og:url" content="https://sessions.haoapps.tech/ko/guides/export-session-and-payment-records/">
+<meta property="og:image" content="https://sessions.haoapps.tech/assets/app-icon.png">
+<link rel="icon" href="/assets/app-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<!-- human-visitor-beacon -->
+<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/growth.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "수업 및 패키지 판매 기록을 CSV로 내보내기 | Client Session Tracker", "description": "Business 화면의 두 CSV를 실제 입금 기록과 대조합니다.", "url": "https://sessions.haoapps.tech/ko/guides/export-session-and-payment-records/", "inLanguage": "ko", "headline": "수업 및 패키지 판매 기록을 CSV로 내보내기 | Client Session Tracker", "publisher": {"@type": "Organization", "name": "Client Session Tracker"}}</script>
+</head><body id="main"><header class="nav"><div class="wrap nav-in growth-nav"><a href="/ko/" class="brand"><img src="/assets/app-icon.png" alt=""><span>Client Session Tracker</span></a><a class="growth-home" href="/ko/guides/">가이드</a><a class="btn small" href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">App Store</a></div></header><main><section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guides/">가이드</a></div><h1>수업 및 패키지 판매 기록을 CSV로 내보내기</h1><p class="sub">패키지 판매와 실제 수업 내역은 다른 기록입니다. 같은 기간으로 내보내고 입금은 별도 장부와 확인하세요.</p></div></section><section><div class="wrap narrow prose growth-prose"><h2>실제 사례</h2><div class="growth-example">3월 30일 계약한 패키지에 4월 40만 원을 받았고 기존 패키지로 6회 수업했습니다. 판매일, 입금일, 수업일은 다를 수 있습니다.</div><h2>단계</h2><ol class="steps"><li>Business에서 기간을 선택합니다</li><li>판매 CSV로 날짜, 고객, 패키지, 횟수, 총액, 단가, 유형을 확인합니다</li><li>수업 CSV에서 실제 날짜와 완료·노쇼 상태를 확인합니다</li><li>두 파일을 기기에서 대조하고 필요한 정보만 공유합니다</li></ol><h2>피해야 할 실수</h2><ul><li>예약, 사용 횟수, 입금액을 동일시하지 않습니다</li><li>내보내기 기간을 확인합니다</li><li>CSV는 결제 처리나 세무 신고·청구서 발행이 아닙니다</li></ul><h2>자주 묻는 질문</h2><div class="growth-faq"><details><summary>두 CSV가 다른 이유는?</summary><p>판매, 입금, 수업 날짜가 다를 수 있습니다.</p></details><details><summary>공유 전 확인할 것은?</summary><p>불필요한 이름, 날짜, 결제 정보를 제거합니다.</p></details></div></div></section><section class="alt"><div class="wrap narrow"><h2>관련 가이드와 도구</h2><div class="grid c2"><a class="card growth-card" href="/ko/guides/record-partial-package-payments/"><h3>수업 패키지 분할 납부를 기록하는 방법</h3><p>합의 금액, 실제 입금액, 미수금과 남은 수업 횟수를 별도로 관리합니다.</p></a><a class="card growth-card" href="/ko/guides/track-trial-sessions/"><h3>무료 체험 수업을 매출에 포함하지 않고 기록하기</h3><p>체험 참석과 유료 패키지 판매를 구분합니다.</p></a><a class="card growth-card" href="/ko/guides/log-a-completed-session/"><h3>기록하지 못한 완료 수업을 나중에 등록하기</h3><p>실제 날짜와 올바른 패키지로 완료 수업을 한 번만 기록합니다.</p></a><a class="card growth-card" href="/features/business-view/"><h3>Business view</h3><p>English</p></a></div></div></section><section class="growth-cta"><div class="wrap narrow"><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138" class="btn">Client Session Tracker 사용해 보기</a></div></section></main><section class="growth-languages"><div class="wrap narrow"><h2>언어 선택</h2><nav aria-label="언어 선택"><a lang="ar" hreflang="ar" href="/ar/guides/export-session-and-payment-records/">العربية</a><a lang="da" hreflang="da" href="/da/guides/export-session-and-payment-records/">Dansk</a><a lang="de" hreflang="de" href="/de/guides/export-session-and-payment-records/">Deutsch</a><a lang="en" hreflang="en" href="/guides/export-session-and-payment-records/">English</a><a lang="es" hreflang="es" href="/es/guides/export-session-and-payment-records/">Español</a><a lang="fr" hreflang="fr" href="/fr/guides/export-session-and-payment-records/">Français</a><a lang="hu" hreflang="hu" href="/hu/guides/export-session-and-payment-records/">Magyar</a><a lang="it" hreflang="it" href="/it/guides/export-session-and-payment-records/">Italiano</a><a lang="ja" hreflang="ja" href="/ja/guides/export-session-and-payment-records/">日本語</a><a lang="ko" hreflang="ko" href="/ko/guides/export-session-and-payment-records/">한국어</a><a lang="nl" hreflang="nl" href="/nl/guides/export-session-and-payment-records/">Nederlands</a><a lang="no" hreflang="no" href="/no/guides/export-session-and-payment-records/">Norsk</a><a lang="pt-BR" hreflang="pt-BR" href="/pt/guides/export-session-and-payment-records/">Português (Brasil)</a><a lang="ru" hreflang="ru" href="/ru/guides/export-session-and-payment-records/">Русский</a><a lang="sv" hreflang="sv" href="/sv/guides/export-session-and-payment-records/">Svenska</a></nav></div></section><footer lang="en" dir="ltr"><div class="wrap">
+<div class="f-grid">
+<div><div class="f-brand">Client Session Tracker</div>
+<p>트레이너를 위한 실용 가이드</p></div>
+<div><h2>Product</h2><ul>
+<li><a href="https://apps.apple.com/us/app/client-session-tracker-coach/id6766453138">Download on the App Store</a></li>
+<li><a href="/docs/faq/">FAQ</a></li>
+<li><a href="/docs/">가이드</a></li></ul></div>
+<div><h2>Features</h2><ul>
+<li><a href="/features/">All features</a></li>
+<li><a href="/features/session-packs/">Session packs</a></li>
+<li><a href="/features/week-calendar/">Week calendar</a></li>
+<li><a href="/features/recurring-sessions/">Recurring sessions</a></li>
+<li><a href="/features/business-view/">Business view</a></li>
+<li><a href="/features/no-client-app/">No client app</a></li></ul></div>
+<div><h2>Solutions</h2><ul>
+<li><a href="/session-pack-tracker/">Session pack tracker</a></li>
+<li><a href="/personal-trainer-scheduling-app/">Trainer scheduling app</a></li>
+<li><a href="/trainer-client-management-app/">Client management app</a></li>
+<li><a href="/excel-alternative-for-trainers/">Excel alternative</a></li></ul></div>
+<div><h2>Resources</h2><ul>
+<li><a href="/blog/">Blog</a></li>
+<li><a href="/tools/trainer-rate-calculator/">Trainer rate calculator</a></li>
+<li><a href="/tools/pt-package-calculator/">PT package calculator</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/privacy.html">Privacy Policy</a></li>
+<li><a href="https://xiaohao7023.github.io/trainerschedule-legal/terms.html">Terms of Service</a></li>
+<li><a href="mailto:cst.coachtools@gmail.com">Contact Support</a></li></ul></div>
+</div>
+<div class="f-bottom"><span>&copy; 2026 Xiaohao Huang</span><span>실제 고객 데이터는 개인 기록에서만 사용하세요.</span></div>
+</div></footer>
+</body></html>

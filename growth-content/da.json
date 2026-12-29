@@ -1,0 +1,176 @@
+[
+  {
+    "locale": "da",
+    "slug": "record-partial-package-payments",
+    "title": "Sådan registrerer du delbetalinger for træningspakker",
+    "desc": "Hold aftalt pris, modtagne beløb, restbetaling og resterende træningspas adskilt.",
+    "intro": "En klient kan have klip tilbage, selv om beløbet ikke er fuldt betalt. En betalingsoversigt viser noget andet end antallet af træningspas tilbage.",
+    "example": "Ti træningspas koster 6.000 kr. Du modtager 4.000 kr., og klienten gennemfører tre pas. Der er syv pas tilbage og 2.000 kr. til betaling. Restbetalingen ændrer ikke antal klip.",
+    "steps": [
+      "Notér aftalt pris og antal pas, og opret pakken i Client Session Tracker",
+      "Registrér faktisk modtaget beløb med dato og note på en separat betalingsliste",
+      "Registrér gennemførte pas, og kontrollér klip uafhængigt af betalinger",
+      "Tilføj de sidste 2.000 kr. når beløbet er modtaget"
+    ],
+    "cautions": [
+      "En lovet betaling er ikke modtaget endnu",
+      "Hold restbetaling, klip og afbud adskilt",
+      "Appen styrer pakker og pas, ikke afdragsopkrævning eller automatiske betalinger"
+    ],
+    "faq": [
+      [
+        "Ændrer delbetaling antallet af klip?",
+        "Ikke i eksemplet med ti aftalte klip."
+      ],
+      [
+        "Hvad ved for meget betalt?",
+        "Kontrollér aftalen og notér overskuddet særskilt, ikke som ekstra klip."
+      ]
+    ]
+  },
+  {
+    "locale": "da",
+    "slug": "track-trial-sessions",
+    "title": "Registrér gratis prøvetimer uden at tælle omsætning",
+    "desc": "Hold faktiske prøvetimer adskilt fra betalte pakkesalg.",
+    "intro": "En gratis introduktion er historik, men ikke betalt undervisning eller et pakkesalg. Notér hvad der faktisk skete, ikke en opdigtet betaling.",
+    "example": "Tirsdag gennemføres en gratis introduktion på 30 minutter. Hvis klienten torsdag bestiller otte betalte pas, oprettes pakken separat, og kun reel betaling registreres.",
+    "steps": [
+      "Opret eller vælg den potentielle klient og book prøvetimen",
+      "Notér det faktiske resultat efter timen, og behold prisen nul",
+      "Gem fremmøde uden at trække klip fra en anden pakke",
+      "Opret først en betalt pakke efter kundens accept"
+    ],
+    "cautions": [
+      "En prøvetime er ikke et betalt salg",
+      "Markér ikke gratis træning som betalt for at øge omsætning",
+      "Kontrollér om en eksisterende kunde reelt har en særskilt prøvetime"
+    ],
+    "faq": [
+      [
+        "Kan prøvetimen stå i historikken?",
+        "Ja, adskilt fra omsætning."
+      ],
+      [
+        "Skal jeg oprette pakken før accept?",
+        "Nej, først når kunden har accepteret."
+      ]
+    ]
+  },
+  {
+    "locale": "da",
+    "slug": "log-a-completed-session",
+    "title": "Registrér en glemt, gennemført træningstime bagefter",
+    "desc": "Registrér det faktiske tidspunkt og den rigtige pakke uden dubletter.",
+    "intro": "Hvis gårsdagens træning ikke står i kalenderen, behøver du ikke oprette en ny fremtidig booking. Kontrollér først klientens historik.",
+    "example": "Klienten har otte klip tilbage. I trænede i går kl. 18, uden at timen blev registreret. Hvis der ikke er en matchende afsluttet booking, registreres timen én gang, så syv klip er tilbage.",
+    "steps": [
+      "Kontrollér klienthistorikken på datoen, også udeblivelser",
+      "Vælg den rigtige klient, faktisk dato, tidspunkt og pakke",
+      "Registrér timen som gennemført og bekræft et enkelt træk. Afslut en eksisterende booking hvis den allerede findes",
+      "Kontrollér saldo og historik. Brug Fortryd med det samme ved en fejl, mens muligheden vises"
+    ],
+    "cautions": [
+      "Registrér ikke træninger der ikke fandt sted",
+      "Et afbud eller en udeblivelse er ikke et gennemført pas",
+      "Hvis en udeblivelse allerede kostede et klip, må samme pas ikke trækkes igen"
+    ],
+    "faq": [
+      [
+        "Kan jeg registrere et pas uden booking?",
+        "Ja, efter at historikken er kontrolleret."
+      ],
+      [
+        "Trækkes et klip?",
+        "Et gennemført pakke-pas bruger ét klip."
+      ]
+    ]
+  },
+  {
+    "locale": "da",
+    "slug": "monthly-client-session-summary",
+    "title": "Gennemgå og del en månedlig træningsoversigt pr. klient",
+    "desc": "Saml gennemførte pas og resterende pakkeklip for den valgte måned.",
+    "intro": "En månedsoversigt viser hvornår kunden trænede, hvor mange klip der blev brugt og hvad der er tilbage. Den er ikke en faktura eller blot alle aftaler.",
+    "example": "I marts blev otte pas booket: seks gennemført, ét aflyst og én udeblivelse. Tjek aftalens udeblivelsesregel; seks gennemførte er ikke nødvendigvis seks brugte klip.",
+    "steps": [
+      "Åbn klienthistorikken eller kalenderen, og vælg måneden",
+      "Afstem fremmøde og hold statusser særskilt",
+      "Kontrollér klip og betalinger hver for sig",
+      "Del om nødvendigt fra månedskalenderen og kontrollér måned, modtager og de nødvendige oplysninger"
+    ],
+    "cautions": [
+      "Tæl ikke fremtidige eller aflyste bookinger som gennemførte",
+      "Oversigten er ikke et betalingsbilag",
+      "Send ikke andre klienters oplysninger"
+    ],
+    "faq": [
+      [
+        "Er oversigten alle bookinger?",
+        "Nej, skeln mellem de faktiske statusser."
+      ],
+      [
+        "Kan den bruges som kvittering?",
+        "Nej, behold betalingsoplysninger særskilt."
+      ]
+    ]
+  },
+  {
+    "locale": "da",
+    "slug": "group-session-booking",
+    "title": "Book flere klienter på samme tidspunkt",
+    "desc": "Planlæg fælles træning uden at blande individuelle pakker og fremmøde.",
+    "intro": "Ved små hold skal hver deltager fortsat have sin egen historik og sine egne klip. En fælles tid må ikke samle tre kundesaldi.",
+    "example": "Tre klienter træner kl. 7 med hver sin aktive pakke. Der er tre individuelle bookinger og klipsaldi. Hvis hele gruppen har gratis prøvetime, vælges prøve for alle i udvalget.",
+    "steps": [
+      "Opret bookingen og vælg faktiske forventede deltagere",
+      "Ved betalt flerklientbooking skal hver kunde have en pakke med klip. Prøvetype gælder hele udvalget",
+      "Registrér faktisk fremmøde i hver booking",
+      "Kontrollér klip pr. klient"
+    ],
+    "cautions": [
+      "En fælles tid er ikke en fælles pakke",
+      "Registrér afbud og udeblivelse efter den faktiske status",
+      "Appen er coachstyret, ikke selvbooking eller en holdmarkedsplads"
+    ],
+    "faq": [
+      [
+        "Skal alle have én fælles pakke?",
+        "Nej, brug separate pakker."
+      ],
+      [
+        "Kan man blande betalte kunder og prøvekunder?",
+        "Udvalget bruger én bookingtype. Book prøvetimen separat ved behov."
+      ]
+    ]
+  },
+  {
+    "locale": "da",
+    "slug": "export-session-and-payment-records",
+    "title": "Eksportér træningshistorik og pakkesalg som CSV",
+    "desc": "Eksportér to Business-rapporter og afstem med faktisk modtagne betalinger.",
+    "intro": "Salg af pakker og afholdte træninger er forskellige optegnelser. Brug samme periode og afstem pengene med din separate betalingsliste.",
+    "example": "I april modtager en træner 4.000 kr. for en pakke aftalt 30. marts og gennemfører seks pas fra gamle pakker. Tidspunkterne kan være forskellige.",
+    "steps": [
+      "Åbn Business og vælg perioden",
+      "Eksportér pakkesalg med dato, klient, pakke, antal, totalpris, pris pr. pas og type",
+      "Eksportér træningshistorik med dato og gennemført- eller udeblivelsesstatus",
+      "Gennemgå begge CSV-filer lokalt, og del kun relevante oplysninger"
+    ],
+    "cautions": [
+      "Bookinger, klipforbrug og modtagne penge er forskellige",
+      "Kontrollér perioden",
+      "CSV er registrering, ikke onlinebetaling, skatteindberetning eller fakturagenerering"
+    ],
+    "faq": [
+      [
+        "Hvorfor kan CSV-filerne afvige?",
+        "Salg, betaling og gennemført pas kan ligge på forskellige datoer."
+      ],
+      [
+        "Hvad bør tjekkes før deling?",
+        "Fjern unødvendige klientnavne, datoer og betalingsoplysninger."
+      ]
+    ]
+  }
+]
