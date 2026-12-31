@@ -447,6 +447,7 @@ page("/blog/","Blog | Client Session Tracker",
 {card("/blog/personal-trainer-invoice-what-to-include/","&#129534;","Personal Trainer Invoice: What to Include in 2026","A paste-ready invoice line-item template, a worked pack-cancellation refund calculation, the invoice-vs-tool-vs-tracker table, and where tax actually bites for solo trainers.")}
 {card("/blog/client-moving-out-of-town-pt-package/","&#129512;","Client Moving Out of Town: Terminate, Pause, or Transfer Their PT Package? (2026)","The three-exit decision table for a relocating client, a copy-paste 3-message relocation script, prorated refund math worked once, and the freeze windows that hold up.")}
 {card("/blog/client-keeps-cancelling-how-to-handle-repeat-cancellations/","&#128172;","Client Keeps Cancelling: How to Handle Repeat Cancellations Without Losing Them (2026)","A tiered ladder for the serial canceller: diagnose the reason from the timing pattern, a copy-paste fair-use check-in message, and the lost-session arithmetic worked on a 20-pack.")}
+{card("/blog/personal-trainer-intake-new-client-checklist/","&#128203;","Personal Trainer Intake: The New-Client Checklist Before Session One (2026)","The copyable 8-section intake checklist: PAR-Q+ screening done right, what to ask before the first session, three paste-ready wording blocks, and where the records should live.")}
 </div></div></section>''')
 
 page("/blog/how-many-sessions-left/","How many sessions does each client have left? | Client Session Tracker",
