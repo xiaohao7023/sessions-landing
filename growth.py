@@ -146,7 +146,11 @@ def render(root, base, store, head, footer):
             path=route(loc,slug,'tools'); name,desc,markup=T[kind]
             body=hero(loc,name,desc)+f'<section><div class="wrap narrow prose growth-prose"><div class="growth-tool" data-locale="{LOCALE_TAG[loc]}" data-tool="{kind}">{markup}</div></div></section>'+cta(loc)
             body=body.replace('</main>','<script src="/assets/growth-tools.js?v=1" defer></script></main>')
-            write(path,setup(loc,name+' | Client Session Tracker',desc,path,list(TOOL_TEXT),lambda x:route(x,slug,'tools'),body))
+            page=setup(loc,name+' | Client Session Tracker',desc,path,list(TOOL_TEXT),lambda x:route(x,slug,'tools'),body)
+            if path == '/pt/tools/package-payment-balance-calculator/':
+                product = 'https://apps.apple.com/br/app/agenda-do-personal-coach/id6766453138?ppid=c2f25935-9789-4925-92ae-9e224ec8bd4c'
+                page = page.replace(f'href="{store}"', f'href="{product}"')
+            write(path,page)
     return sorted(allpaths)
 
 TOOL_TEXT={
