@@ -150,6 +150,8 @@ def render(root, base, store, head, footer):
             if path == '/pt/tools/package-payment-balance-calculator/':
                 product = 'https://apps.apple.com/br/app/agenda-do-personal-coach/id6766453138?ppid=c2f25935-9789-4925-92ae-9e224ec8bd4c'
                 page = page.replace(f'href="{store}"', f'href="{product}"')
+                page = page.replace('</head>', '<style>#growth-value-card{margin-top:16px;padding-top:16px;border-top:1px solid #efd7c8}#growth-value-card h3{margin:0 0 8px}#growth-value-card p{margin:0 0 12px}#growth-value-card .btn{min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;max-width:100%;white-space:normal;text-align:center}#growth-value-card a:focus-visible{outline:3px solid #e8551f;outline-offset:2px}@media print{#growth-value-card{display:none!important}}</style>'+'</head>', 1)
+                page = page.replace('<p id="growth-status" role="status"></p></section>', '<p id="growth-status" role="status"></p>'+f'<aside id="growth-value-card" aria-labelledby="growth-value-title"><h3 id="growth-value-title">Controle também as aulas restantes</h3><p>Organize seus alunos, agende aulas e acompanhe os créditos usados e restantes. Mantenha as parcelas em um registro financeiro separado.</p><a class="btn" href="{product}">Conheça o app</a></aside>'+'</section>', 1)
             write(path,page)
     return sorted(allpaths)
 
