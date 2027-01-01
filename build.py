@@ -888,6 +888,11 @@ with open(_tutor_out,"w",encoding="utf-8") as _tutor_file:
 from growth import render as render_growth
 _growth_paths=render_growth(ROOT, BASE, STORE, head, footer)
 
+# Printable browser worksheets (distinct templates, no data transmission).
+from worksheets import render as render_worksheets
+from growth import LABELS as _worksheet_growth_labels
+_worksheet_paths=render_worksheets(ROOT, BASE, STORE, head, footer, stores={k:v.get("store",STORE) for k,v in i18n.L.items()}, growth_labels=_worksheet_growth_labels)
+
 # ============ QR + sitemap ============
 
 try:
@@ -927,10 +932,21 @@ def _lastmods():
         elif line.strip() and cur and line.strip() not in d: d[line.strip()]=cur
     return d
 _LM=_lastmods()
+_prior_sitemap_dates={}
+try:
+    import xml.etree.ElementTree as _ET
+    _ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+    for _entry in _ET.parse(os.path.join(ROOT,'sitemap.xml')).findall('s:url',_ns):
+        _url=_entry.findtext('s:loc',namespaces=_ns)
+        _date=_entry.findtext('s:lastmod',namespaces=_ns)
+        if _url and _url.startswith(BASE+'/') and _date:
+            _prior_sitemap_dates[_url[len(BASE):]]=_date
+except (OSError,ValueError,_ET.ParseError): pass
+
 import datetime as _dt
 def _lm(p):
     f="index.html" if p=="/" else p.strip("/")+"/index.html"
-    return _LM.get(f) or _dt.date.today().isoformat()
+    return _LM.get(f) or _prior_sitemap_dates.get(p) or _dt.date.today().isoformat()
 
 _exp=set(paths)
 paths=sorted(_exp|_disk_pages(), key=lambda p:(p.count("/"),p))
