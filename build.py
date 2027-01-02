@@ -449,6 +449,7 @@ page("/blog/","Blog | Client Session Tracker",
 {card("/blog/client-keeps-cancelling-how-to-handle-repeat-cancellations/","&#128172;","Client Keeps Cancelling: How to Handle Repeat Cancellations Without Losing Them (2026)","A tiered ladder for the serial canceller: diagnose the reason from the timing pattern, a copy-paste fair-use check-in message, and the lost-session arithmetic worked on a 20-pack.")}
 {card("/blog/personal-trainer-intake-new-client-checklist/","&#128203;","Personal Trainer Intake: The New-Client Checklist Before Session One (2026)","The copyable 8-section intake checklist: PAR-Q+ screening done right, what to ask before the first session, three paste-ready wording blocks, and where the records should live.")}
 {card("/blog/personal-trainer-schedule-how-to-block-time/","&#128197;","Personal Trainer Schedule: How to Block Time for Sessions, Admin and Rest (2027)","The copyable week block-plan template, a worked 21-session week, the three schedule shapes compared, and why 60&ndash;75% utilisation is the honest ceiling.")}
+{card("/blog/rolling-unused-sessions-into-next-package/","&#128260;","Rolling Unused Personal Training Sessions Into the Next Package (2027)","Sort leftovers by cause, the four ways to treat a balance compared, a copy-paste rollover rule, and the worked 3-into-12 carry math.")}
 </div></div></section>''')
 
 page("/blog/how-many-sessions-left/","How many sessions does each client have left? | Client Session Tracker",
